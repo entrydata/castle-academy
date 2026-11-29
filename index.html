@@ -853,14 +853,47 @@ a.btn{display:inline-block;text-align:center;text-decoration:none}
 .sr .gr input{width:auto;flex:1 1 160px}.sr .gr .gn{flex:0 0 150px}.sr .gr .btn{margin:0;width:auto}
 @media print{#login,#app,.ov,.xroot,#toast{zoom:1!important}.shell{margin-left:0!important}#app.sbh main{padding-left:0!important}#sbopen{display:none!important}}
 .class-progress>div:first-child{display:flex;justify-content:space-between;gap:12px;font-size:13px;color:var(--mute)}.class-progress b{color:var(--royal)}.class-progress .bar{margin:7px 0 0}.meeting-room{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:12px;border:1px solid var(--line);border-radius:12px;background:#fff;margin:12px 0}.meeting-room span{font-weight:700}.meeting-room .btn{margin:0;width:auto}
+/* LMS: rekapitulasi, bar guru, tombol catatan melayang */
+.krecap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:12px 0 14px}
+.krecap.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.kr-card{position:relative;overflow:hidden;display:flex;align-items:center;gap:14px;padding:16px;border:1px solid var(--line);border-radius:18px;background:#fff;box-shadow:0 6px 20px rgba(18,49,92,.06)}
+.kr-card::after{content:'';position:absolute;right:-26px;top:-26px;width:90px;height:90px;border-radius:50%;background:var(--kc,#2a7de1);opacity:.08}
+.kr-ic{flex:none;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:22px;background:color-mix(in srgb,var(--kc,#2a7de1) 14%,#fff)}
+.kr-card b{display:block;font:800 28px/1 'Bricolage Grotesque',Figtree,sans-serif;color:var(--ink)}
+.kr-card span{display:block;margin-top:4px;font:700 12.5px Figtree,sans-serif;color:var(--ink)}
+.kr-card small{display:block;margin-top:2px;font-size:11.5px;color:var(--mute);line-height:1.3}
+.kbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 16px;margin:0 0 14px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(135deg,color-mix(in srgb,var(--royal) 8%,#fff),#fff)}
+.kbar .kb-r{display:flex;align-items:center;gap:10px;flex-wrap:wrap;min-width:0}.kbar select{width:auto;max-width:min(320px,100%)}
+.fab-note{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:12;display:flex;align-items:center;gap:8px;border:0;border-radius:999px;padding:13px 20px;background:linear-gradient(135deg,var(--royal),color-mix(in srgb,var(--royal) 60%,#000));color:#fff;font:700 14px Figtree,sans-serif;cursor:pointer;box-shadow:0 10px 26px rgba(18,49,92,.35);transition:transform .15s,box-shadow .15s}
+.fab-note:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(18,49,92,.4)}
+.fab-note i{font-style:normal;font-size:18px}
+@media(max-width:820px){.krecap,.krecap.c3{grid-template-columns:repeat(2,minmax(0,1fr))}.krecap.c3 .kr-card:last-child{grid-column:1/-1}}
+@media(max-width:480px){.kr-card{padding:13px;gap:10px}.kr-card b{font-size:24px}.kr-ic{width:40px;height:40px;font-size:19px}.fab-note{right:14px;padding:12px 16px}}
 /* LMS: timeline pertemuan, daftar isi, akses konten */
-.tl-toc{display:flex;gap:8px;overflow-x:auto;padding:10px 2px 12px;margin:6px 0 4px;scrollbar-width:thin}
-.tl-toc button{flex:none;display:flex;align-items:center;gap:6px;border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:6px 13px 6px 8px;font:600 13px Figtree,sans-serif;color:var(--ink);cursor:pointer}
-.tl-toc button i{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:12px;background:var(--mist);color:var(--mute)}
-.tl-toc button.done{border-color:#bfe7d3;background:#f1fbf6}.tl-toc button.done i{background:#22a06b;color:#fff}
-.tl-toc button.next{border-color:var(--royal);box-shadow:0 0 0 3px rgba(42,125,225,.14)}.tl-toc button.next i{background:var(--royal);color:#fff}
-.tl-toc button.lock{border-color:#f0dc9a;background:#fffaf0}.tl-toc button.lock i{background:#f3c744;color:#5a4300}
-.tl-toc button.hid{border-style:dashed;opacity:.75}
+.tl-toc{margin:8px 0 6px;padding:14px 16px}
+.tl-toc h4{margin:0 0 10px;font-size:14px;color:var(--ink)}
+.toc-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:6px 12px}
+.toc-list button{width:100%;display:flex;align-items:center;gap:10px;text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:8px 10px;font:600 13.5px Figtree,sans-serif;color:var(--ink);cursor:pointer}
+.toc-list button:hover{border-color:var(--royal);background:var(--mist)}
+.toc-list .ti{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700;background:var(--mist);color:var(--mute)}
+.toc-list .tt{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25}.toc-list .tt small{font-weight:500;color:var(--mute);font-size:12px}
+.toc-list .tp{flex:none;font-size:12px;color:var(--royal);font-weight:700}
+.toc-list .done .ti{background:#22a06b;color:#fff}.toc-list .done{border-color:#bfe7d3;background:#f1fbf6}
+.toc-list .next .ti{background:var(--royal);color:#fff}.toc-list .next{border-color:var(--royal);box-shadow:0 0 0 3px rgba(42,125,225,.14)}
+.toc-list .lock .ti{background:#f3c744;color:#5a4300}.toc-list .lock{border-color:#f0dc9a;background:#fffaf0}
+.toc-list .hid{border-style:dashed;opacity:.75}
+.bars2{display:flex;gap:12px;flex-wrap:wrap;margin:8px 0}.bars2>.class-progress{flex:1 1 280px;margin:0!important}
+.tm-toggle{display:flex;align-items:center;gap:10px;flex:1 1 260px;min-width:0;border:0;background:transparent;padding:0;text-align:left;cursor:pointer;font:inherit;color:inherit}
+.tm-chev{flex:none;width:28px;height:28px;border-radius:9px;background:var(--mist);display:grid;place-items:center;transition:transform .2s;font-size:13px;color:var(--royal)}
+.tm-toggle[aria-expanded="true"] .tm-chev{transform:rotate(90deg)}
+.tm-name{display:block;font:700 19px/1.2 'Bricolage Grotesque',Figtree,sans-serif;margin-bottom:6px}
+.tm-title{min-width:0}
+.tm-mini{flex:0 1 190px;min-width:130px;font-size:12px;color:var(--mute)}.tm-mini .bar{margin:4px 0 0;height:7px}.tm-mini b{color:var(--royal)}
+.tm-mini.me .bar i{background:linear-gradient(90deg,#22a06b,#5ad39a)}
+.tm-closed .tm-body{display:none}
+.tm-closed .timeline-head{margin-bottom:0;padding-bottom:0;border-bottom:0}
+.tm-body{margin-top:16px}
+.tm-break{font-size:12.5px;color:var(--mute);margin:0 0 12px;display:flex;gap:6px 14px;flex-wrap:wrap}
 .tl-wrap{position:relative;padding-left:32px}
 .tl-wrap::before{content:'';position:absolute;left:11px;top:14px;bottom:14px;width:3px;border-radius:3px;background:linear-gradient(var(--royal),var(--line) 85%)}
 .tl-wrap .timeline-meeting{position:relative;scroll-margin-top:12px}
@@ -889,7 +922,6 @@ a.btn{display:inline-block;text-align:center;text-decoration:none}
 .lockcard .lk{width:46px;height:46px;border-radius:14px;background:#fff0c2;display:grid;place-items:center;font-size:22px;flex:none}
 .lockcard b{display:block}.lockcard small{color:#7a5600}
 .tl-donechip{display:inline-flex;align-items:center;gap:6px;margin:0 0 8px;padding:3px 10px;border-radius:999px;background:#dcf5e8;color:#0f7a4b;font:700 12px Figtree,sans-serif}
-.mprog{display:flex;align-items:center;gap:10px;margin:0 0 14px;font-size:12.5px;color:var(--mute)}.mprog .bar{flex:1;margin:0;height:7px}.mprog b{color:var(--royal)}
 .class-progress.me .bar i{background:linear-gradient(90deg,#22a06b,#5ad39a)}
 .class-progress+.class-progress{margin-top:8px}
 .tl-locknote{padding:10px 14px;border-radius:12px;background:#fff7dc;color:#7a5600;font-size:13.5px;margin-bottom:12px}
@@ -1756,6 +1788,19 @@ function timelineForm(m) {
     toast('Pertemuan tersimpan'); await kelasDetail();
   });
 }
+// Ringkasan penyelesaian untuk sekelompok item. Siswa: item yang selesai dibaca/dikumpulkan/diujikan oleh dirinya.
+// Guru: jumlah siswa yang sudah menyelesaikan dibanding jumlah siswa (item disembunyikan tidak dihitung).
+function lmsStat(list, staff) {
+  const r = {done: 0, total: 0, pct: 0, t: {materi: [0, 0], tugas: [0, 0], asesmen: [0, 0]}};
+  list.forEach(p => {
+    if (p.Terkunci || !r.t[p.Tipe]) return;
+    let d, t;
+    if (staff) { if (p.Akses === 'sembunyi') return; t = Number(p.total) || 0; d = Math.min(t, Number(p.selesai) || 0); } else { t = 1; d = p.done ? 1 : 0; }
+    r.done += d; r.total += t; r.t[p.Tipe][0] += d; r.t[p.Tipe][1] += t;
+  });
+  r.pct = r.total ? Math.round(r.done * 100 / r.total) : 0;
+  return r;
+}
 function timelineHtml(D, list, staff) {
   const meetings = Array.isArray(D.meetings) ? D.meetings.slice().sort((a, b) => Number(a.Pertemuan) - Number(b.Pertemuan)) : [], known = new Set(meetings.map(m => String(m.Pertemuan)));
   const groups = meetings.filter(m => staff || timelineFlag(m.Visible, true)).map(m => ({m, posts: list.filter(p => String(p.Pertemuan || '') === String(m.Pertemuan))}));
@@ -1771,18 +1816,49 @@ function timelineHtml(D, list, staff) {
   };
   const firstOpen = meetings.find(m => !timelineFlag(m.Executed, false) && (staff || timelineFlag(m.Visible, true)));
   const stateOf = m => !timelineFlag(m.Visible, true) ? 'sembunyi' : timelineFlag(m.Locked, false) ? 'kunci' : 'tampil';
+  const stat = {};
+  groups.forEach(({m}) => { if (m) stat[m.Pertemuan] = lmsStat(D.posts.filter(p => String(p.Pertemuan || '') === String(m.Pertemuan)), staff); });
+  // Tirai: bawaan tertutup semua, kecuali pertemuan yang ditandai dan yang terakhir dibuka (diingat per akun & grup kelas).
+  if (KL.openFor !== D.k.ID) {
+    KL.openFor = D.k.ID; KL.open = new Set((D.bookmarkedMeetings || []).map(String));
+    try { const l = localStorage.getItem('ca_kl_open_' + S.user.Username + '_' + D.k.ID); if (l && known.has(l)) KL.open.add(l); } catch (e) {}
+  }
   const toc = groups.filter(g => g.m).map(({m}) => {
-    const st = stateOf(m), ex = timelineFlag(m.Executed, false), cls = ex ? 'done' : st === 'kunci' ? 'lock' : st === 'sembunyi' ? 'hid' : firstOpen && firstOpen.Pertemuan === m.Pertemuan ? 'next' : '';
-    return `<button type="button" class="${cls}" data-toc="${esc(m.Pertemuan)}" title="${ex ? 'Sudah dilaksanakan' : st === 'kunci' ? 'Dikunci' : st === 'sembunyi' ? 'Disembunyikan dari siswa' : 'Belum dilaksanakan'}"><i>${ex ? '✓' : st === 'kunci' ? '🔒' : st === 'sembunyi' ? '🙈' : esc(m.Pertemuan)}</i>Pertemuan ${esc(m.Pertemuan)}</button>`;
+    const st = stateOf(m), ex = timelineFlag(m.Executed, false), r = stat[m.Pertemuan], cls = ex ? 'done' : st === 'kunci' ? 'lock' : st === 'sembunyi' ? 'hid' : firstOpen && firstOpen.Pertemuan === m.Pertemuan ? 'next' : '';
+    const label = ex ? 'Sudah dilaksanakan' : st === 'kunci' ? 'Dikunci' : st === 'sembunyi' ? 'Disembunyikan dari siswa' : firstOpen && firstOpen.Pertemuan === m.Pertemuan ? 'Berikutnya' : 'Belum dilaksanakan';
+    return `<li><button type="button" class="${cls}" data-toc="${esc(m.Pertemuan)}"><span class="ti">${ex ? '✓' : st === 'kunci' ? '🔒' : st === 'sembunyi' ? '🙈' : esc(m.Pertemuan)}</span><span class="tt">Pertemuan ${esc(m.Pertemuan)}<small>${label}</small></span>${r.total ? `<span class="tp" title="${staff ? 'Rata-rata penyelesaian siswa' : 'Progres belajar Anda'}">${r.pct}%</span>` : ''}</button></li>`;
   }).join('');
   const body = groups.map(({m, posts}) => {
     posts = posts.slice().sort((a, b) => (Number(a.Urutan) || 0) - (Number(b.Urutan) || 0));
     const st = m ? stateOf(m) : 'tampil', locked = st === 'kunci', visible = st !== 'sembunyi', executed = m && timelineFlag(m.Executed, false), bmOn = !!(m && (D.bookmarkedMeetings || []).includes(Number(m.Pertemuan)));
     const cls = !m ? '' : executed ? ' tm-done' : st === 'kunci' ? ' tm-lock' : st === 'sembunyi' ? ' tm-hid' : firstOpen && firstOpen.Pertemuan === m.Pertemuan ? ' tm-next' : '';
-    const open = posts.filter(p => !p.Terkunci), nDone = open.filter(p => p.done).length;
-    return `<section class="timeline-meeting${bmOn ? ' bm' : ''}${cls}" ${m ? `id="tlm-${esc(m.Pertemuan)}" data-meeting="${esc(m.Pertemuan)}"` : ''}><div class="timeline-head"><div><h3>${esc(m ? 'Pertemuan ' + m.Pertemuan : 'Belum dikelompokkan')}</h3>${staff && bmOn ? '<span class="bmk">Pertemuan ditandai</span>' : ''}${m ? `<span class="tag ${executed ? 'g' : 'y'}">${executed ? '✔ Sudah dilaksanakan' : '⏳ Belum dilaksanakan'}</span> ${locked ? '<span class="tag y">🔒 Dikunci</span>' : '<span class="tag g">Terbuka</span>'} ${staff && !visible ? '<span class="tag">🙈 Disembunyikan dari siswa</span>' : ''}` : ''}</div>${staff && m ? `<div class="timeline-actions">${seg(st, 'mseg', `data-meet="${esc(m.Pertemuan)}"`)}<button class="btn sm ${executed ? 'ghost' : ''}" data-texec="${executed ? '0' : '1'}" data-meet="${esc(m.Pertemuan)}">${executed ? 'Batalkan “sudah dilaksanakan”' : '✔ Tandai sudah dilaksanakan'}</button><button class="btn sm bmk-btn${bmOn ? ' on' : ''}" data-tbookmark="${esc(m.Pertemuan)}" aria-pressed="${bmOn}">${bmOn ? '🔖 Hapus penanda' : '🔖 Tandai pertemuan'}</button><button class="btn ghost sm" data-tedit="${esc(m.Pertemuan)}">Ubah status &amp; room</button>${['materi', 'tugas', 'asesmen'].map(type => `<button class="btn sm" data-taddpost="${type}" data-meeting="${esc(m.Pertemuan)}">+ ${TIPE[type][1]}</button>`).join('')}</div>` : ''}</div>${!staff && m && open.length ? `<div class="mprog"><span><b>${nDone}</b>/${open.length} selesai</span><div class="bar"><i style="width:${Math.round(nDone * 100 / open.length)}%"></i></div></div>` : ''}${staff && m && posts.length > 1 ? `<div class="mprog"><span>Akses semua item di pertemuan ini:</span>${seg('', 'mall', `data-meet="${esc(m.Pertemuan)}"`)}</div>` : ''}${m ? `<div class="meeting-room">${staff ? `<button class="btn sm" data-zcreate="${esc(m.Pertemuan)}">Buat room Zoom</button>` : ''}${staff || !locked ? `<button class="btn sm" data-zjoin="${esc(m.Pertemuan)}">Gabung Zoom di sini</button><button class="btn ghost sm" data-zleave="1">Keluar Zoom</button><small class="mut">Tampilan Zoom dirancang untuk browser desktop; perangkat seluler tidak dijamin.</small><div class="zoom-root" hidden style="width:100%;min-height:500px"></div>` : ''}</div>` : ''}${m && m.Room && (staff || !locked) ? `<div class="meeting-room"><span>🎥 Pertemuan daring</span><a class="btn sm" href="${esc(m.Room)}" target="_blank" rel="noopener noreferrer">Buka Zoom / Google Meet ↗</a><small class="mut">Rapat terbuka di layanan penyedia.</small></div>` : ''}${locked && !staff ? '<div class="tl-locknote">🔒 Pertemuan ini dikunci. Isinya dibuka oleh guru pada waktunya.</div>' : ''}${posts.map(card).join('') || '<div class="empty">Belum ada item di bagian ini.</div>'}<div class="tl-end"></div></section>`;
+    const isOpen = !m || KL.open.has(String(m.Pertemuan)), r = m ? stat[m.Pertemuan] : null;
+    const tags = m ? `<span class="tag ${executed ? 'g' : 'y'}">${executed ? '✔ Sudah dilaksanakan' : '⏳ Belum dilaksanakan'}</span> ${locked ? '<span class="tag y">🔒 Dikunci</span>' : '<span class="tag g">Terbuka</span>'} ${staff && !visible ? '<span class="tag">🙈 Disembunyikan dari siswa</span>' : ''}${staff && bmOn ? ' <span class="bmk">Pertemuan ditandai</span>' : ''}` : '';
+    const mini = r && r.total ? `<div class="tm-mini${staff ? '' : ' me'}" title="${staff ? 'Rata-rata penyelesaian siswa pada pertemuan ini' : 'Progres belajar Anda pada pertemuan ini'}"><span>${staff ? 'Siswa selesai' : 'Selesai'} <b>${r.pct}%</b>${staff ? '' : ` • ${r.done}/${r.total}`}</span><div class="bar"><i style="width:${r.pct}%"></i></div></div>` : '';
+    const brk = r && r.total ? `<div class="tm-break">${['materi', 'tugas', 'asesmen'].filter(t => r.t[t][1]).map(t => `<span>${TIPE[t][0]} ${TIPE[t][1]} ${staff ? Math.round(r.t[t][0] * 100 / r.t[t][1]) + '% siswa selesai' : r.t[t][0] + '/' + r.t[t][1] + (t === 'materi' ? ' dibaca/selesai' : t === 'tugas' ? ' dikumpulkan' : ' ujian selesai')}</span>`).join('')}</div>` : '';
+    const head = m ? `<div class="timeline-head"><button type="button" class="tm-toggle" data-ttoggle="${esc(m.Pertemuan)}" aria-expanded="${isOpen}" aria-controls="tmb-${esc(m.Pertemuan)}"><span class="tm-chev" aria-hidden="true">▸</span><span class="tm-title"><span class="tm-name">Pertemuan ${esc(m.Pertemuan)}</span>${tags}</span></button>${mini}${staff ? seg(st, 'mseg', `data-meet="${esc(m.Pertemuan)}"`) : ''}</div>`
+      : `<div class="timeline-head"><div><h3>Belum dikelompokkan</h3></div></div>`;
+    const tools = staff && m ? `<div class="timeline-actions" style="margin-bottom:12px"><button class="btn sm ${executed ? 'ghost' : ''}" data-texec="${executed ? '0' : '1'}" data-meet="${esc(m.Pertemuan)}">${executed ? 'Batalkan “sudah dilaksanakan”' : '✔ Tandai sudah dilaksanakan'}</button><button class="btn sm bmk-btn${bmOn ? ' on' : ''}" data-tbookmark="${esc(m.Pertemuan)}" aria-pressed="${bmOn}">${bmOn ? '🔖 Hapus penanda' : '🔖 Tandai pertemuan'}</button><button class="btn ghost sm" data-tedit="${esc(m.Pertemuan)}">Ubah status &amp; room</button>${['materi', 'tugas', 'asesmen'].map(type => `<button class="btn sm" data-taddpost="${type}" data-meeting="${esc(m.Pertemuan)}">+ ${TIPE[type][1]}</button>`).join('')}</div>` : '';
+    const rooms = m ? `<div class="meeting-room">${staff ? `<button class="btn sm" data-zcreate="${esc(m.Pertemuan)}">Buat room Zoom</button>` : ''}${staff || !locked ? `<button class="btn sm" data-zjoin="${esc(m.Pertemuan)}">Gabung Zoom di sini</button><button class="btn ghost sm" data-zleave="1">Keluar Zoom</button><small class="mut">Tampilan Zoom dirancang untuk browser desktop; perangkat seluler tidak dijamin.</small><div class="zoom-root" hidden style="width:100%;min-height:500px"></div>` : ''}</div>` : '';
+    const link = m && m.Room && (staff || !locked) ? `<div class="meeting-room"><span>🎥 Pertemuan daring</span><a class="btn sm" href="${esc(m.Room)}" target="_blank" rel="noopener noreferrer">Buka Zoom / Google Meet ↗</a><small class="mut">Rapat terbuka di layanan penyedia.</small></div>` : '';
+    return `<section class="timeline-meeting${bmOn ? ' bm' : ''}${cls}${isOpen ? '' : ' tm-closed'}" ${m ? `id="tlm-${esc(m.Pertemuan)}" data-meeting="${esc(m.Pertemuan)}"` : ''}>${head}<div class="tm-body"${m ? ` id="tmb-${esc(m.Pertemuan)}"` : ''}>${tools}${brk}${rooms}${link}${locked && !staff ? '<div class="tl-locknote">🔒 Pertemuan ini dikunci. Isinya dibuka oleh guru pada waktunya.</div>' : ''}${posts.map(card).join('') || '<div class="empty">Belum ada item di bagian ini.</div>'}<div class="tl-end"></div></div></section>`;
   }).join('') || '<div class="panel empty">Belum ada item di bagian ini.</div>';
-  return (toc ? `<nav class="tl-toc" aria-label="Daftar isi pertemuan">${toc}</nav>` : '') + `<div class="tl-wrap">${body}</div>`;
+  return (toc ? `<nav class="panel tl-toc" aria-label="Daftar isi pertemuan"><h4>📑 Daftar isi — klik untuk membuka pertemuan</h4><ul class="toc-list">${toc}</ul></nav>` : '') + `<div class="tl-wrap">${body}</div>`;
+}
+// Rekapitulasi di atas daftar isi. Konten "disembunyikan" = item atau pertemuannya disembunyikan; "dikunci" = item atau pertemuannya dikunci.
+function lmsRecap(D, staff) {
+  const ms = D.meetings || [], mOf = n => ms.find(m => String(m.Pertemuan) === String(n));
+  let hid = 0, lock = 0;
+  D.posts.forEach(p => {
+    const m = mOf(p.Pertemuan), a = p.Terkunci ? 'kunci' : (p.Akses || 'tampil'), mh = m && !timelineFlag(m.Visible, true), ml = m && timelineFlag(m.Locked, false);
+    if (a === 'sembunyi' || mh) hid++; else if (a === 'kunci' || ml) lock++;
+  });
+  const card = (ic, n, label, sub, color) => `<div class="kr-card" style="--kc:${color}"><div class="kr-ic" aria-hidden="true">${ic}</div><div><b>${n}</b><span>${label}</span><small>${sub}</small></div></div>`;
+  return `<div class="krecap${staff ? '' : ' c3'}" aria-label="Rekapitulasi grup kelas">` +
+    card('🗓️', ms.length, 'Pertemuan', 'Jumlah pertemuan di kelas ini', '#2a7de1') +
+    card('📚', D.posts.length, 'Total Konten', `${D.posts.filter(p => p.Tipe === 'materi').length} materi • ${D.posts.filter(p => p.Tipe === 'tugas').length} tugas • ${D.posts.filter(p => p.Tipe === 'asesmen').length} asesmen`, '#22a06b') +
+    card('🔒', staff ? hid + lock : lock, staff ? 'Disembunyikan/Dikunci' : 'Dikunci', staff ? `🙈 ${hid} disembunyikan • 🔒 ${lock} dikunci` : 'Dibuka guru pada waktunya', '#d9a400') +
+    (staff ? card('👥', D.members.length, 'Jumlah Siswa', 'Anggota grup kelas ini', '#7c5cf0') : '') + '</div>';
 }
 function drawKelas() {
   const D = KL.D, k = D.k, staff = S.user.Role !== 'siswa';
@@ -1791,16 +1867,16 @@ function drawKelas() {
   $('#main').innerHTML = '<div id="kroot">' + head(esc(k.Nama), `${esc(k.Program)} • ${esc(k.PaketNama)}${k.Kelompok ? ' • ' + esc(k.Kelompok) : ''} • Pengajar: ${esc(k.Pengajar)}`, '<button class="btn ghost" id="kback">‹ Semua grup kelas</button>') +
     (() => {
       const ms = D.meetings || [], exec = ms.filter(m => timelineFlag(m.Executed, false)).length, pct = Math.max(0, Math.min(100, Number(k.persen) || 0));
-      const open = D.posts.filter(p => !p.Terkunci), done = open.filter(p => p.done).length, mine = open.length ? Math.round(done * 100 / open.length) : 0;
-      return `<div class="panel class-progress"><div><span>Program berjalan • ${exec} dari ${ms.length} pertemuan dilaksanakan</span><b>${pct}%</b></div><div class="bar"><i style="width:${pct}%"></i></div></div>` +
-        (staff ? '' : `<div class="panel class-progress me"><div><span>Progres belajar Anda • ${done} dari ${open.length} item selesai</span><b>${mine}%</b></div><div class="bar"><i style="width:${mine}%"></i></div></div>`);
+      const r = lmsStat(D.posts, staff), det = ['materi', 'tugas', 'asesmen'].filter(t => r.t[t][1]).map(t => `${TIPE[t][0]} ${staff ? Math.round(r.t[t][0] * 100 / r.t[t][1]) + '%' : r.t[t][0] + '/' + r.t[t][1]}`).join(' • ');
+      return `<div class="bars2"><div class="panel class-progress"><div><span>Program berjalan • ${exec} dari ${ms.length} pertemuan dilaksanakan</span><b>${pct}%</b></div><div class="bar"><i style="width:${pct}%"></i></div></div>` +
+        `<div class="panel class-progress me"><div><span>${staff ? 'Penyelesaian siswa (rata-rata kelas)' : 'Progres belajar Anda'} • ${staff ? 'materi dibaca, tugas dikumpulkan, ujian selesai' : r.done + ' dari ' + r.total + ' item selesai'}</span><b>${r.pct}%</b></div><div class="bar"><i style="width:${r.pct}%"></i></div>${det ? `<small class="mut" style="display:block;margin-top:6px">${det}</small>` : ''}</div></div>`;
     })() +
     (k.Deskripsi ? `<div class="panel tx" style="margin-top:0">${autolink(k.Deskripsi)}</div>` : '') +
-    `<div class="bookmark"><button class="btn ghost sm" id="knote">📝 Buka catatan pribadi</button>${staff ? `<span class="bmk">Materi terakhir diberikan</span><select id="kbookmark"><option value="">Belum ditandai</option>${D.posts.filter(p => p.Tipe === 'materi').map(p => `<option value="${esc(p.ID)}" ${D.bookmarkPostID === p.ID ? 'selected' : ''}>${esc(p.Judul)}</option>`).join('')}</select>` : ''}</div>` +
-    (staff ? '<div class="panel" style="display:flex;gap:10px;flex-wrap:wrap;align-items:center"><b>Tambah ke kelas:</b><button class="btn sm" data-add="materi">+ Materi</button><button class="btn sm" data-add="tugas">+ Tugas</button><button class="btn sm" data-add="asesmen">+ Asesmen</button><span style="flex:1"></span><button class="btn sm" id="krekap" style="background:#7c5cf0">📊 Rekap Tugas</button></div>' : '') +
+    lmsRecap(D, staff) +
+    (staff ? `<div class="kbar"><button class="btn sm" id="krekap" style="background:#7c5cf0">📊 Rekap Tugas</button><div class="kb-r"><span class="bmk">Materi terakhir diberikan</span><select id="kbookmark" aria-label="Materi terakhir diberikan"><option value="">Belum ditandai</option>${D.posts.filter(p => p.Tipe === 'materi').map(p => `<option value="${esc(p.ID)}" ${D.bookmarkPostID === p.ID ? 'selected' : ''}>${esc(p.Judul)}</option>`).join('')}</select></div></div>` : '') +
     tabBar('kelas', 'tab', tabs, KL.tab) +
     (KL.tab === 'anggota' ? `<div class="panel tw"><table><tr><th>Nama</th><th>Username</th><th>Kelompok</th></tr>${D.members.map(m => `<tr><td><b>${esc(m.Nama)}</b></td><td>${esc(m.Username)}</td><td>${esc(m.Kelompok || '-')}</td></tr>`).join('') || '<tr><td colspan="3" class="empty">Belum ada siswa dengan paket ini.</td></tr>'}</table></div>`
-      : timelineHtml(D, list, staff)) + '</div>';
+      : timelineHtml(D, list, staff)) + '<button class="fab-note" id="knote" type="button" aria-label="Buka catatan pribadi"><i>📝</i><span>Catatan Pribadi</span></button></div>';
   const bookmark = $('#kbookmark'); if (bookmark) bookmark.onchange = async () => { const previous = D.bookmarkPostID, value = bookmark.value; bookmark.disabled = true; try { await api('saveBookmark', {ID: k.ID, PostID: value}); D.bookmarkPostID = value; drawKelas(); toast('Penanda tersimpan'); } catch (e) { bookmark.value = previous || ''; fail(e); } finally { bookmark.disabled = false; } };
   $('#kroot').onchange = e => {
     const select = e.target.closest('[data-tmove]'); if (!staff || !select) return;
@@ -1813,7 +1889,7 @@ function drawKelas() {
     const spot = (sec, y) => { const items = Array.from(sec.querySelectorAll('.tl-item[data-pid]')).filter(i => i.dataset.pid !== dragId); for (let n = 0; n < items.length; n++) { const r = items[n].getBoundingClientRect(); if (y < r.top + r.height / 2) return {el: items[n], pos: n + 1}; } return {el: sec.querySelector('.tl-end'), pos: 999999}; };
     root.ondragstart = e => { const h = e.target.closest && e.target.closest('.dnd-handle'); if (!h) return; const it = h.closest('.tl-item'); dragId = it.dataset.pid; e.dataTransfer.effectAllowed = 'move'; try { e.dataTransfer.setData('text/plain', dragId); e.dataTransfer.setDragImage(it, 24, 24); } catch (x) {} setTimeout(() => it.classList.add('dragging'), 0); };
     root.ondragend = () => { dragId = null; clear(); };
-    root.ondragover = e => { if (!dragId) return; const sec = e.target.closest('.timeline-meeting[data-meeting]'); if (!sec) return; e.preventDefault(); e.dataTransfer.dropEffect = 'move'; clear(); const dr = root.querySelector('.tl-item[data-pid="' + dragId + '"]'); if (dr) dr.classList.add('dragging'); sec.classList.add('dnd-over'); const sp = spot(sec, e.clientY); if (sp.el) sp.el.classList.add('dnd-before'); };
+    root.ondragover = e => { if (!dragId) return; const sec = e.target.closest('.timeline-meeting[data-meeting]'); if (!sec) return; e.preventDefault(); e.dataTransfer.dropEffect = 'move'; clear(); const dr = root.querySelector('.tl-item[data-pid="' + dragId + '"]'); if (dr) dr.classList.add('dragging'); if (sec.classList.contains('tm-closed')) { sec.classList.remove('tm-closed'); KL.open.add(sec.dataset.meeting); const tb = sec.querySelector('[data-ttoggle]'); if (tb) tb.setAttribute('aria-expanded', 'true'); } sec.classList.add('dnd-over'); const sp = spot(sec, e.clientY); if (sp.el) sp.el.classList.add('dnd-before'); };
     root.ondrop = e => {
       if (!dragId) return; const sec = e.target.closest('.timeline-meeting[data-meeting]'); if (!sec) return; e.preventDefault();
       const id = dragId, sp = spot(sec, e.clientY), n = Number(sec.dataset.meeting); dragId = null; clear();
@@ -1825,13 +1901,18 @@ function drawKelas() {
     if (staff && t.dataset.zcreate) { t.disabled = true; try { await api('createZoomMeeting', {KelasID: k.ID, Pertemuan: Number(t.dataset.zcreate)}); toast('Room Zoom siap.'); await kelasDetail(); } catch (err) { fail(err); } finally { t.disabled = false; } return; }
     if (t.dataset.zjoin) return zoomJoin(t, t.dataset.zjoin);
     if (t.dataset.zleave) { await zoomLeave(); const root = t.closest('.timeline-meeting').querySelector('.zoom-root'); if (root) { root.innerHTML = ''; root.hidden = true; } return; }
-    if (t.dataset.toc) { const el = $('#tlm-' + t.dataset.toc); if (el) el.scrollIntoView({behavior: 'smooth', block: 'start'}); return; }
-    if (staff && (t.dataset.mseg || t.dataset.iseg || t.dataset.mall || t.dataset.texec)) {
+    const setOpen = (n, on) => {
+      const sec = $('#tlm-' + n); if (!sec) return; sec.classList.toggle('tm-closed', !on);
+      const b = sec.querySelector('[data-ttoggle]'); if (b) b.setAttribute('aria-expanded', String(on));
+      if (on) { KL.open.add(String(n)); try { localStorage.setItem('ca_kl_open_' + S.user.Username + '_' + k.ID, String(n)); } catch (x) {} } else KL.open.delete(String(n));
+    };
+    if (t.dataset.ttoggle) { const sec = $('#tlm-' + t.dataset.ttoggle); if (sec) setOpen(t.dataset.ttoggle, sec.classList.contains('tm-closed')); return; }
+    if (t.dataset.toc) { setOpen(t.dataset.toc, true); const el = $('#tlm-' + t.dataset.toc); if (el) el.scrollIntoView({behavior: 'smooth', block: 'start'}); return; }
+    if (staff && (t.dataset.mseg || t.dataset.iseg || t.dataset.texec)) {
       const box = t.closest('.seg') || t; box.querySelectorAll('button').forEach(b => { b.disabled = true; }); t.disabled = true;
       let job;
       if (t.dataset.mseg) job = api('savePertemuan', {KelasID: k.ID, Pertemuan: Number(t.dataset.meet), Visible: t.dataset.mseg !== 'sembunyi', Locked: t.dataset.mseg === 'kunci'});
       else if (t.dataset.iseg) job = api('setAkses', {ID: t.dataset.post, Akses: t.dataset.iseg});
-      else if (t.dataset.mall) job = api('setAkses', {KelasID: k.ID, Pertemuan: Number(t.dataset.meet), Akses: t.dataset.mall});
       else job = api('savePertemuan', {KelasID: k.ID, Pertemuan: Number(t.dataset.meet), Executed: t.dataset.texec === '1'});
       return job.then(() => { toast('Tersimpan'); return kelasDetail(); }).catch(err => { fail(err); box.querySelectorAll('button').forEach(b => { b.disabled = false; }); t.disabled = false; });
     }
