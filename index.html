@@ -29,7 +29,8 @@ button,input,select,textarea{font:inherit;color:inherit}
 #login .lside img.ld{opacity:1}
 #login .rside{display:grid;place-items:center;padding:40px 28px;position:relative;z-index:1;background:none}
 #login .lcard{width:100%;max-width:470px;background:rgba(255,255,255,.94);border:1px solid rgba(42,125,225,.12);border-radius:24px;padding:38px 42px;box-shadow:0 18px 55px rgba(18,49,92,.12)}
-#login .lcard h2{font:600 36px 'Cormorant Garamond',Georgia,serif;color:var(--ink);text-align:center;margin-bottom:4px}
+#login .lcard h2{font:800 38px/1.15 'Bricolage Grotesque',Figtree,system-ui,sans-serif;letter-spacing:-.6px;text-align:center;margin:0 0 14px;padding-bottom:14px;position:relative;color:var(--royal);background:linear-gradient(100deg,color-mix(in srgb,var(--royal) 62%,#000) 0%,var(--royal) 55%,color-mix(in srgb,var(--brass) 70%,var(--royal)) 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+#login .lcard h2::after{content:'';position:absolute;left:50%;bottom:0;width:64px;height:5px;margin-left:-32px;border-radius:99px;background:linear-gradient(90deg,var(--royal),var(--brass))}
 #login .lcard>p:first-of-type{text-align:center;font-size:15px}
 #login .btn.full{border-radius:999px;background:linear-gradient(135deg,#1475d1,#1262b4);box-shadow:0 8px 18px rgba(42,125,225,.24)}
 .sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;padding:0}
@@ -71,17 +72,17 @@ button,input,select,textarea{font:inherit;color:inherit}
  #login .lside .quote{width:min(310px,78vw);margin-top:4px}
  #login .rside{place-items:start center;padding:14px 18px max(44px,env(safe-area-inset-bottom))}
  #login .lcard{max-width:460px;padding:30px 24px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-top:4px solid var(--brass)}
- #login .lcard h2{font-size:32px}
+ #login .lcard h2{font-size:33px}
 }
 @media(min-width:601px) and (max-width:900px){
  #login .lside{padding-top:max(44px,env(safe-area-inset-top))}
  #login .lside .logo4{width:min(330px,46vw)}
  #login .lside .quote{width:min(400px,58vw)}
  #login .lcard{max-width:500px;padding:36px 38px}
- #login .lcard h2{font-size:36px}
+ #login .lcard h2{font-size:37px}
  .ldeco .st{width:22px;height:22px}
 }
-@media(max-width:380px){#login .lcard{padding:26px 18px}#login .lcard h2{font-size:29px}}
+@media(max-width:380px){#login .lcard{padding:26px 18px}#login .lcard h2{font-size:30px}}
 .brand{background:linear-gradient(160deg,var(--royal),color-mix(in srgb,var(--royal) 55%,#8fd0ff));color:#fff;padding:56px;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden}
 .brand>*{position:relative;z-index:1}
 .brand::before{content:"";position:absolute;left:0;right:0;top:0;height:24px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.7) 0 2px,transparent 2px 14px)}
@@ -197,6 +198,7 @@ input[type=color]{padding:3px;height:42px;cursor:pointer}
 .cert-inner{position:absolute;left:150px;right:150px;top:54px;bottom:62px;display:flex;flex-direction:column;align-items:center;overflow:hidden}
 .cert-inner>*{flex:none}
 .cert-logo{height:100px;max-width:300px;object-fit:contain;margin-bottom:8px}.cert-nologo{height:34px}
+.cert .cert-logo.cert-mono{background:none!important;padding:0!important;box-shadow:none!important;border-radius:0!important;filter:none!important}
 .cert-kicker{font-size:15px;letter-spacing:6px;text-transform:uppercase;font-weight:700;color:var(--accent)}
 .cert h1,.cert-name,.cert-sign b,.cert-sign span{width:100%;white-space:nowrap;overflow:hidden}
 .cert h1{font:600 47px/1.2 'Cormorant Garamond',Georgia,serif;letter-spacing:2px;margin:auto 0 8px;padding-top:6px;color:var(--head)}
@@ -518,7 +520,7 @@ tr.kmrow td>div>span:last-child{font-weight:700;color:var(--royal);font-size:13p
 .radar{width:100%;max-width:440px}.rdw{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
 .rd{display:flex;gap:22px;align-items:center;flex-wrap:wrap;animation:rdIn .6s ease both}.rdp{animation:rdGrow .9s cubic-bezier(.2,.8,.2,1) both}
 @keyframes rdIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}@keyframes rdGrow{from{transform:scale(.2);opacity:0}to{transform:none;opacity:1}}
-.pie{display:flex;gap:18px;align-items:center;flex-wrap:wrap}.pie svg{width:180px;flex:none}.pl div{display:flex;gap:8px;align-items:center;margin:4px 0}.pl i{width:12px;height:12px;border-radius:4px;flex:none}
+.pie{display:flex;flex-direction:column;gap:16px;align-items:center;justify-content:center;text-align:center;padding:4px 0 2px}.pie svg{width:min(230px,78%);height:auto;flex:none;display:block;margin:0 auto;filter:drop-shadow(0 6px 14px rgba(18,49,92,.12))}.pl{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;max-width:100%}.pl div{display:flex;gap:8px;align-items:center;margin:0;white-space:nowrap}.pl i{width:12px;height:12px;border-radius:4px;flex:none}
 .lg{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mute)}.lg i{display:inline-block;width:10px;height:10px;border-radius:99px;margin-right:6px}.lchart{width:100%}
 .sc{flex-wrap:wrap;justify-content:flex-end}.sc button{width:34px;height:34px}
 /* Badge bookmark */
@@ -2149,6 +2151,7 @@ const rec = n => n == null ? '-' : n >= 90 ? 'Enrichment' : n >= 70 ? 'Continue'
 const REC = {Continue: 'melanjutkan ke materi berikutnya', Reinforcement: 'memperkuat konsep yang belum dikuasai', Enrichment: 'mengikuti materi pengayaan'};
 const today = () => new Date().toISOString().slice(0, 10);
 // Logo & slogan halaman login diambil dari yang diunggah di Pengaturan; bila kosong memakai gambar bawaan di folder assets.
+// Halaman login memakai Logo HD (versi WebP tajam dari logo utama) lebih dulu, lalu Logo Deskripsi Center, lalu gambar bawaan.
 let loginImgDone = false;
 function loginImgs(center, slogan) {
   const set = (sel, u) => document.querySelectorAll(sel).forEach(e => { if (e.getAttribute('src') !== u) e.src = u; });
@@ -2157,6 +2160,53 @@ function loginImgs(center, slogan) {
 }
 // Bila server belum menjawab (kunjungan pertama / server lambat), tampilkan gambar bawaan agar halaman tidak kosong.
 setTimeout(() => { if (!loginImgDone) loginImgs('', ''); }, 1500);
+
+/* ---------- Logo transparan 1 warna (LogoMono) ----------
+   Disimpan sebagai bentuk hitam + transparansi. Saat dipakai diwarnai ulang lewat canvas:
+   latar terang -> versi gelap (turunan warna utama), latar gelap -> putih. Hasilnya <img> data URL biasa,
+   sehingga ikut terunduh pada sertifikat/PDF (tidak memakai CSS mask atau pseudo-element). */
+const MONO = {src: '', dark: '', out: null, ready: Promise.resolve()};
+const monoRgb = h => { h = /^#[0-9a-f]{6}$/i.test(String(h || '')) ? h : '#2a7de1'; return [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16)); };
+const monoHex = a => '#' + a.map(v => Math.max(0, Math.min(255, Math.round(v))).toString(16).padStart(2, '0')).join('');
+const monoLum = rgb => { const [r, g, b] = rgb.map(v => { v /= 255; return v <= .03928 ? v / 12.92 : Math.pow((v + .055) / 1.055, 2.4); }); return .2126 * r + .7152 * g + .0722 * b; };
+// Warna dominan gelap: warna utama dicampur gelap sampai cukup kontras di atas latar putih.
+const monoDarkOf = s => { const a = monoRgb(s && s.WarnaUtama), k = [11, 22, 48]; let t = .45, c = a.map((v, i) => v + (k[i] - v) * t); while (monoLum(c) > .12 && t < .9) { t += .07; c = a.map((v, i) => v + (k[i] - v) * t); } return monoHex(c); };
+const monoTint = (src, color) => new Promise((ok, no) => {
+  const i = new Image();
+  i.onload = () => { const cv = document.createElement('canvas'); cv.width = i.naturalWidth; cv.height = i.naturalHeight; const x = cv.getContext('2d'); x.drawImage(i, 0, 0); x.globalCompositeOperation = 'source-in'; x.fillStyle = color; x.fillRect(0, 0, cv.width, cv.height); ok(cv.toDataURL('image/png')); };
+  i.onerror = () => no(new Error('Logo transparan tidak dapat dibaca.'));
+  i.src = src;
+});
+// tone: 'dark' (untuk latar terang) atau 'light' (untuk latar gelap)
+const monoSrc = tone => MONO.out ? (tone === 'light' ? MONO.out.light : MONO.out.dark) : '';
+const monoToneFor = bg => { const m = String(bg || '').match(/^#[0-9a-f]{6}$/i); return (m ? monoLum(monoRgb(bg)) : .9) < .4 ? 'light' : 'dark'; };
+function monoBg(el) {   // warna latar terdekat yang tidak transparan
+  for (let n = el; n && n.nodeType === 1; n = n.parentElement) {
+    const m = getComputedStyle(n).backgroundColor.match(/rgba?\((\d+),\s*(\d+),\s*(\d+)(?:,\s*([\d.]+))?/);
+    if (m && (m[4] === undefined || Number(m[4]) > .5)) return monoHex([+m[1], +m[2], +m[3]]);
+  }
+  return '#ffffff';
+}
+function monoPaint(el) {   // <img data-mono="auto|#rrggbb|dark|light">: pilih versi gelap/terang otomatis menurut latar
+  const v = el.dataset.mono || 'auto', tone = v === 'dark' || v === 'light' ? v : monoToneFor(v === 'auto' ? monoBg(el.parentElement || el) : v), u = monoSrc(tone);
+  if (u) { el.src = u; el.classList.remove('hide'); } else el.classList.add('hide');
+}
+const monoImg = (bg, cls, alt) => { const u = monoSrc(monoToneFor(bg)); return u ? `<img class="${cls || ''}" data-mono="${esc(bg || 'auto')}" src="${u}" alt="${esc(alt || 'Logo')}">` : ''; };
+function monoBuild(s) {
+  const src = s.LogoMono || '', dark = monoDarkOf(s);
+  if (src === MONO.src && dark === MONO.dark) return MONO.ready;
+  MONO.src = src; MONO.dark = dark; MONO.out = null;
+  if (!src) { document.querySelectorAll('img[data-mono]').forEach(monoPaint); return MONO.ready = Promise.resolve(); }
+  MONO.ready = Promise.all([monoTint(src, dark), monoTint(src, '#ffffff')]).then(r => {
+    if (MONO.src !== src) return;
+    MONO.out = {dark: r[0], light: r[1]};
+    document.querySelectorAll('img[data-mono]').forEach(monoPaint);
+  }).catch(() => {});
+  return MONO.ready;
+}
+const IMG_KEYS = ['Logo', 'LogoHD', 'LogoCenter', 'LogoRect', 'LogoSlogan', 'LogoMono', 'QRISImage'];
+let cachedTheme = null;
+try { cachedTheme = JSON.parse(localStorage.getItem('ca_public_theme') || 'null'); } catch (e) {}
 function applyTheme(s) {
   const r = document.documentElement.style; S.cfg = s;
   r.setProperty('--royal', s.WarnaUtama); r.setProperty('--brass', s.WarnaAksen); r.setProperty('--mist', s.WarnaLatar);
@@ -2164,13 +2214,18 @@ function applyTheme(s) {
   const lg = s.Logo || '';
   document.querySelectorAll('img.lgi').forEach(i => { if (lg) { i.src = lg; i.classList.remove('hide'); } else { i.removeAttribute('src'); i.classList.add('hide'); } });
   document.querySelectorAll('.lgf').forEach(e => e.classList.toggle('hide', !!lg));
-  loginImgs(s.LogoCenter, s.LogoSlogan); loginImgDone = true;
+  loginImgs(s.LogoHD || s.LogoCenter, s.LogoSlogan); loginImgDone = true;
   document.querySelectorAll('.dash-logo').forEach(e => e.src = (matchMedia('(max-width:640px)').matches ? s.LogoCenter : s.LogoRect) || (matchMedia('(max-width:640px)').matches ? 'assets/castle-academy-login-logo.webp' : 'assets/castle-academy-logo.png'));
   let ic = document.querySelector('link[rel=icon]');
   if (lg) { if (!ic) { ic = document.createElement('link'); ic.rel = 'icon'; document.head.appendChild(ic); } ic.href = lg; } else if (ic) ic.remove();
-  try { localStorage.setItem('ca_public_theme', JSON.stringify(s)); } catch (e) {}
+  // Pewarnaan logo transparan dan penyimpanan cache ditunda sampai browser senggang agar login/tab tidak tersendat.
+  const idle = window.requestIdleCallback || (f => setTimeout(f, 60));
+  idle(() => {
+    monoBuild(s);
+    try { localStorage.setItem('ca_public_theme', JSON.stringify(s)); } catch (e) { try { const l = Object.assign({}, s); ['LogoHD', 'LogoMono', 'LogoCenter', 'LogoRect', 'LogoSlogan', 'LogoVer'].forEach(k => delete l[k]); localStorage.setItem('ca_public_theme', JSON.stringify(l)); } catch (x) {} }
+  });
 }
-try { const cachedTheme = JSON.parse(localStorage.getItem('ca_public_theme') || 'null'); if (cachedTheme) applyTheme(cachedTheme); } catch (e) {}
+if (cachedTheme) applyTheme(cachedTheme);
 // Logo: dikecilkan di browser (maks. 200px untuk performa optimal) agar muat di satu sel Spreadsheet.
 // Logo dikompres ke WebP: ukuran terbesar dengan kualitas tertinggi yang masih muat di satu sel Spreadsheet (batas server 46.000 karakter).
 // Urutan: lossless (kualitas 1) -> 0,92 -> 0,85 -> 0,8, lalu turun ke ukuran piksel berikutnya. 'max' = sisi terpanjang maksimum (piksel).
@@ -2202,7 +2257,56 @@ async function shrinkLogo(file, max) {
   } finally { URL.revokeObjectURL(url); }
 }
 const logoInfo = () => { const l = shrinkLogo.last; return l ? ` (${l.fmt} ${l.w}×${l.h} px, ${l.kb} KB)` : ''; };
-call('publicSettings').then(s => { applyTheme(s); if (!GAS) diagSet('Server terhubung.', true); }).catch(e => diagSet(e.message, false));
+const loadImgFile = file => new Promise((ok, no) => { const url = URL.createObjectURL(file), i = new Image(); i.onload = () => { URL.revokeObjectURL(url); ok(i); }; i.onerror = () => { URL.revokeObjectURL(url); no(new Error('Gambar tidak dapat dibaca. Pilih file lain.')); }; i.src = url; });
+// Logo HD untuk halaman login: WebP dengan resolusi setinggi mungkin selama muat di anggaran ~96 KB (server menyimpannya dalam beberapa sel).
+// Urutan: ukuran besar + kualitas tinggi lebih dulu; tidak pernah diperbesar melebihi ukuran asli; transparansi dipertahankan.
+const LOGO_HD_BUD = 132000;
+async function makeLogoHD(file) {
+  if (!/^image\/(png|jpeg|webp)$/.test(file.type)) throw new Error('Format logo harus PNG, JPG, atau WebP.');
+  const img = await loadImgFile(file), W = img.naturalWidth, H = img.naturalHeight, big = Math.max(W, H);
+  const cv = document.createElement('canvas'), cx = cv.getContext('2d');
+  let lw = 0, lh = 0;
+  for (const mx of [800, 720, 640, 560, 480, 400]) {
+    const k = Math.min(1, mx / big), w = Math.max(1, Math.round(W * k)), h = Math.max(1, Math.round(H * k));
+    if (w === lw && h === lh) continue;
+    lw = w; lh = h; cv.width = w; cv.height = h; cx.clearRect(0, 0, w, h); cx.imageSmoothingEnabled = true; cx.imageSmoothingQuality = 'high'; cx.drawImage(img, 0, 0, w, h);
+    for (const q of [.95, .9, .85, .8, .72]) {
+      const d = cv.toDataURL('image/webp', q), webp = /^data:image\/webp/.test(d);
+      if (!/^data:image\/(webp|png);base64,/.test(d)) continue;
+      if (d.length <= LOGO_HD_BUD) return {data: d, w, h, kb: Math.round(d.length * .75 / 1024), fmt: webp ? 'WebP' : 'PNG'};
+      if (!webp) break;   // peramban tanpa encoder WebP menghasilkan PNG: kualitas tidak berpengaruh
+    }
+  }
+  throw new Error('Logo terlalu rumit untuk versi HD. Gunakan gambar dengan lebih sedikit warna/detail.');
+}
+// Logo transparan 1 warna: hanya bentuknya (alpha) yang disimpan, warna dibuat ulang saat dipakai (lihat MONO).
+async function makeLogoMono(file) {
+  if (!/^image\/(png|webp)$/.test(file.type)) throw new Error('Logo transparan harus berformat PNG atau WebP (latar transparan).');
+  const img = await loadImgFile(file), W = img.naturalWidth, H = img.naturalHeight, big = Math.max(W, H);
+  const cv = document.createElement('canvas'), cx = cv.getContext('2d', {willReadFrequently: true});
+  let lw = 0, lh = 0;
+  for (const mx of [640, 512, 400, 320, 256]) {
+    const k = Math.min(1, mx / big), w = Math.max(1, Math.round(W * k)), h = Math.max(1, Math.round(H * k));
+    if (w === lw && h === lh) continue;
+    lw = w; lh = h; cv.width = w; cv.height = h; cx.clearRect(0, 0, w, h); cx.imageSmoothingEnabled = true; cx.imageSmoothingQuality = 'high'; cx.drawImage(img, 0, 0, w, h);
+    const im = cx.getImageData(0, 0, w, h), px = im.data; let clear = 0;
+    for (let i = 0; i < px.length; i += 4) { if (px[i + 3] < 250) clear++; px[i] = px[i + 1] = px[i + 2] = 0; }
+    if (clear / (w * h) < .02) throw new Error('Gambar ini tidak transparan (latarnya terisi). Gunakan PNG/WebP dengan latar transparan dan logo satu warna.');
+    cx.putImageData(im, 0, 0);
+    for (const q of [1, .92, .85, .75]) {
+      const d = cv.toDataURL('image/webp', q);
+      if (!/^data:image\/(webp|png);base64,/.test(d)) continue;
+      if (d.length <= 44000) return {data: d, w, h, kb: Math.round(d.length * .75 / 1024)};
+      if (!/^data:image\/webp/.test(d)) break;
+    }
+  }
+  throw new Error('Logo transparan terlalu rumit. Gunakan bentuk yang lebih sederhana.');
+}
+// Server hanya mengirim gambar (logo/slogan/QRIS) bila versinya berbeda dari yang sudah tersimpan di perangkat ini.
+call('publicSettings', (cachedTheme && cachedTheme.LogoVer) || '').then(s => {
+  if (s.ImgSame && cachedTheme) IMG_KEYS.forEach(k => { s[k] = cachedTheme[k] || ''; });
+  delete s.ImgSame; applyTheme(s); if (!GAS) diagSet('Server terhubung.', true);
+}).catch(e => diagSet(e.message, false));
 
 /* ---------- Daftar Program Paket ---------- */
 const termAmt = pk => Math.ceil(pk.Harga / pk.Termin);
@@ -2403,15 +2507,21 @@ async function vKantin() {
   if (!staff) { $('#main').innerHTML = head('Kantin', 'Akses kantin hanya tersedia untuk staf dan admin.'); return; }
 
   $('#main').innerHTML = head('Kantin Siswa', 'Point of Sale kasir, registrasi produk, stok, pembelanjaan, keuangan, piutang/hutang, dan rekapitulasi laporan.', '') +
-    tabBar('kantin', 'kt', KAN_TABS, tab) + '<div id="kbody"></div>';
+    tabBar('kantin', 'kt', KAN_TABS, tab) + '<div id="krange"></div><div id="kbody"></div>';
 
   document.querySelectorAll('[data-kt]').forEach(b => b.onclick = () => { S.kanTab = b.dataset.kt; vKantin(); });
 
   const currentNav = navVersion;
   try {
     if (tab === 'laporan') { await kLaporan(currentNav); return; }
-    const D = await api('kantinData', {Tab: tab === 'purchase' ? 'pembelanjaan' : tab});
+    const D = await api('kantinData', {Tab: tab === 'purchase' ? 'pembelanjaan' : tab, Rentang: S.kanRange || '3'});
     if (S.view !== 'kantin' || (S.kanTab || 'pos') !== tab || navVersion !== currentNav) return;
+    // Database Kantin terpisah per bulan: daftar transaksi memuat beberapa bulan terakhir; pilih rentang lain di sini.
+    if (D.Meta && D.Meta.Split && $('#krange')) {
+      const cur = D.Meta.Rentang || '3', opt = [['1', 'Bulan ini'], ['3', '3 bulan terakhir'], ['6', '6 bulan terakhir'], ['12', '12 bulan terakhir'], ['semua', 'Semua bulan']];
+      $('#krange').innerHTML = `<div class="panel" style="padding:10px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap"><label for="krsel" style="margin:0">Data dimuat</label><select id="krsel" style="width:auto">${opt.map(o => `<option value="${o[0]}" ${o[0] === cur ? 'selected' : ''}>${o[1]}</option>`).join('')}</select><small class="mut">Data tiap bulan disimpan di spreadsheet terpisah; memuat lebih banyak bulan lebih lambat.</small></div>`;
+      $('#krsel').onchange = e => { S.kanRange = e.target.value; vKantin(); };
+    } else if ($('#krange')) $('#krange').innerHTML = '';
     if (tab === 'pos') await kPOS(D);
     else if (tab === 'produk') await kProduk(D);
     else if (tab === 'stok') await kStok(D);
@@ -5104,7 +5214,9 @@ const certDate = v => { const d = new Date(String(v) + 'T00:00:00'); return isNa
 
 function certHtml(c) {
   const d = Math.max(1, Math.min(6, Number(c.Desain) || 1)), col = certColors(d, certHex(c.WarnaUtama, '#12315c'), certHex(c.WarnaAksen, '#d6a638'));
-  const logo = certLogo(c), name = c.NamaSiswa || 'Nama Siswa', title = c.Judul || 'Sertifikat Penyelesaian Program';
+  const mono = c.Logo === 'LogoMono' && !!MONO.out,
+    // Logo transparan: terang di atas latar gelap (Navy Mewah, atau pita utama gelap), gelap di atas latar lain.
+    logo = mono ? monoSrc(d === 1 || (d === 4 && monoLum(monoRgb(col.cp)) < .4) ? 'light' : 'dark') : certLogo(c.Logo === 'LogoMono' ? Object.assign({}, c, {Logo: 'Logo'}) : c), name = c.NamaSiswa || 'Nama Siswa', title = c.Judul || 'Sertifikat Penyelesaian Program';
   const sign = (n, role) => `<div class="cert-sign"><b data-fit="12">${esc(n)}</b><span data-fit="10">${esc(role)}</span></div>`;
   const date = `<b>${esc(certDate(c.Tanggal || today()))}</b><span>Tanggal penerbitan</span>`;
   const seal = `<img class="cert-seal" src="${certSeal(col)}" alt="">`;
@@ -5113,7 +5225,7 @@ function certHtml(c) {
   const foot = c.PenandaTangan2
     ? `<div class="cert-foot two">${first}<div class="cert-mid">${seal}<div class="cert-when">${date}</div></div>${sign(c.PenandaTangan2, c.Jabatan2 || 'Kepala Program')}</div>`
     : `<div class="cert-foot one"><div class="cert-sign cert-date">${date}</div><div class="cert-mid">${seal}</div>${first}</div>`;
-  return `<div class="cert d${d}" style="--ink:${col.ink};--head:${col.head};--mute:${col.mute};--line:${col.line};--chip:${col.chip};--cp:${col.cp};--ca:${col.ca};--accent:${col.accent || col.head}"><img class="cert-art" src="${certArt(d, col)}" alt=""><div class="cert-inner">${logo ? `<img class="cert-logo" src="${esc(logo)}" alt="Castle Academy" onerror="this.remove()">` : '<div class="cert-nologo"></div>'}<div class="cert-kicker">Castle Academy</div><h1 data-fit="28">${esc(title)}</h1><div class="cert-given">Diberikan dengan bangga kepada</div><div class="cert-name" data-fit="34">${esc(name)}</div><div class="cert-rule"></div><p class="cert-desc">atas partisipasi dan keberhasilannya dalam program <b>${esc(c.Program || 'Program Pembelajaran')}</b>${c.Paket ? ` paket <b>${esc(c.Paket)}</b>` : ''}. Semoga pencapaian ini menjadi langkah awal untuk terus belajar dan berkembang.</p><div class="cert-meta">${[c.Jenjang, c.Kelas, c.Kelompok].filter(Boolean).map(x => `<span>${esc(x)}</span>`).join('')}</div>${foot}</div><div class="cert-no">No. ${esc(c.Nomor || 'PRATINJAU')}</div></div>`;
+  return `<div class="cert d${d}" style="--ink:${col.ink};--head:${col.head};--mute:${col.mute};--line:${col.line};--chip:${col.chip};--cp:${col.cp};--ca:${col.ca};--accent:${col.accent || col.head}"><img class="cert-art" src="${certArt(d, col)}" alt=""><div class="cert-inner">${logo ? `<img class="cert-logo${mono ? ' cert-mono' : ''}" src="${esc(logo)}" alt="Castle Academy" onerror="this.remove()">` : '<div class="cert-nologo"></div>'}<div class="cert-kicker">Castle Academy</div><h1 data-fit="28">${esc(title)}</h1><div class="cert-given">Diberikan dengan bangga kepada</div><div class="cert-name" data-fit="34">${esc(name)}</div><div class="cert-rule"></div><p class="cert-desc">atas partisipasi dan keberhasilannya dalam program <b>${esc(c.Program || 'Program Pembelajaran')}</b>${c.Paket ? ` paket <b>${esc(c.Paket)}</b>` : ''}. Semoga pencapaian ini menjadi langkah awal untuk terus belajar dan berkembang.</p><div class="cert-meta">${[c.Jenjang, c.Kelas, c.Kelompok].filter(Boolean).map(x => `<span>${esc(x)}</span>`).join('')}</div>${foot}</div><div class="cert-no">No. ${esc(c.Nomor || 'PRATINJAU')}</div></div>`;
 }
 
 // Kecilkan tulisan yang terlalu panjang agar tidak terpotong dan tidak mendorong tanda tangan.
@@ -5190,7 +5302,7 @@ function certForm(c, students, pks) {
   const groups = [...new Set(students.map(s => s.Kelompok).filter(Boolean))].sort(), editing = !!c.ID;
   const initial = Object.assign({Judul: 'Sertifikat Penyelesaian Program', Program: '', Jenjang: '', Kelas: '', Paket: '', Kelompok: '', Username: '', Tanggal: today(), PenandaTangan: S.user.Nama, Jabatan: 'Pengelola Castle Academy', PenandaTangan2: '', Jabatan2: 'Kepala Program', Desain: 1, WarnaUtama: '#12315c', WarnaAksen: '#d6a638', Logo: 'Logo', PaketID: ''}, c);
   let currentDesign = Number(initial.Desain) || 1;
-  const body = `<div class="cert-toolbar"><div class="cert-form"><h3>Data penerima</h3>${editing ? `<input type="hidden" id="cfid" value="${esc(c.ID)}">` : `<div class="row">${sel('cfmode', 'Penerima', '<option value="one">Satu siswa</option><option value="group">Satu kelompok</option>')}${sel('cfgroup', 'Kelompok', '<option value="">Pilih kelompok</option>' + groups.map(x => `<option value="${esc(x)}">${esc(x)}</option>`).join(''))}</div>`}<div id="cfstudent">${sel('cfuser', 'Nama siswa', '<option value="">Pilih siswa</option>' + students.map(s => `<option value="${esc(s.Username)}" data-name="${esc(s.Nama)}" data-group="${esc(s.Kelompok)}" data-level="${esc(s.Jenjang)}">${esc(s.Nama)} • ${esc(s.Kelompok || '-')}</option>`).join(''))}</div><h3>Isi sertifikat</h3>${fld('cftitle', 'Nama / judul sertifikat', initial.Judul)}<div class="row">${sel('cfpackage', 'Ambil program & paket', '<option value="">Isi manual</option>' + pks.map(p => `<option value="${p.ID}">${esc(p.Program + ' – ' + p.Nama)}</option>`).join(''))}${fld('cfprogram', 'Program', initial.Program)}</div><div class="row">${fld('cfpackageName', 'Nama paket', initial.Paket)}${sel('cflevel', 'Jenjang', '<option value="">Pilih jenjang</option>' + opts(JENJANG, initial.Jenjang))}</div><div class="row">${fld('cfclass', 'Kelas', initial.Kelas)}${fld('cfdate', 'Tanggal', initial.Tanggal, 'date')}</div><div class="row">${fld('cfsigner', 'Nama penanda tangan', initial.PenandaTangan)}${fld('cfrole', 'Jabatan', initial.Jabatan)}</div><div class="row">${fld('cfsigner2', 'Nama penanda tangan 2 (opsional)', initial.PenandaTangan2)}${fld('cfrole2', 'Jabatan 2', initial.Jabatan2)}</div><h3>Logo dan warna</h3><div class="row">${sel('cflogo', 'Logo Castle Academy', [['Logo', 'Logo utama'], ['LogoCenter', 'Logo Deskripsi Center'], ['LogoRect', 'Logo Deskripsi Segi Panjang'], ['', 'Tanpa logo']].map(x => `<option value="${x[0]}" ${initial.Logo === x[0] ? 'selected' : ''}>${x[1]}</option>`).join(''))}${fld('cfprimary', 'Warna utama', initial.WarnaUtama, 'color')}${fld('cfaccent', 'Warna aksen', initial.WarnaAksen, 'color')}</div><h3>Pilih desain</h3><div class="design-grid">${CERT_DESIGNS.map((n, i) => `<button type="button" class="design-choice ${Number(initial.Desain) === i + 1 ? 'on' : ''}" data-design="${i + 1}" style="--cp:${initial.WarnaUtama};--ca:${initial.WarnaAksen}"><i></i>${i + 1}. ${n}</button>`).join('')}</div></div><div><div class="cert-stage" id="cfstage"><div style="transform-origin:top left">${certHtml(initial)}</div></div><p class="mut">Pratinjau F4 landscape. Hasil unduhan akan menyesuaikan ukuran halaman F4.</p></div></div>`;
+  const body = `<div class="cert-toolbar"><div class="cert-form"><h3>Data penerima</h3>${editing ? `<input type="hidden" id="cfid" value="${esc(c.ID)}">` : `<div class="row">${sel('cfmode', 'Penerima', '<option value="one">Satu siswa</option><option value="group">Satu kelompok</option>')}${sel('cfgroup', 'Kelompok', '<option value="">Pilih kelompok</option>' + groups.map(x => `<option value="${esc(x)}">${esc(x)}</option>`).join(''))}</div>`}<div id="cfstudent">${sel('cfuser', 'Nama siswa', '<option value="">Pilih siswa</option>' + students.map(s => `<option value="${esc(s.Username)}" data-name="${esc(s.Nama)}" data-group="${esc(s.Kelompok)}" data-level="${esc(s.Jenjang)}">${esc(s.Nama)} • ${esc(s.Kelompok || '-')}</option>`).join(''))}</div><h3>Isi sertifikat</h3>${fld('cftitle', 'Nama / judul sertifikat', initial.Judul)}<div class="row">${sel('cfpackage', 'Ambil program & paket', '<option value="">Isi manual</option>' + pks.map(p => `<option value="${p.ID}">${esc(p.Program + ' – ' + p.Nama)}</option>`).join(''))}${fld('cfprogram', 'Program', initial.Program)}</div><div class="row">${fld('cfpackageName', 'Nama paket', initial.Paket)}${sel('cflevel', 'Jenjang', '<option value="">Pilih jenjang</option>' + opts(JENJANG, initial.Jenjang))}</div><div class="row">${fld('cfclass', 'Kelas', initial.Kelas)}${fld('cfdate', 'Tanggal', initial.Tanggal, 'date')}</div><div class="row">${fld('cfsigner', 'Nama penanda tangan', initial.PenandaTangan)}${fld('cfrole', 'Jabatan', initial.Jabatan)}</div><div class="row">${fld('cfsigner2', 'Nama penanda tangan 2 (opsional)', initial.PenandaTangan2)}${fld('cfrole2', 'Jabatan 2', initial.Jabatan2)}</div><h3>Logo dan warna</h3><div class="row">${sel('cflogo', 'Logo Castle Academy', [['Logo', 'Logo utama'], ['LogoMono', 'Logo transparan 1 warna (otomatis terang/gelap)'], ['LogoCenter', 'Logo Deskripsi Center'], ['LogoRect', 'Logo Deskripsi Segi Panjang'], ['', 'Tanpa logo']].map(x => `<option value="${x[0]}" ${initial.Logo === x[0] ? 'selected' : ''}>${x[1]}</option>`).join(''))}${fld('cfprimary', 'Warna utama', initial.WarnaUtama, 'color')}${fld('cfaccent', 'Warna aksen', initial.WarnaAksen, 'color')}</div><h3>Pilih desain</h3><div class="design-grid">${CERT_DESIGNS.map((n, i) => `<button type="button" class="design-choice ${Number(initial.Desain) === i + 1 ? 'on' : ''}" data-design="${i + 1}" style="--cp:${initial.WarnaUtama};--ca:${initial.WarnaAksen}"><i></i>${i + 1}. ${n}</button>`).join('')}</div></div><div><div class="cert-stage" id="cfstage"><div style="transform-origin:top left">${certHtml(initial)}</div></div><p class="mut">Pratinjau F4 landscape. Hasil unduhan akan menyesuaikan ukuran halaman F4.</p></div></div>`;
   const ov = modal(editing ? 'Ubah sertifikat' : 'Buat sertifikat', body, async () => {
     const group = editing ? initial.Kelompok : val('cfmode') === 'group' ? val('cfgroup') : '';
     const pk = pks.find(p => p.ID === val('cfpackage')) || {};
@@ -5210,15 +5322,19 @@ function certForm(c, students, pks) {
   mode(); preview();
 }
 /* ---------- Pengaturan ---------- */
-const SK = ['AkunGoogle', 'SpreadsheetID', 'FolderID', 'Nama', 'WarnaUtama', 'WarnaAksen', 'WarnaLatar', 'PertemuanUjian', 'KKM', 'GithubURL', 'TurnURL', 'TurnUser', 'TurnPass', 'Logo', 'LogoCenter', 'LogoRect', 'LogoSlogan', 'QRISImage', 'StrukKertas'];
+const SK = ['AkunGoogle', 'SpreadsheetID', 'FolderID', 'Nama', 'WarnaUtama', 'WarnaAksen', 'WarnaLatar', 'PertemuanUjian', 'KKM', 'GithubURL', 'TurnURL', 'TurnUser', 'TurnPass', 'Logo', 'LogoHD', 'LogoMono', 'LogoCenter', 'LogoRect', 'LogoSlogan', 'QRISImage', 'StrukKertas'];
 async function vSettings() {
   const s = await api('settings'), f = (k, l, t) => fld('s_' + k, l, s[k], t);
   $('#main').innerHTML = head('Pengaturan', 'Kelola sumber data, tampilan, dan aturan program.') +
     `<div class="panel"><h3>Identitas bimbel</h3><div class="idrow"><div class="lgpv" id="lgpv"></div><div class="idf">${f('Nama', 'Nama website / nama bimbel')}
-    <label for="s_logo_f">Logo (PNG, JPG, atau WebP)</label><input type="file" id="s_logo_f" accept="image/png,image/jpeg,image/webp"><input type="hidden" id="s_Logo" value="${esc(s.Logo || '')}">
+    <label for="s_logo_f">Logo (PNG, JPG, atau WebP)</label><input type="file" id="s_logo_f" accept="image/png,image/jpeg,image/webp"><input type="hidden" id="s_Logo" value="${esc(s.Logo || '')}"><input type="hidden" id="s_LogoHD" value="${esc(s.LogoHD || '')}">
     <div class="act" style="margin-top:8px"><button class="btn ghost sm" id="lgx" type="button">Hapus logo</button></div>
-    <small class="mut" style="display:block;margin-top:6px">Gambar dikecilkan otomatis. Logo tampil di bagian atas menu samping; saat menu disembunyikan, logo menjadi tombol di pojok kiri atas. Klik Simpan pengaturan untuk menerapkan.</small></div></div></div>
-    <div class="panel"><h3>Variasi logo aplikasi</h3><p class="mut" style="margin-top:0">Gambar otomatis dikompres ke WebP yang tetap tajam (ukuran dan kualitas dipilih otomatis sampai batas penyimpanan), lalu dipakai aplikasi tanpa unggahan ke folder Assets. Logo Deskripsi Center dan Slogan Logo tampil di halaman login. Kosongkan untuk memakai gambar bawaan.</p><div class="row">${[['LogoCenter', 'Logo Deskripsi Center', 'Logo pada halaman login.'], ['LogoRect', 'Logo Deskripsi segi panjang', 'Logo pada dashboard dan header laporan.'], ['LogoSlogan', 'Slogan Logo', 'Slogan pada halaman login.']].map(x => `<div class="idf"><label for="s_${x[0]}_f">${x[1]}</label><input type="file" id="s_${x[0]}_f" accept="image/png,image/jpeg,image/webp"><input type="hidden" id="s_${x[0]}" value="${esc(s[x[0]] || '')}"><div class="lgpv" id="pv_${x[0]}" style="margin-top:8px"></div><div class="act" style="margin-top:8px"><button class="btn ghost sm" type="button" data-lgx="${x[0]}">Hapus logo</button></div><small class="mut">${x[2]}</small></div>`).join('')}</div></div>
+    <small class="mut" style="display:block;margin-top:6px">Dari satu unggahan ini, aplikasi otomatis membuat dua versi WebP: <b>ikon kecil</b> (menu samping &amp; ikon tab) dan <b>versi HD</b> yang tajam untuk halaman login. Gunakan gambar sebesar mungkin (disarankan minimal 600 px). Klik Simpan pengaturan untuk menerapkan.</small><div id="lgmeta" class="mut" style="font-size:12.5px;margin-top:4px"></div></div></div></div>
+    <div class="panel"><h3>Logo transparan 1 warna</h3><p class="mut" style="margin-top:0">Untuk desain yang latarnya berganti-ganti (mis. sertifikat). Unggah logo <b>satu warna berlatar transparan</b> (PNG/WebP). Aplikasi mewarnainya otomatis: <b>gelap</b> (turunan warna utama) di atas latar terang, dan <b>putih</b> di atas latar gelap.</p>
+    <div class="idrow"><div class="idf"><label for="s_LogoMono_f">Logo transparan (PNG/WebP)</label><input type="file" id="s_LogoMono_f" accept="image/png,image/webp"><input type="hidden" id="s_LogoMono" value="${esc(s.LogoMono || '')}">
+    <div class="act" style="margin-top:8px"><button class="btn ghost sm" type="button" id="lmx">Hapus logo transparan</button></div><small class="mut" id="lmmeta" style="display:block;margin-top:6px"></small></div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap"><div><small class="mut">Di latar terang</small><div class="lgpv" id="pv_mono_l" style="width:150px;height:96px;background:#fff"></div></div><div><small class="mut">Di latar gelap</small><div class="lgpv" id="pv_mono_d" style="width:150px;height:96px;background:#0f2447"></div></div></div></div></div>
+    <div class="panel"><h3>Variasi logo lainnya</h3><p class="mut" style="margin-top:0">Gambar otomatis dikompres ke WebP yang tetap tajam (ukuran dan kualitas dipilih otomatis sampai batas penyimpanan), lalu dipakai aplikasi tanpa unggahan ke folder Assets. Slogan Logo tampil di halaman login. Halaman login memakai versi HD dari logo utama bila ada; Logo Deskripsi Center menjadi cadangannya. Kosongkan untuk memakai gambar bawaan.</p><div class="row">${[['LogoCenter', 'Logo Deskripsi Center', 'Cadangan logo login dan logo dashboard di ponsel.'], ['LogoRect', 'Logo Deskripsi segi panjang', 'Logo pada dashboard dan header laporan.'], ['LogoSlogan', 'Slogan Logo', 'Slogan pada halaman login.']].map(x => `<div class="idf"><label for="s_${x[0]}_f">${x[1]}</label><input type="file" id="s_${x[0]}_f" accept="image/png,image/jpeg,image/webp"><input type="hidden" id="s_${x[0]}" value="${esc(s[x[0]] || '')}"><div class="lgpv" id="pv_${x[0]}" style="margin-top:8px"></div><div class="act" style="margin-top:8px"><button class="btn ghost sm" type="button" data-lgx="${x[0]}">Hapus logo</button></div><small class="mut">${x[2]}</small></div>`).join('')}</div></div>
     <div class="panel prn"><h3>Printer &amp; struk</h3>
     <div class="prn-sec"><h4>1. Ukuran kertas struk</h4><div class="row">${sel('s_StrukKertas', 'Ukuran kertas struk (semua kasir)', '<option value="58" ' + (s.StrukKertas !== '80' ? 'selected' : '') + '>58 mm</option><option value="80" ' + (s.StrukKertas === '80' ? 'selected' : '') + '>80 mm</option>')}</div><small class="mut">Berlaku untuk semua kasir. Klik <b>Simpan pengaturan</b> di bawah halaman.</small></div>
     <div class="prn-sec"><h4>2. Printer thermal di perangkat ini</h4>${tpPanel()}</div>
@@ -5226,6 +5342,8 @@ async function vSettings() {
     <div class="panel"><h3>Sumber data</h3><div class="row">${f('AkunGoogle', 'Akun Google pengelola', 'email')}${f('SpreadsheetID', 'Spreadsheet utama (URL atau ID)')}${f('FolderID', 'Folder utama Drive (URL atau ID)')}</div>
     <p style="color:var(--mute);font-size:13px">Spreadsheet utama menyimpan pengaturan, pegawai, siswa, pembayaran, dan seluruh data lain. Akun script harus punya akses edit ke spreadsheet dan folder. Jika spreadsheet diganti, sheet baru dibuat otomatis dan akun Admin awal (Admin / 123456) dibuat jika kosong.</p>
     <div class="act"><button class="btn ghost" id="tc">Uji koneksi</button><button class="btn ghost" id="bk">Backup ke Drive</button><button class="btn ghost" id="tlms">Uji penyimpanan LMS</button></div><p id="tr" style="font-weight:600"></p></div>
+    <div class="panel" id="dbpanel"><h3>Database terpisah (Kantin &amp; Pembayaran)</h3><p class="mut" style="margin-top:0">Memindahkan data besar keluar dari database utama agar tetap ringan. <b>Kantin Siswa</b>: spreadsheet utama (produk, pembeli, pegawai, pengaturan pajak) + satu spreadsheet penjualan per bulan di folder <i>Kantin Siswa › Penjualan Kantin › Tahun › Bulan</i>. <b>Pembayaran Bimbel</b>: satu spreadsheet per bulan di folder <i>Pembayaran Bimbel › Tahun › Bulan</i>. Folder dibuat di dalam Folder utama Drive. Data lama tidak dihapus: sheet lama diganti nama menjadi <b>ARSIP_…</b>.</p><div id="dbbody" class="mut">Memuat status...</div>
+    <div class="act" style="margin-top:10px"><button class="btn ghost sm" id="dbrf" type="button">Segarkan cache &amp; ringkasan</button></div><p id="dbmsg" style="font-weight:600"></p></div>
     <div class="panel"><h3>Tampilan</h3><div class="row">${f('WarnaUtama', 'Warna utama', 'color')}${f('WarnaAksen', 'Warna aksen', 'color')}${f('WarnaLatar', 'Warna latar', 'color')}</div></div>
     <div class="panel"><h3>Halaman GitHub (alamat aplikasi siswa)</h3><div class="row">${f('GithubURL', 'Alamat GitHub Pages, mis. https://akun.github.io/castle-academy/')}</div>
     <label>Alamat API Apps Script (terisi otomatis)</label><input id="s_api" value="${esc(s.ApiURL)}" readonly>
@@ -5245,9 +5363,31 @@ async function vSettings() {
   const get = () => { const o = {}; SK.concat('HargaPaket').forEach(k => o[k] = $('#s_' + k) ? val('s_' + k) : String(s[k] == null ? '' : s[k])); return o; };
   const mk = () => { const g = val('s_GithubURL'); $('#s_link').value = g ? g + (g.includes('?') ? '&' : '?') + 'api=' + encodeURIComponent(s.ApiURL) : ''; };
   $('#s_GithubURL').oninput = mk; mk();
-  const pv = () => { const v = $('#s_Logo').value; $('#lgpv').innerHTML = v ? `<img src="${esc(v)}" alt="Pratinjau logo">` : 'Belum ada logo'; $('#lgx').disabled = !v; };
-  $('#s_logo_f').onchange = async e => { const fl = e.target.files[0]; if (!fl) return; try { $('#s_Logo').value = await shrinkLogo(fl, 256); pv(); toast('Logo siap' + logoInfo() + '. Klik Simpan pengaturan untuk menerapkan.'); } catch (er) { fail(er); } e.target.value = ''; };
-  $('#lgx').onclick = () => { $('#s_Logo').value = ''; pv(); };
+  const kb = v => Math.round(String(v).length * .75 / 1024);
+  const pv = () => { const small = $('#s_Logo').value, hd = $('#s_LogoHD').value, v = hd || small; $('#lgpv').innerHTML = v ? `<img src="${esc(v)}" alt="Pratinjau logo">` : 'Belum ada logo'; $('#lgx').disabled = !v; $('#lgmeta').textContent = small ? `Ikon kecil: ${kb(small)} KB • Versi HD login: ${hd ? kb(hd) + ' KB' : 'belum ada — unggah ulang logo untuk membuatnya'}` : ''; };
+  $('#s_logo_f').onchange = async e => {
+    const fl = e.target.files[0]; if (!fl) return; const b = e.target; b.disabled = true;
+    try {
+      const small = await shrinkLogo(fl, 256), info = logoInfo(), hd = await makeLogoHD(fl);
+      $('#s_Logo').value = small; $('#s_LogoHD').value = hd.data; pv();
+      toast(`Logo siap: ikon${info}; HD ${hd.fmt} ${hd.w}×${hd.h} px (${hd.kb} KB). Klik Simpan pengaturan untuk menerapkan.`);
+    } catch (er) { fail(er); }
+    b.disabled = false; e.target.value = '';
+  };
+  $('#lgx').onclick = () => { $('#s_Logo').value = ''; $('#s_LogoHD').value = ''; pv(); };
+  const pvm = async () => {
+    const v = $('#s_LogoMono').value, st = {WarnaUtama: val('s_WarnaUtama') || '#2a7de1'};
+    $('#lmx').disabled = !v;
+    if (!v) { $('#pv_mono_l').textContent = $('#pv_mono_d').textContent = 'Belum ada'; $('#lmmeta').textContent = ''; return; }
+    try {
+      const [d, l] = await Promise.all([monoTint(v, monoDarkOf(st)), monoTint(v, '#ffffff')]);
+      $('#pv_mono_l').innerHTML = `<img src="${d}" alt="Logo transparan di latar terang" style="background:none">`; $('#pv_mono_d').innerHTML = `<img src="${l}" alt="Logo transparan di latar gelap" style="background:none">`;
+      $('#lmmeta').textContent = `Tersimpan ${kb(v)} KB. Pratinjau memakai warna utama saat ini.`;
+    } catch (er) { fail(er); }
+  };
+  $('#s_LogoMono_f').onchange = async e => { const fl = e.target.files[0]; if (!fl) return; try { const r = await makeLogoMono(fl); $('#s_LogoMono').value = r.data; await pvm(); toast(`Logo transparan siap (${r.w}×${r.h} px, ${r.kb} KB). Klik Simpan pengaturan untuk menerapkan.`); } catch (er) { fail(er); } e.target.value = ''; };
+  $('#lmx').onclick = () => { $('#s_LogoMono').value = ''; pvm(); };
+  $('#s_WarnaUtama').addEventListener('input', () => { pvm(); });
   ['LogoCenter', 'LogoRect', 'LogoSlogan'].forEach(k => {
     const pvx = () => { const v = $('#s_' + k).value; $('#pv_' + k).innerHTML = v ? `<img src="${esc(v)}" alt="Pratinjau ${k}">` : 'Gambar bawaan'; document.querySelector(`[data-lgx="${k}"]`).disabled = !v; };
     $('#s_' + k + '_f').onchange = async e => { const fl = e.target.files[0]; if (!fl) return; try { $('#s_' + k).value = await shrinkLogo(fl, {LogoCenter: 600, LogoRect: 640, LogoSlogan: 640}[k]); pvx(); toast('Logo siap' + logoInfo() + '. Klik Simpan pengaturan untuk menerapkan.'); } catch (er) { fail(er); } e.target.value = ''; };
@@ -5256,7 +5396,32 @@ async function vSettings() {
   const pvq = () => { const v = $('#s_QRISImage').value; $('#pv_QRISImage').innerHTML = v ? `<img src="${esc(v)}" alt="Pratinjau QRIS">` : 'Belum ada gambar QRIS'; $('#qrx').disabled = !v; };
   $('#s_QRISImage_f').onchange = async e => { const fl = e.target.files[0]; if (!fl) return; try { $('#s_QRISImage').value = await fotoResize(fl); pvq(); toast('Gambar QRIS siap. Klik Simpan pengaturan untuk menerapkan.'); } catch (er) { fail(er); } e.target.value = ''; };
   $('#qrx').onclick = () => { $('#s_QRISImage').value = ''; pvq(); }; pvq();
-  pv(); tpInit(document.querySelector('.tpw'));
+  const dbDraw = async () => {
+    try {
+      const st = await api('dbStatus'), box = $('#dbbody'); if (!box) return;
+      box.innerHTML = ['K', 'P'].map(g => { const x = st[g]; return `<div style="margin:0 0 12px"><b>${x.Aktif ? '✅' : x.Berjalan ? '⏳' : '⚪'} ${esc(x.Nama)}</b> — ${x.Aktif ? `aktif, ${x.Bulan} bulan tersimpan` : x.Berjalan ? `perpindahan tertunda (${x.Langkah} langkah selesai)` : 'masih di database utama'}
+        <div style="margin-top:4px;font-size:13px">${x.FolderURL ? `<a href="${esc(x.FolderURL)}" target="_blank" rel="noopener">Buka folder</a>` : ''} ${x.MasterURL ? ` • <a href="${esc(x.MasterURL)}" target="_blank" rel="noopener">Buka ${esc(x.MasterNama)}</a>` : ''}</div>
+        ${x.Aktif ? '' : `<div class="act" style="margin-top:6px"><button class="btn sm" data-dbm="${g}" type="button">${x.Berjalan ? 'Lanjutkan' : 'Buat database &amp; pindahkan data'}</button>${x.Berjalan ? `<button class="btn ghost sm" data-dbc="${g}" type="button">Batalkan</button>` : ''}</div>`}</div>`; }).join('');
+      box.querySelectorAll('[data-dbm]').forEach(b => b.onclick = () => dbMove(b.dataset.dbm));
+      box.querySelectorAll('[data-dbc]').forEach(b => b.onclick = async () => { try { await api('dbMigrate', {Grup: b.dataset.dbc, Batal: true}); toast('Perpindahan dibatalkan.'); dbDraw(); } catch (e) { fail(e); } });
+    } catch (e) { if ($('#dbbody')) $('#dbbody').textContent = e.message; }
+  };
+  const dbMove = async g => {
+    if (!await askConfirm('Pindahkan data ' + (g === 'K' ? 'Kantin Siswa' : 'Pembayaran Bimbel') + ' ke database terpisah? Selama proses (beberapa menit) penginputan data tersebut dihentikan sementara. Sebaiknya dilakukan di luar jam ramai. Data lama tetap tersimpan sebagai sheet ARSIP_.')) return;
+    document.querySelectorAll('[data-dbm],[data-dbc]').forEach(b => b.disabled = true);
+    try {
+      for (let i = 0; i < 40; i++) {
+        $('#dbmsg').textContent = 'Memproses...';
+        const r = await api('dbMigrate', {Grup: g});
+        $('#dbmsg').textContent = r.pesan || '';
+        if (r.done) { toast(r.pesan); break; }
+      }
+    } catch (e) { fail(e); $('#dbmsg').textContent = e.message; }
+    dbDraw();
+  };
+  $('#dbrf').onclick = async () => { const b = $('#dbrf'); b.disabled = true; try { const r = await api('dbRefresh'); toast('Cache dimuat ulang (' + r.bulan + ' bulan, ' + r.ringkasan + ' ringkasan).'); } catch (e) { fail(e); } b.disabled = false; };
+  dbDraw();
+  pv(); pvm(); tpInit(document.querySelector('.tpw'));
   $('#tlms').onclick = async () => { const b = $('#tlms'); b.disabled = true; try { const r = await api('tesLms'); viewModal('Uji penyimpanan LMS (Google Drive)', r.langkah.map(l => `<div class="sr"><b>${l.ok ? '✅' : '❌'} ${esc(l.nama)}</b><div class="mut" style="font-size:13px;margin-top:4px;overflow-wrap:anywhere">${esc(l.info)}</div></div>`).join('') + (r.petunjuk ? `<div class="panel" style="margin:12px 0 0">${esc(r.petunjuk)}</div>` : '<div class="pbar"><span class="tag g">Semua langkah berhasil. Unggah file LMS siap dipakai.</span></div>')); } catch (e) { fail(e); } b.disabled = false; };
   if ($('#apv')) {
     $('#apv').onclick = () => { const v = $('#s_apiov').value.trim(); if (!API_RX.test(v)) return toast('URL Web App tidak valid. Harus berakhiran /exec.', true); try { localStorage.setItem('ca_api_o', v); localStorage.setItem('ca_api', v); } catch (e) {} toast('Alamat server disimpan. Memuat ulang, silakan masuk kembali.'); setTimeout(() => location.reload(), 900); };

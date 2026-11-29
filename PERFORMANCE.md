@@ -17,7 +17,9 @@ Aturan ini berlaku untuk setiap pembaruan dan fitur baru. Jangan menghapus optim
 - Navigasi tab tidak boleh menunggu pemuatan data tab lain. Jangan me-render ulang seluruh tampilan untuk perubahan kecil.
 - Input dan editor tidak boleh memanggil server pada setiap ketukan tombol. Simpan hanya atas aksi pengguna atau debounce autosave bila ditambahkan.
 - **Logo dan gambar:**
-  - Logo disimpan maksimal 200px dengan kompresi optimal (target <38KB) untuk mempercepat loading.
+  - Satu unggahan Logo di Pengaturan menghasilkan dua WebP: **ikon kecil** (maks. 256px, <45.000 karakter; menu samping & ikon tab) dan **Logo HD** (hingga 800px, anggaran ~96KB, tidak pernah diperbesar; hanya halaman login). Logo HD disimpan dalam beberapa baris `LogoHD`, `LogoHD2`… di Settings karena batas satu sel 50.000 karakter.
+  - `publicSettings(ver)` hanya mengirim gambar bila `LogoVer` berbeda dari yang tersimpan di perangkat (`ca_public_theme`); jika sama, balasannya `ImgSame` tanpa gambar. `settings_()` tanpa argumen tidak membaca gambar (di-cache); gambar hanya lewat `settings_(true)`.
+  - Logo transparan 1 warna (`LogoMono`) disimpan sebagai bentuk hitam + alpha (<44.000 karakter) dan diwarnai ulang lewat canvas (`monoTint`) menjadi gelap (turunan warna utama) atau putih. Pewarnaan dan penyimpanan cache tema ditunda dengan `requestIdleCallback`.
   - Logo di-preload saat aplikasi dimuat pertama kali agar tidak lag saat pindah tab.
   - Pemasangan logo ke DOM menggunakan `requestIdleCallback` untuk menghindari blocking rendering utama.
   - Gambar background login dipisah per ukuran layar untuk mengurangi ukuran file yang dimuat.
@@ -70,6 +72,16 @@ Aturan ini berlaku untuk setiap pembaruan dan fitur baru. Jangan menghapus optim
 - Saldo = pembayaran siswa + pemasukan - pengeluaran - gaji - pengambilan dana. Gaji hanya disimpan di `KeuGaji` (tidak digandakan ke `KeuTransaksi`).
 - Di laporan, kategori yang mengandung kata "modal" atau "penarikan", serta pengambilan dana, tidak dihitung sebagai hasil usaha.
 - Aksi keuangan baru harus berawalan `keu` atau masuk daftar `setup_()` di `route_`, dan aksi baca didaftarkan di `READS`.
+
+## Database terpisah (`Database.gs`)
+- Semua akses sheet tetap lewat `read_()`/`write_()`/`del_()`; jangan memanggil `getSheetByName` langsung untuk sheet Kantin/Payments. `where_(nama)` memilih database utama, database utama Kantin, atau spreadsheet bulanan.
+- Sheet bulanan: `KantinPenjualan`, `KantinStok`, `KantinPembelanjaan`, `KantinKeuangan` (grup K) dan `Payments` (grup P). Bulan ditentukan dari kolom `Tanggal`; spreadsheet bulan dibuat saat tulis pertama dan didaftarkan di sheet `DbShards` (database utama). `_row` bulanan = kode bulan × 1.000.000 + baris; jangan menganggapnya nomor baris biasa. Mengubah `Tanggal` ke bulan lain memindahkan baris antarspreadsheet.
+- **Selalu beri rentang bulan** bila hanya butuh sebagian: `read_(nama, 'YYYY-MM', 'YYYY-MM')`. `read_(nama)` tanpa rentang membuka semua bulan (dibantu cache 30 menit per bulan, dihapus saat ada tulis). Daftar Stok/Penjualan/Pembelanjaan/Keuangan Kantin memakai `Rentang` (bawaan 3 bulan, kunjungan kedua tetap kena cache 15 dtk). POS hanya membaca bulan ini dan bulan lalu.
+- Saldo awal kas, rekap pajak, dan jumlah penjualan Kantin diambil dari sheet `KantinRingkasan` (satu baris per bulan, di database utama Kantin) yang diperbarui otomatis di akhir tiap penulisan (`flushDirty_` di dalam `withLock_`). Jangan menjumlah semua bulan secara manual; pakai `kKas_` dan `kRingkas_`.
+- `Payments` tetap dibaca seluruh bulan (termin & sisa tagihan butuh riwayat penuh). Bila data sangat banyak, pertimbangkan ringkasan per langganan.
+- Perpindahan dilakukan admin di Pengaturan > Database terpisah: bertahap (maks. ~4 menit per permintaan), aman diulang, verifikasi jumlah baris sebelum aktif, sheet lama diganti nama `ARSIP_*` (tidak dihapus). Selama proses, tulis Kantin/Pembayaran ditolak oleh `dbGuard_`.
+- Edit manual di spreadsheet bulanan baru terlihat setelah cache habis atau tombol "Segarkan cache & ringkasan".
+- Uji: jalankan perpindahan pada salinan data; cocokkan Laporan Kantin, Laporan Keuangan, Pajak, dan tab Pembayaran sebelum/sesudah; uji ubah tanggal pembayaran lintas bulan; uji POS saat bulan baru dimulai.
 
 ## Verifikasi sebelum rilis
 1. Periksa sintaks JavaScript `Code.gs`, `Kantin.gs`, dan `index.html`.
