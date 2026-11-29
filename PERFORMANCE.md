@@ -83,6 +83,11 @@ Aturan ini berlaku untuk setiap pembaruan dan fitur baru. Jangan menghapus optim
 - Edit manual di spreadsheet bulanan baru terlihat setelah cache habis atau tombol "Segarkan cache & ringkasan".
 - Uji: jalankan perpindahan pada salinan data; cocokkan Laporan Kantin, Laporan Keuangan, Pajak, dan tab Pembayaran sebelum/sesudah; uji ubah tanggal pembayaran lintas bulan; uji POS saat bulan baru dimulai.
 
+## LMS: akses konten & progres
+- Tiap item LMS punya kolom `Akses` (`tampil` | `sembunyi` | `kunci`); item lama tanpa kolom ini: `GuruOnly=1` = sembunyi. Pertemuan punya status sendiri (`Visible`/`Locked`). Aturan siswa ada di `postShown_` (muncul di daftar) dan `postAllowed_` (boleh dibuka). Semua jalur yang membuka isi, lampiran, komentar, pengumpulan, dan asesmen wajib memakai `postAllowed_`.
+- Item dikunci dikirim ke siswa hanya sebagai judul (isi, lampiran, tautan, soal tidak dikirim). Jangan menambah field baru ke stub tersebut tanpa memeriksa kebocorannya.
+- Progres siswa (`done`, `persenSiswa`) dihitung dari data yang sudah dibaca `kelasView_`/`kelasList_` (satu kali baca `Results`); jangan membuat permintaan tambahan. Seret-lepas dan ubah akses hanya memanggil `movePost`/`setAkses` atas aksi pengguna.
+
 ## Verifikasi sebelum rilis
 1. Periksa sintaks JavaScript `Code.gs`, `Kantin.gs`, dan `index.html`.
 2. Uji buka/tutup tab Catatan Guru, Catatan Siswa, LMS, dan Kantin berulang; kunjungan kedua dalam TTL tidak boleh mengirim request baca baru.
