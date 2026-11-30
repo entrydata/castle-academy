@@ -89,6 +89,16 @@ Aturan ini berlaku untuk setiap pembaruan dan fitur baru. Jangan menghapus optim
 - Progres siswa (`done`, `persenSiswa`) dihitung dari data yang sudah dibaca `kelasView_`/`kelasList_` (satu kali baca `Results`); jangan membuat permintaan tambahan. Seret-lepas dan ubah akses hanya memanggil `movePost`/`setAkses` atas aksi pengguna.
 - Tirai pertemuan murni sisi klien (`tm-closed`, tanpa permintaan server atau render ulang): bawaan tertutup kecuali pertemuan bertanda dan yang terakhir dibuka (`ca_kl_open_<user>_<kelas>` di localStorage). Ringkasan persen (`lmsStat`) dihitung dari data `kelasView` yang sama; daftar isi berupa daftar vertikal, bukan baris yang digulir ke samping.
 
+## Editor teks berformat (`rtEditor`)
+- Satu mesin untuk Catatan Guru/Siswa, isi materi & tugas LMS, jawaban siswa, Canvas, dan teks soal asesmen CBT. Jangan membuat editor baru; pasang `rtEditor(host, {html, onInput})` lalu simpan `.html()`. Callback `onInput` terpanggil juga saat pemasangan awal; abaikan dengan penanda `ready` agar tidak menandai "belum disimpan".
+- Tampilkan teks berformat hanya lewat `rich()`/`richBox()` (sanitasi di sisi klien setiap kali ditampilkan, termasuk teks lama tanpa tag). Server membersihkan lagi dengan `cleanRich_` (satu-satunya sanitizer; `cleanHtml_` hanya meneruskan ke sana). Daftar gaya/tag yang diizinkan harus sama di `rtStyle`/`lmsSafeHTML` (index.html) dan `cleanRich_` (Code.gs); ubah keduanya sekaligus.
+- Rumus disimpan sebagai `<span class="mf" data-tex="LaTeX">` (tanpa hasil render). KaTeX + mhchem dimuat dari cdnjs hanya saat ada rumus di halaman atau panel rumus dibuka; bila gagal dimuat, kode LaTeX ditampilkan apa adanya. Daftar contoh rumus diganti lewat `RT_TEX`, simbol lewat `XSYM`/`RT_SYM_EXTRA`.
+- Batas panjang: Catatan 45.000, materi/tugas/jawaban 40.000, teks soal 12.000 karakter termasuk format (satu asesmen total 48.000). Tabel besar dan format berlapis memakan batas ini.
+- Satu halaman dengan banyak editor (pembuat soal) memasang satu editor per soal; tetap ringan karena pendengar `selectionchange` hanya bekerja saat editor itu difokuskan.
+
+## Emblem siswa di LMS
+- `kelasView_` (siswa) mengirim `Emblem` dari catatan `Progress` yang `LmsID`-nya milik kelas itu (rata-rata indikator 1–10), tanpa permintaan tambahan. Tampilan memakai `BADGE`/`medal3D` yang sama dengan rapor.
+
 ## Verifikasi sebelum rilis
 1. Periksa sintaks JavaScript `Code.gs`, `Kantin.gs`, dan `index.html`.
 2. Uji buka/tutup tab Catatan Guru, Catatan Siswa, LMS, dan Kantin berulang; kunjungan kedua dalam TTL tidak boleh mengirim request baca baru.

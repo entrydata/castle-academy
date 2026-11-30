@@ -502,7 +502,7 @@ tr.kmrow td>div>span:last-child{font-weight:700;color:var(--royal);font-size:13p
 .xcard{background:var(--xc);border:1.5px solid var(--xbd);border-radius:var(--xr2);padding:22px;box-shadow:var(--xg);position:relative}
 .xqh{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;font-weight:700}
 .xtype{padding:3px 12px;border-radius:99px;font-size:12px}
-.xq{font-size:19px;line-height:1.5;margin-bottom:12px;white-space:pre-wrap}
+.xq{font-size:19px;line-height:1.5;margin-bottom:12px;white-space:pre-wrap}.xq.rte-view{white-space:normal;font-size:19px}
 .xopt{display:flex;gap:12px;align-items:center;padding:13px 16px;margin-top:10px;border:1.5px solid var(--xbd);background:var(--xo);border-radius:var(--xr);cursor:pointer;font-weight:600}
 .xopt.on{background:var(--xs);color:var(--xst);border-color:var(--xa)}.xopt b{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;border:1.5px solid currentColor;flex:none}
 .xroot input.xi,.xroot textarea.xi{width:100%;padding:13px;border-radius:min(var(--xr),8px);border:1.5px solid var(--xbd);background:var(--xo);color:var(--xt);font:inherit}
@@ -545,6 +545,36 @@ tr.kmrow td>div>span:last-child{font-weight:700;color:var(--royal);font-size:13p
 .f4p .rhd-logo{width:138px;height:57px;margin:0;border-radius:9px;padding:5px}.f4p .rhd.mini .rhd-logo{width:112px;height:46px}
 .f4l .rhd-logo{width:126px;height:52px;margin:0;border-radius:8px;padding:4px}
 @media(max-width:760px){.rhd{grid-template-columns:1fr}.rhd-logo,.rhd.nophoto .rhd-logo{grid-column:1;grid-row:auto;margin:0 auto 10px;object-position:center}.rhd .rhd-logo{order:-1}.rhd .pfr{grid-column:1}}
+
+/* Toolbar pengolah kata lengkap */
+.rtb{display:flex;flex-direction:column;gap:6px;padding:9px 10px;background:linear-gradient(#f7f9fd,#eef2f9)}
+.rtr{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center}
+.rtg{display:flex;gap:3px;align-items:center;padding:3px;border:1px solid var(--line);border-radius:10px;background:#fff;box-shadow:0 1px 2px rgba(18,49,92,.05)}
+.rtg button,.rtg select{height:32px;min-width:32px;border:0;border-radius:7px;background:transparent;box-shadow:none}
+.rtg button:hover{background:var(--mist);border:0}.rtg button.on{background:var(--royal);color:#fff}
+.rtg select{max-width:150px;font-weight:600;padding:0 6px;background:#fff;border:1px solid var(--line)}
+.rtg small{font-size:10px;margin-left:1px}
+.rtb .rtg i{width:auto;height:auto;background:none;margin:0}.rtg select[data-rfont]{min-width:128px}
+.rtc{display:inline-block;font-weight:800;border-bottom:3px solid #e03131;line-height:1.05;padding:0 2px}.rtc.hl{background:#fff3a3;border:0;padding:1px 4px;border-radius:3px}
+.rtp{max-height:260px}
+.rtp .rtt{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px;margin:4px 0}.rtp .rtt.rto{margin-top:10px;padding-top:8px;border-top:1px dashed var(--line)}
+.rtp .rtt button.bad{color:var(--bad);border-color:#f3c2c2}
+.rtsw{display:grid;grid-template-columns:repeat(auto-fill,minmax(28px,1fr));gap:6px;max-width:460px}.rtsw button{height:28px;min-width:0;padding:0;border-radius:6px;border:1.5px solid rgba(0,0,0,.18)}
+.rtl{display:flex;flex-wrap:wrap;gap:6px}.rtl button{height:38px;min-width:92px;gap:8px}.rtbm{font-size:18px;color:var(--royal);min-width:18px;text-align:center}
+.rtk{display:inline-flex;gap:5px;align-items:center}.rtk input{width:auto;margin:0}
+.rtp .xpg.tex{grid-template-columns:repeat(auto-fill,minmax(92px,1fr))}.rtp .xpg.tex button{height:auto;min-height:44px;padding:6px 4px;font-weight:400}
+.rtf{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}.rtf label{font-size:12.5px;font-weight:700;display:block;margin-bottom:4px}
+.rtf textarea{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px;margin:0 0 8px;min-height:56px}
+.rtv{min-height:46px;display:grid;place-items:center;border:1.5px dashed var(--line);border-radius:10px;background:#fff;margin-bottom:8px;padding:8px;overflow:auto;font-size:1.15em}
+.mf{display:inline-block;vertical-align:middle;cursor:default}.rte-ed .mf{cursor:pointer;border-radius:4px}.rte-ed .mf:hover{background:#eef5ff;outline:1px solid #b9d4fb}
+.mf-raw,.mf:not([data-d]):empty::before{font-family:ui-monospace,monospace;font-size:.9em;color:var(--mute)}
+.rte-ed.painting{cursor:copy}
+.rte-ed,.rte-view{font-size:15.5px}.rte-ed p,.rte-view p{margin:0 0 .5em}
+.rte-ed h1,.rte-view h1{font-size:1.6em;margin:.4em 0}.rte-ed h2,.rte-view h2{font-size:1.35em;margin:.4em 0}.rte-ed h3,.rte-view h3{font-size:1.15em;margin:.4em 0}
+.rte-ed blockquote,.rte-view blockquote{border-left:4px solid var(--line);margin:8px 0;padding:2px 12px;color:var(--mute)}
+.rte-ed th,.rte-view th{background:#eef3fa;font-weight:700}
+.rte-ed a,.rte-view a{color:var(--royal)}
+@media(max-width:560px){.rtr{gap:6px}.rtg select{max-width:118px}}
 /* Editor pengolah kata (Lembar tugas guru & Canvas jawaban siswa) */
 .modal.cv{max-width:980px}
 .rte{border:1.5px solid var(--line);border-radius:8px;background:#fff;overflow:hidden;margin:6px 0 12px}.rte:focus-within{border-color:var(--royal)}
@@ -869,6 +899,28 @@ a.btn{display:inline-block;text-align:center;text-decoration:none}
 .fab-note i{font-style:normal;font-size:18px}
 @media(max-width:820px){.krecap,.krecap.c3{grid-template-columns:repeat(2,minmax(0,1fr))}.krecap.c3 .kr-card:last-child{grid-column:1/-1}}
 @media(max-width:480px){.kr-card{padding:13px;gap:10px}.kr-card b{font-size:24px}.kr-ic{width:40px;height:40px;font-size:19px}.fab-note{right:14px;padding:12px 16px}}
+/* LMS: emblem siswa (pojok kanan atas) & tirai daftar isi */
+.kh-r{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:flex-end}
+.emb-corner{display:flex;align-items:center;gap:12px;padding:8px 16px 8px 8px;border:0;border-radius:20px;cursor:pointer;color:#fff;text-align:left;font-family:Figtree,sans-serif;background:radial-gradient(120% 140% at 0 0,color-mix(in srgb,var(--bc,#7c5cf0) 70%,#fff),var(--bc,#7c5cf0) 45%,color-mix(in srgb,var(--bc,#7c5cf0) 55%,#000));box-shadow:0 10px 26px color-mix(in srgb,var(--bc,#7c5cf0) 45%,transparent),inset 0 1px 0 rgba(255,255,255,.35);position:relative;overflow:hidden;max-width:100%}
+.emb-corner::after{content:'';position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.35) 50%,transparent 65%);transform:translateX(-120%);animation:embShine 4.5s ease-in-out infinite}
+.emb-medal{position:relative;flex:none;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font-size:30px;background:radial-gradient(circle at 30% 25%,#fff7cf,#f3c744 55%,#b9860d);box-shadow:0 0 0 3px rgba(255,255,255,.55),0 6px 14px rgba(0,0,0,.3);animation:embFloat 3s ease-in-out infinite}
+.emb-medal em{position:absolute;right:-6px;bottom:-4px;min-width:26px;padding:1px 6px;border-radius:99px;background:#fff;color:var(--bc,#7c5cf0);font:800 12px Figtree,sans-serif;font-style:normal;text-align:center;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.emb-corner.none .emb-medal{background:radial-gradient(circle at 30% 25%,#f1f3f8,#c5ccd9 60%,#8d97aa);filter:grayscale(.3);animation:none}
+.emb-info{min-width:0;z-index:1}.emb-info small{display:block;font-size:11px;opacity:.9;letter-spacing:.4px;text-transform:uppercase}
+.emb-info b{display:block;font:800 17px/1.15 'Bricolage Grotesque',Figtree,sans-serif}
+.emb-xp{height:8px;border-radius:99px;background:rgba(255,255,255,.3);margin:6px 0 4px;overflow:hidden;min-width:130px}.emb-xp i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#fff7cf,#ffd34d)}
+.emb-chips{display:flex;gap:4px;margin-top:2px}.emb-chips span{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:12px;background:rgba(255,255,255,.9)}
+.emb-chips span.off{background:rgba(255,255,255,.25);filter:grayscale(1);opacity:.7}
+.emb-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+.emb-grid .em{border:1px solid var(--line);border-radius:16px;padding:8px 6px 12px;text-align:center;background:#fff}.emb-grid .em small{display:block;color:var(--mute);font-size:12px;margin-top:2px}
+@keyframes embFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes embShine{0%,60%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
+@media(prefers-reduced-motion:reduce){.emb-corner::after,.emb-medal{animation:none}}
+@media(max-width:640px){.kh-r{justify-content:flex-start;width:100%}.emb-corner{flex:1 1 100%}}
+.tl-toc .toc-h{width:100%;display:flex;align-items:center;gap:10px;border:0;background:transparent;padding:0;cursor:pointer;font:inherit;color:inherit;text-align:left}
+.tl-toc .toc-h h4{margin:0;flex:1}.tl-toc .toc-h small{color:var(--mute);font-size:12px}
+.tl-toc.toc-closed .toc-list{display:none}.tl-toc:not(.toc-closed) .toc-h{margin-bottom:10px}
+.tl-toc .toc-h[aria-expanded="true"] .tm-chev{transform:rotate(90deg)}
 /* LMS: timeline pertemuan, daftar isi, akses konten */
 .tl-toc{margin:8px 0 6px;padding:14px 16px}
 .tl-toc h4{margin:0 0 10px;font-size:14px;color:var(--ink)}
@@ -1393,24 +1445,6 @@ async function vProgress() {
 /* ---------- Catatan pribadi ---------- */
 const NOTES = {folder: '', id: '', folders: [], list: [], dirty: false};
 addEventListener('beforeunload', e => { if (NOTES.dirty) { e.preventDefault(); e.returnValue = ''; } });
-function notesSafeHTML(html) {
-  const doc = new DOMParser().parseFromString('<body>' + (html || '') + '</body>', 'text/html');
-  const allowed = new Set(['B','STRONG','I','EM','U','S','STRIKE','BR','P','DIV','SPAN','UL','OL','LI','TABLE','TBODY','THEAD','TR','TD','TH','A','BLOCKQUOTE']);
-  function clean(parent) {
-    for (const node of Array.from(parent.childNodes)) {
-      if (node.nodeType !== 1) { if (node.nodeType !== 3) node.remove(); continue; }
-      if (!allowed.has(node.tagName)) { if (['SCRIPT','STYLE','IFRAME','OBJECT','SVG','MATH','FORM'].includes(node.tagName)) node.remove(); else { clean(node); node.replaceWith(...node.childNodes); } continue; }
-      const href = node.getAttribute('href'), style = node.style;
-      const color = style.backgroundColor, listStyle = style.listStyleType;
-      for (const attr of Array.from(node.attributes)) node.removeAttribute(attr.name);
-      if (node.tagName === 'A' && href) { try { const u = new URL(href); if (['http:', 'https:'].includes(u.protocol)) { node.setAttribute('href', u.href); node.setAttribute('target', '_blank'); node.setAttribute('rel', 'noopener noreferrer'); } } catch (_) {} }
-      if (color && /^(#[0-9a-f]{3,8}|rgb\(\s*\d+\s*,\s*\d+\s*,\s*\d+\s*\))$/i.test(color)) node.style.backgroundColor = color;
-      if (node.tagName === 'OL' && ['decimal','lower-alpha','upper-alpha','lower-roman','upper-roman'].includes(listStyle)) node.style.listStyleType = listStyle;
-      clean(node);
-    }
-  }
-  clean(doc.body); return doc.body.innerHTML;
-}
 async function vNotes() {
   $('#main').innerHTML = head(S.user.Role === 'siswa' ? 'Catatan Siswa' : 'Catatan Guru', 'Catatan pribadi tersimpan di akun Anda.') + '<div id="notesroot"></div>';
   await notesLoad($('#notesroot'));
@@ -1425,8 +1459,12 @@ async function notesLoad(root) {
 function notesDraw(root) {
   if (!root || !document.body.contains(root)) return;
   const cur = NOTES.list.find(n => n.ID === NOTES.id), list = NOTES.list.filter(n => !NOTES.folder || n.FolderID === NOTES.folder);
-  root.innerHTML = `<div class="nwrap"><div class="nside"><div class="nfold ${!NOTES.folder ? 'on' : ''}" data-folder="">📚 Semua catatan <small>${NOTES.list.length}</small></div>${NOTES.folders.map(f => `<div class="nfold ${NOTES.folder === f.ID ? 'on' : ''}" data-folder="${esc(f.ID)}">📁 ${esc(f.Nama)} <small>${NOTES.list.filter(n => n.FolderID === f.ID).length}</small></div>`).join('')}<button class="btn ghost sm" data-nact="folder">+ Folder</button>${NOTES.folder ? '<button class="btn del sm" data-nact="delfolder">Hapus folder</button>' : ''}</div><div><div class="act" style="margin-bottom:12px"><button class="btn sm" data-nact="new">+ Catatan baru</button>${cur ? '<button class="btn del sm" data-nact="delete">Hapus catatan</button>' : ''}</div><div class="nlist" style="margin-bottom:14px">${list.map(n => `<div class="nitem ${cur && n.ID === cur.ID ? 'on' : ''}" data-note="${esc(n.ID)}"><b>${esc(n.Title || 'Tanpa judul')}</b><small>${esc(n.Diubah || n.Dibuat || '')}</small></div>`).join('') || '<div class="empty">Belum ada catatan di sini. Buat catatan baru.</div>'}</div>${cur ? `<div class="nedit"><div style="padding:14px 16px"><input data-n-title maxlength="150" value="${esc(cur.Title)}" placeholder="Judul catatan"><select data-n-folder style="margin-top:8px"><option value="">Tanpa folder</option>${NOTES.folders.map(f => `<option value="${esc(f.ID)}" ${f.ID === cur.FolderID ? 'selected' : ''}>${esc(f.Nama)}</option>`).join('')}</select></div><div class="ntools"><button type="button" data-cmd="bold" title="Tebal"><b>B</b></button><button type="button" data-cmd="italic" title="Miring"><i>I</i></button><button type="button" data-cmd="underline" title="Garis bawah"><u>U</u></button><button type="button" data-cmd="insertUnorderedList" title="Daftar simbol">• Daftar</button><button type="button" data-cmd="insertOrderedList" title="Daftar angka">1. Daftar</button><select data-n-list title="Jenis daftar bernomor"><option value="">Nomor/huruf</option><option value="decimal">1, 2, 3</option><option value="lower-alpha">a, b, c</option><option value="upper-alpha">A, B, C</option><option value="lower-roman">i, ii, iii</option></select><button type="button" data-nact="highlight" title="Sorot teks">🖍 Sorot</button><button type="button" data-nact="link" title="Tambahkan hyperlink">🔗 Link</button><button type="button" data-nact="table" title="Sisipkan tabel">▦ Tabel</button><button type="button" data-cmd="undo" title="Urungkan">↶</button><button type="button" data-cmd="redo" title="Ulangi">↷</button></div><div class="ncontent" contenteditable="true" data-n-content></div><div class="nfoot"><small class="mut" data-n-status>Catatan pribadi • klik Simpan setelah mengubah</small><button class="btn sm" data-nact="save">Simpan catatan</button></div></div>` : ''}</div></div>`;
-  const editor = root.querySelector('[data-n-content]'); if (editor) editor.innerHTML = notesSafeHTML(cur.Content);
+  root.innerHTML = `<div class="nwrap"><div class="nside"><div class="nfold ${!NOTES.folder ? 'on' : ''}" data-folder="">📚 Semua catatan <small>${NOTES.list.length}</small></div>${NOTES.folders.map(f => `<div class="nfold ${NOTES.folder === f.ID ? 'on' : ''}" data-folder="${esc(f.ID)}">📁 ${esc(f.Nama)} <small>${NOTES.list.filter(n => n.FolderID === f.ID).length}</small></div>`).join('')}<button class="btn ghost sm" data-nact="folder">+ Folder</button>${NOTES.folder ? '<button class="btn del sm" data-nact="delfolder">Hapus folder</button>' : ''}</div><div><div class="act" style="margin-bottom:12px"><button class="btn sm" data-nact="new">+ Catatan baru</button>${cur ? '<button class="btn del sm" data-nact="delete">Hapus catatan</button>' : ''}</div><div class="nlist" style="margin-bottom:14px">${list.map(n => `<div class="nitem ${cur && n.ID === cur.ID ? 'on' : ''}" data-note="${esc(n.ID)}"><b>${esc(n.Title || 'Tanpa judul')}</b><small>${esc(n.Diubah || n.Dibuat || '')}</small></div>`).join('') || '<div class="empty">Belum ada catatan di sini. Buat catatan baru.</div>'}</div>${cur ? `<div class="nedit"><div style="padding:14px 16px"><input data-n-title maxlength="150" value="${esc(cur.Title)}" placeholder="Judul catatan"><select data-n-folder style="margin-top:8px"><option value="">Tanpa folder</option>${NOTES.folders.map(f => `<option value="${esc(f.ID)}" ${f.ID === cur.FolderID ? 'selected' : ''}>${esc(f.Nama)}</option>`).join('')}</select></div><div data-n-host></div><div class="nfoot"><small class="mut" data-n-status>Catatan pribadi • klik Simpan setelah mengubah</small><button class="btn sm" data-nact="save">Simpan catatan</button></div></div>` : ''}</div></div>`;
+  // Editor catatan memakai toolbar pengolah kata lengkap (font, warna, daftar, tabel, rumus, simbol, dll.).
+  let noteReady = false;
+  const nhost = root.querySelector('[data-n-host]'), rte = nhost && cur ? rtEditor(nhost, {html: cur.Content, minH: 320, ph: 'Tulis catatan Anda di sini…', onInput: () => { if (!noteReady) return; NOTES.dirty = true; const st = root.querySelector('[data-n-status]'); if (st) st.textContent = 'Perubahan belum disimpan'; }}) : null;
+  noteReady = true;
+  const editor = rte ? rte.el : null;
   let savedRange = null;
   const remember = () => { const s = getSelection(); if (editor && s && s.rangeCount && editor.contains(s.anchorNode) && editor.contains(s.focusNode)) savedRange = s.getRangeAt(0).cloneRange(); };
   const restore = () => { editor.focus(); if (savedRange && editor.contains(savedRange.commonAncestorContainer)) { const s = getSelection(); s.removeAllRanges(); s.addRange(savedRange); } };
@@ -1446,7 +1484,7 @@ function notesDraw(root) {
       else if (a === 'delfolder') { if (await askConfirm('Hapus folder ini? Catatan di dalamnya akan dipindahkan ke tanpa folder.')) { await api('delNoteFolder', {ID: NOTES.folder}); NOTES.folder = ''; NOTES.dirty = false; await notesLoad(root); } }
       else if (a === 'new') { const n = await api('saveNote', {FolderID: NOTES.folder, Title: 'Catatan baru', Content: ''}); NOTES.id = typeof n === 'string' ? n : n.ID; NOTES.dirty = false; await notesLoad(root); }
       else if (a === 'delete') { if (await askConfirm('Hapus catatan ini?')) { await api('delNote', {ID: NOTES.id}); NOTES.id = ''; NOTES.dirty = false; await notesLoad(root); } }
-      else if (a === 'save') { await api('saveNote', {ID: NOTES.id, FolderID: root.querySelector('[data-n-folder]').value, Title: root.querySelector('[data-n-title]').value.trim() || 'Tanpa judul', Content: notesSafeHTML(editor.innerHTML)}); NOTES.dirty = false; await notesLoad(root); toast('Catatan tersimpan'); }
+      else if (a === 'save') { await api('saveNote', {ID: NOTES.id, FolderID: root.querySelector('[data-n-folder]').value, Title: root.querySelector('[data-n-title]').value.trim() || 'Tanpa judul', Content: rte ? rte.html() : ''}); NOTES.dirty = false; await notesLoad(root); toast('Catatan tersimpan'); }
       else if (a === 'highlight') { restore(); document.execCommand('hiliteColor', false, '#fff19c'); NOTES.dirty = true; }
       else if (a === 'link') { const u = await askInput('Masukkan URL lengkap (https:// atau http://):'); if (u && /^https?:\/\//i.test(u)) { restore(); document.execCommand('createLink', false, u); NOTES.dirty = true; } else if (u) toast('Gunakan URL yang dimulai dengan https:// atau http://', true); }
       else if (a === 'table') { const r = await askInput('Jumlah baris (1–10):', '3'); if (r === null) return; const c = await askInput('Jumlah kolom (1–8):', '3'); if (c === null) return; const rows = Math.min(10, Math.max(1, Number(r) || 0)), cols = Math.min(8, Math.max(1, Number(c) || 0)); restore(); document.execCommand('insertHTML', false, '<table><tbody>' + '<tr>' .concat('<td>&nbsp;</td>'.repeat(cols), '</tr>').repeat(rows) + '</tbody></table><p><br></p>'); NOTES.dirty = true; }
@@ -1703,7 +1741,7 @@ function postCard(x) {
   }
   if (x.Tipe === 'materi' && !staff) extra = `<div class="pbar">${s ? `<span class="tag g">✓ Sudah dipelajari</span>${s.Dicatat ? '' : '<button class="btn ghost sm" data-a="done" data-v="0">Batalkan</button>'}` : '<button class="btn sm" data-a="done" data-v="1">Tandai selesai dipelajari</button>'}</div>`;
   if (x.Tipe === 'tugas' && !staff) {
-    extra = (s ? `<div class="sr"><div class="sh">${s.Status === 'Dinilai' ? '<span class="tag g">Dinilai</span>' : '<span class="tag y">Terkumpul</span>'}<small class="mut">${esc(s.Waktu)}${x.Tenggat && String(s.Waktu).slice(0, 10) > x.Tenggat ? ' • terlambat' : ''}</small></div>${s.Teks ? `<div class="tx">${autolink(s.Teks)}</div>` : ''}${s.Canvas ? `<div class="cvsub"><small class="mut">Jawaban di Canvas</small><div class="rte-view">${lmsSafeHTML(s.Canvas)}</div></div>` : ''}${filesHtml(s.Files)}${s.Nilai != null ? `<div class="pbar"><b>Nilai: ${s.Nilai} / ${x.Maks}</b>${s.Komentar ? `<span>💬 ${esc(s.Komentar)}</span>` : ''}</div>` : ''}</div>` : '')
+    extra = (s ? `<div class="sr"><div class="sh">${s.Status === 'Dinilai' ? '<span class="tag g">Dinilai</span>' : '<span class="tag y">Terkumpul</span>'}<small class="mut">${esc(s.Waktu)}${x.Tenggat && String(s.Waktu).slice(0, 10) > x.Tenggat ? ' • terlambat' : ''}</small></div>${s.Teks ? `<div class="tx rte-view">${/<\/?[a-z][^>]*>/i.test(s.Teks) ? rich(s.Teks) : autolink(s.Teks)}</div>` : ''}${s.Canvas ? `<div class="cvsub"><small class="mut">Jawaban di Canvas</small><div class="rte-view">${lmsSafeHTML(s.Canvas)}</div></div>` : ''}${filesHtml(s.Files)}${s.Nilai != null ? `<div class="pbar"><b>Nilai: ${s.Nilai} / ${x.Maks}</b>${s.Komentar ? `<span>💬 ${esc(s.Komentar)}</span>` : ''}</div>` : ''}</div>` : '')
       + (s && s.Status === 'Dinilai' ? '' : `<div class="pbar">${late && !s ? '<span class="tag r">Lewat tenggat</span>' : ''}<button class="btn sm" data-a="kumpul">${s ? 'Ubah jawaban' : x.Canvas ? '🖊️ Kerjakan di Canvas' : 'Kumpulkan tugas'}</button></div>`);
   }
   if (staff) {
@@ -1714,7 +1752,7 @@ function postCard(x) {
     : s && s.Dicatat ? `<div class="pbar"><span class="tag g">📈 Tercatat sebagai pertemuan ke-${s.Pertemuan}</span></div>` : '<div class="pbar"><small class="mut">📈 Item ini dihitung sebagai pertemuan daring setelah Anda menyelesaikannya.</small></div>';
   return `<div class="pst ${x.Tipe}" data-p="${esc(x.ID)}"><div class="ph"><div><span class="tag ${T[2]}">${T[0]} ${T[1]}</span><h3>${esc(x.Judul)}</h3><small class="mut">Diposting ${fmtD(x.Dibuat)} • ${esc(x.Penulis)}${x.Tenggat ? ` • Tenggat <b${late ? ' style="color:var(--bad)"' : ''}>${fmtD(x.Tenggat)}</b>` : ''}</small></div>
     ${staff ? '<div class="act"><button class="btn ghost sm" data-a="ed">Ubah</button><button class="btn del sm" data-a="del">Hapus</button></div>' : ''}</div>
-    ${x.GuruOnly ? '<span class="tag y">🔒 Hanya guru</span>' : ''}${KL.D && KL.D.bookmarkPostID === x.ID ? ' <span class="bmk">Materi terakhir diberikan</span>' : ''}${x.Isi ? `<div class="tx">${autolink(x.Isi)}</div>` : ''}${x.Tipe === 'tugas' && x.Lembar ? `<div class="lembar"><div class="lembar-h">📋 Lembar tugas</div><div class="rte-view">${lmsSafeHTML(x.Lembar)}</div></div>` : ''}${filesHtml(x.Files)}${linksHtml(x.Links)}${x.Tipe === 'tugas' && x.Canvas ? '<div class="info">🖊️ Tugas ini dijawab langsung di <b>Lembar Jawaban (Canvas)</b>' + (staff ? '.' : '. Klik tombol di bawah untuk mulai menulis.') + '</div>' : ''}${extra}<div class="cm"><button class="btn ghost sm" data-a="comments">💬 Komentar (${Number(x.nKomentar) || 0})</button>${x.unread ? `<span class="cmnew"> ${Number(x.unread)} aktivitas baru</span>` : ''}<div class="cmitems"></div></div></div>`;
+    ${x.GuruOnly ? '<span class="tag y">🔒 Hanya guru</span>' : ''}${KL.D && KL.D.bookmarkPostID === x.ID ? ' <span class="bmk">Materi terakhir diberikan</span>' : ''}${x.Isi ? `<div class="tx rte-view">${/<\/?[a-z][^>]*>/i.test(x.Isi) ? rich(x.Isi) : autolink(x.Isi)}</div>` : ''}${x.Tipe === 'tugas' && x.Lembar ? `<div class="lembar"><div class="lembar-h">📋 Lembar tugas</div><div class="rte-view">${lmsSafeHTML(x.Lembar)}</div></div>` : ''}${filesHtml(x.Files)}${linksHtml(x.Links)}${x.Tipe === 'tugas' && x.Canvas ? '<div class="info">🖊️ Tugas ini dijawab langsung di <b>Lembar Jawaban (Canvas)</b>' + (staff ? '.' : '. Klik tombol di bawah untuk mulai menulis.') + '</div>' : ''}${extra}<div class="cm"><button class="btn ghost sm" data-a="comments">💬 Komentar (${Number(x.nKomentar) || 0})</button>${x.unread ? `<span class="cmnew"> ${Number(x.unread)} aktivitas baru</span>` : ''}<div class="cmitems"></div></div></div>`;
 }
 let zoomClient = null, zoomGeneration = 0, zoomLoadPromise = null;
 async function zoomLeave() {
@@ -1843,7 +1881,8 @@ function timelineHtml(D, list, staff) {
     const link = m && m.Room && (staff || !locked) ? `<div class="meeting-room"><span>🎥 Pertemuan daring</span><a class="btn sm" href="${esc(m.Room)}" target="_blank" rel="noopener noreferrer">Buka Zoom / Google Meet ↗</a><small class="mut">Rapat terbuka di layanan penyedia.</small></div>` : '';
     return `<section class="timeline-meeting${bmOn ? ' bm' : ''}${cls}${isOpen ? '' : ' tm-closed'}" ${m ? `id="tlm-${esc(m.Pertemuan)}" data-meeting="${esc(m.Pertemuan)}"` : ''}>${head}<div class="tm-body"${m ? ` id="tmb-${esc(m.Pertemuan)}"` : ''}>${tools}${brk}${rooms}${link}${locked && !staff ? '<div class="tl-locknote">🔒 Pertemuan ini dikunci. Isinya dibuka oleh guru pada waktunya.</div>' : ''}${posts.map(card).join('') || '<div class="empty">Belum ada item di bagian ini.</div>'}<div class="tl-end"></div></div></section>`;
   }).join('') || '<div class="panel empty">Belum ada item di bagian ini.</div>';
-  return (toc ? `<nav class="panel tl-toc" aria-label="Daftar isi pertemuan"><h4>📑 Daftar isi — klik untuk membuka pertemuan</h4><ul class="toc-list">${toc}</ul></nav>` : '') + `<div class="tl-wrap">${body}</div>`;
+  let tocOpen = true; try { tocOpen = localStorage.getItem('ca_kl_toc_' + S.user.Username) !== '0'; } catch (e) {}
+  return (toc ? `<nav class="panel tl-toc${tocOpen ? '' : ' toc-closed'}" aria-label="Daftar isi pertemuan"><button type="button" class="toc-h" data-tocfold aria-expanded="${tocOpen}" aria-controls="toclist"><span class="tm-chev" aria-hidden="true">▸</span><h4>📑 Daftar isi</h4><small>klik judul untuk membuka/menutup</small></button><ul class="toc-list" id="toclist">${toc}</ul></nav>` : '') + `<div class="tl-wrap">${body}</div>`;
 }
 // Rekapitulasi di atas daftar isi. Konten "disembunyikan" = item atau pertemuannya disembunyikan; "dikunci" = item atau pertemuannya dikunci.
 function lmsRecap(D, staff) {
@@ -1860,11 +1899,23 @@ function lmsRecap(D, staff) {
     card('🔒', staff ? hid + lock : lock, staff ? 'Disembunyikan/Dikunci' : 'Dikunci', staff ? `🙈 ${hid} disembunyikan • 🔒 ${lock} dikunci` : 'Dibuka guru pada waktunya', '#d9a400') +
     (staff ? card('👥', D.members.length, 'Jumlah Siswa', 'Anggota grup kelas ini', '#7c5cf0') : '') + '</div>';
 }
+// Emblem belajar siswa (diambil dari nilai catatan progres yang dikaitkan guru dengan item LMS kelas ini).
+const embOf = v => BADGE[Math.min(10, Math.max(1, Math.round(v)))];
+function embCorner(E) {
+  if (!E || !E.n) return `<button type="button" class="emb-corner none" id="kemb" style="--bc:#6b7a99" aria-label="Emblem belajar"><div class="emb-medal" aria-hidden="true">🔒</div><div class="emb-info"><small>Emblem belajar</small><b>Raih emblem pertamamu!</b><div class="emb-xp"><i style="width:0%"></i></div><small>Selesaikan pembelajaran &amp; dapatkan nilai</small></div></button>`;
+  const b = embOf(E.rata), shown = E.items.slice(-5);
+  return `<button type="button" class="emb-corner" id="kemb" style="--bc:${b[2]}" aria-label="Emblem belajar: ${esc(b[1])}, nilai rata-rata ${E.rata}. Buka koleksi emblem"><div class="emb-medal" aria-hidden="true">${b[0]}<em>${E.rata}</em></div><div class="emb-info"><small>Level • ${E.n} emblem</small><b>${esc(b[1])}</b><div class="emb-xp" title="Nilai rata-rata ${E.rata} dari 10"><i style="width:${Math.min(100, E.rata * 10)}%"></i></div><div class="emb-chips">${shown.map(x => `<span title="${esc(x.Judul)}: ${x.Nilai}">${embOf(x.Nilai)[0]}</span>`).join('')}</div></div></button>`;
+}
+function embModal(D) {
+  const E = D.Emblem || {n: 0, items: []}, b = E.n ? embOf(E.rata) : null;
+  const o = viewModal('Koleksi Emblem', `<div style="text-align:center;margin-bottom:14px">${E.n ? `<b style="font-size:18px">${b[0]} ${esc(b[1])}</b><div class="mut">Nilai rata-rata ${E.rata} • nilai terbaik ${E.terbaik} • ${E.n} emblem diraih di kelas ini</div>` : '<b>Belum ada emblem</b><div class="mut">Emblem muncul setelah guru mencatat nilai progres belajarmu pada materi atau tugas di kelas ini. Ayo semangat!</div>'}</div>${E.n ? `<div class="emb-grid">${E.items.map(x => { const bb = embOf(x.Nilai); return `<div class="em">${medal3D(bb[2], bb[0], bb[1], x.Judul, String(x.Nilai))}<small>Pertemuan ${esc(x.Pertemuan)} • ${esc(x.Tipe)}</small></div>`; }).join('')}</div>` : ''}`);
+  return o;
+}
 function drawKelas() {
   const D = KL.D, k = D.k, staff = S.user.Role !== 'siswa';
   const tabs = [['semua', 'Semua'], ['materi', 'Materi'], ['tugas', 'Tugas'], ['asesmen', 'Asesmen']].concat(staff ? [['anggota', 'Anggota (' + D.members.length + ')']] : []);
   const list = KL.tab === 'semua' ? D.posts : D.posts.filter(x => x.Tipe === KL.tab);
-  $('#main').innerHTML = '<div id="kroot">' + head(esc(k.Nama), `${esc(k.Program)} • ${esc(k.PaketNama)}${k.Kelompok ? ' • ' + esc(k.Kelompok) : ''} • Pengajar: ${esc(k.Pengajar)}`, '<button class="btn ghost" id="kback">‹ Semua grup kelas</button>') +
+  $('#main').innerHTML = '<div id="kroot">' + head(esc(k.Nama), `${esc(k.Program)} • ${esc(k.PaketNama)}${k.Kelompok ? ' • ' + esc(k.Kelompok) : ''} • Pengajar: ${esc(k.Pengajar)}`, `<div class="kh-r">${staff ? '' : embCorner(D.Emblem)}<button class="btn ghost" id="kback">‹ Semua grup kelas</button></div>`) +
     (() => {
       const ms = D.meetings || [], exec = ms.filter(m => timelineFlag(m.Executed, false)).length, pct = Math.max(0, Math.min(100, Number(k.persen) || 0));
       const r = lmsStat(D.posts, staff), det = ['materi', 'tugas', 'asesmen'].filter(t => r.t[t][1]).map(t => `${TIPE[t][0]} ${staff ? Math.round(r.t[t][0] * 100 / r.t[t][1]) + '%' : r.t[t][0] + '/' + r.t[t][1]}`).join(' • ');
@@ -1906,6 +1957,8 @@ function drawKelas() {
       const b = sec.querySelector('[data-ttoggle]'); if (b) b.setAttribute('aria-expanded', String(on));
       if (on) { KL.open.add(String(n)); try { localStorage.setItem('ca_kl_open_' + S.user.Username + '_' + k.ID, String(n)); } catch (x) {} } else KL.open.delete(String(n));
     };
+    if (t.hasAttribute('data-tocfold')) { const nav = t.closest('.tl-toc'), c = nav.classList.toggle('toc-closed'); t.setAttribute('aria-expanded', String(!c)); try { localStorage.setItem('ca_kl_toc_' + S.user.Username, c ? '0' : '1'); } catch (x) {} return; }
+    if (t.id === 'kemb') return embModal(D);
     if (t.dataset.ttoggle) { const sec = $('#tlm-' + t.dataset.ttoggle); if (sec) setOpen(t.dataset.ttoggle, sec.classList.contains('tm-closed')); return; }
     if (t.dataset.toc) { setOpen(t.dataset.toc, true); const el = $('#tlm-' + t.dataset.toc); if (el) el.scrollIntoView({behavior: 'smooth', block: 'start'}); return; }
     if (staff && (t.dataset.mseg || t.dataset.iseg || t.dataset.texec)) {
@@ -1966,27 +2019,29 @@ async function postForm(tipe, x, meetingNumber) {
   const body = (tipe === 'asesmen' ? sel('p_kd', 'Asesmen', asm.map(a => `<option value="${esc(a.Kode)}" ${x && x.Kode === a.Kode ? 'selected' : ''}>${esc(a.Nama)} • ${esc(a.Tipe)}${a.Status !== 'Aktif' ? ' • ' + esc(a.Status) : ''}</option>`).join('')) : '')
     + sel('p_meeting', 'Pertemuan', meetings.map(m => `<option value="${esc(m.Pertemuan)}" ${Number(m.Pertemuan) === selectedMeeting ? 'selected' : ''}>Pertemuan ${esc(m.Pertemuan)}</option>`).join(''))
     + fld('p_jd', tipe === 'asesmen' ? 'Judul (opsional, otomatis dari nama asesmen)' : 'Judul', x ? x.Judul : '')
-    + `<label for="p_is">${tipe === 'tugas' ? 'Instruksi / keterangan tugas (singkat)' : tipe === 'materi' ? 'Isi materi (teks)' : 'Catatan untuk siswa (opsional)'}</label><textarea id="p_is" rows="${tipe === 'asesmen' ? 3 : tipe === 'tugas' ? 3 : 7}">${esc(x ? x.Isi : '')}</textarea>`
+    + `<label>${tipe === 'tugas' ? 'Instruksi / keterangan tugas (singkat)' : tipe === 'materi' ? 'Isi materi (teks)' : 'Catatan untuk siswa (opsional)'}</label><div id="p_is_host"></div>`
     + (tipe === 'tugas' ? `<label>📋 Lembar tugas — tulis soal / pertanyaan di sini <small class="mut">(boleh dikosongkan bila Anda melampirkan file Word / PDF / Video di bawah)</small></label><div id="p_lembar"></div>` : '')
     + (tipe === 'tugas' ? `<div class="row">${fld('p_tg', 'Tenggat (opsional)', x ? x.Tenggat : '', 'date')}${fld('p_mx', 'Nilai maksimal', x ? x.Maks : 100, 'number')}</div>` : '')
     + (tipe !== 'asesmen' ? `<label>Lampiran file &amp; akses siswa (maks. 15 MB per file, hingga 10 file)</label>${uplHtml('p_up', 'Pilih akses siswa untuk tiap file: <b>Tampil di LMS</b> (dibuka langsung di halaman LMS: PDF, Word .docx, Excel, gambar, suara, video), <b>Hanya tautan unduh</b>, atau <b>Hanya guru</b> (tidak terlihat siswa). Word .doc, PowerPoint, dan ZIP hanya bisa berupa unduhan. Untuk video besar, gunakan tautan di bawah. Penyimpanan di Drive: Dokumen File LMS › nama grup kelas › judul materi.')}<label>Tautan video / materi (maksimal 10)</label><div id="p_links"></div><button type="button" class="btn ghost sm" id="p_addlink">+ Tambah Link</button><small class="mut">Tautan YouTube, Vimeo, Google Drive / Docs / Sheets / Slides, atau alamat langsung file video (.mp4, .webm) dan audio akan diputar di dalam LMS. Tautan lain dibuka di tab baru. File Drive harus dibagikan “siapa pun yang memiliki tautan”.</small>` : '')
     + (tipe === 'tugas' ? `<div class="cvopt"><label class="chk"><input type="checkbox" id="p_canvas" ${x && x.Canvas ? 'checked' : ''}><span><b>🖊️ Aktifkan Lembar Jawaban Siswa (Canvas)</b></span></label><small class="mut" style="display:block;margin-top:4px">Siswa menjawab langsung di Canvas yang memiliki toolbar pengolah kata (tebal, miring, garis bawah, daftar, tabel, simbol, rumus). <b>Salin &amp; tempel dinonaktifkan</b> di Canvas siswa. Cocok dipasangkan dengan lembar tugas tertulis atau file Word / PDF / Video di atas.</small></div>` : '')
     + `<label>Akses siswa</label><div class="seg" id="p_akses" role="radiogroup" aria-label="Akses siswa">${[['sembunyi', '🙈 Sembunyi'], ['tampil', '👁️ Tampil'], ['kunci', '🔒 Dikunci']].map(a => `<button type="button" data-v="${a[0]}" class="${(x ? (x.Akses || (x.GuruOnly ? 'sembunyi' : 'tampil')) : 'tampil') === a[0] ? 'on' : ''}" role="radio">${a[1]}</button>`).join('')}</div><small class="mut" style="display:block;margin:6px 0 10px"><b>Sembunyi</b>: tidak terlihat siswa. <b>Tampil</b>: siswa dapat membuka. <b>Dikunci</b>: judul terlihat tetapi isi, lampiran, pengumpulan, dan ujian tertutup sampai Anda membukanya lagi.</small>`
     + `<label class="chk"><input type="checkbox" id="p_ct" ${x && x.Catat ? 'checked' : ''}><span>Hitung sebagai pertemuan di <b>Catatan Progres</b> (daring / asinkron)</span></label><small class="mut" style="display:block;margin-top:4px">Siswa yang sudah menyelesaikan item ini (menandai materi selesai, mengumpulkan tugas, atau menyelesaikan asesmen) dapat dicatat otomatis sebagai pertemuan daring lewat tombol “Catat ke Catatan Progres”. Kosongkan untuk item latihan tambahan.</small>`;
-  let lembarEd = null;
+  let lembarEd = null, isiEd = null;
   const mo = modal((x ? 'Ubah ' : 'Tambah ') + T[1].toLowerCase(), body, async () => {
     if (chk) chk();
+    if (isiEd.html().length > RT_MAX) throw new Error('Isi terlalu panjang. Persingkat teks Anda.');
     if (lembarEd && lembarEd.html().length > RT_MAX) throw new Error('Lembar tugas terlalu panjang. Persingkat teks atau pindahkan sebagian soal ke file lampiran.');
     const meeting = Number(val('p_meeting'));
     if (!meetings.some(m => Number(m.Pertemuan) === meeting)) throw new Error('Pilih pertemuan yang valid.');
     const linkValues = tipe !== 'asesmen' ? Array.from($('#p_links').querySelectorAll('input')).map(input => input.value.trim()).filter(Boolean) : [];
     if (linkValues.length > 10) throw new Error('Maksimal 10 tautan.');
-    await api('savePost', {ID: x && x.ID, KelasID: KL.id, Tipe: tipe, Kode: tipe === 'asesmen' ? val('p_kd') : '', Judul: val('p_jd'), Isi: $('#p_is').value, Tenggat: tipe === 'tugas' ? val('p_tg') : '', Maks: tipe === 'tugas' ? val('p_mx') : '',
+    await api('savePost', {ID: x && x.ID, KelasID: KL.id, Tipe: tipe, Kode: tipe === 'asesmen' ? val('p_kd') : '', Judul: val('p_jd'), Isi: isiEd.html(), Tenggat: tipe === 'tugas' ? val('p_tg') : '', Maks: tipe === 'tugas' ? val('p_mx') : '',
       Files: arr.map(f => ({id: f.id, mode: f.mode})), Links: linkValues.join('\n'), Catat: $('#p_ct').checked, Akses: ($('#p_akses .on') || {dataset: {v: 'tampil'}}).dataset.v, Pertemuan: meeting,
       Lembar: tipe === 'tugas' && lembarEd ? lembarEd.html() : '', Canvas: tipe === 'tugas' && $('#p_canvas').checked});
     toast('Tersimpan'); await kelasDetail();
   });
   $('#p_akses').onclick = e => { const b = e.target.closest('button'); if (!b) return; $('#p_akses').querySelectorAll('button').forEach(z => z.classList.toggle('on', z === b)); };
+  isiEd = rtEditor($('#p_is_host'), {html: x ? rich(x.Isi) : '', ph: tipe === 'materi' ? 'Tulis isi materi di sini…' : 'Tulis keterangan untuk siswa…', minH: tipe === 'materi' ? 220 : 120});
   if (tipe === 'tugas') { mo.firstElementChild.classList.add('cv'); lembarEd = rtEditor($('#p_lembar'), {html: x ? x.Lembar : '', ph: 'Tulis soal atau pertanyaan untuk siswa di sini…', minH: 180}); }
   const chk = tipe !== 'asesmen' ? uploader('p_up', arr, () => ({KelasID: KL.id, Judul: val('p_jd')}), 15, 10, true) : null;
   if (tipe !== 'asesmen') {
@@ -2011,15 +2066,17 @@ function tugasForm(x) {
   const lembar = x.Lembar ? `<details class="lembar" open><summary class="lembar-h">📋 Lembar tugas (klik untuk membuka / menutup)</summary><div class="rte-view" style="max-height:34vh;overflow:auto">${lmsSafeHTML(x.Lembar)}</div></details>` : '';
   const answer = cvOn
     ? `<label>🖊️ Lembar jawaban (Canvas)</label><div id="t_cv"></div><small class="mut">Tulis jawaban langsung di Canvas. Salin dan tempel dinonaktifkan. Jawaban belum terkirim sebelum Anda menekan <b>Kirim tugas</b>.</small>`
-    : `<label for="t_tx">Jawaban (boleh kosong jika melampirkan file)</label><textarea id="t_tx" rows="6" placeholder="Tulis jawaban Anda di sini...">${esc(s ? s.Teks : '')}</textarea>`;
-  let cv = null;
+    : `<label>Jawaban (boleh kosong jika melampirkan file)</label><div id="t_tx_host"></div>`;
+  let cv = null, tx = null;
   const o = modal('Kumpulkan tugas', `<p style="margin:0 0 4px"><b>${esc(x.Judul)}</b></p>${lembar}${answer}<label>${cvOn ? 'File tugas tambahan (opsional, ' : 'File tugas ('}maks. 10 MB per file, hingga 5 file)</label>${uplHtml('t_up', 'PDF, Word, Excel, PowerPoint, gambar, audio, video, atau ZIP.')}`,
     async () => {
       chk();
+      if (tx && tx.html().length > RT_MAX) throw new Error('Jawaban terlalu panjang. Persingkat jawaban atau lampirkan file.');
       if (cv && cv.html().length > RT_MAX) throw new Error('Jawaban Canvas terlalu panjang. Persingkat jawaban atau lampirkan file.');
-      await api('submitTugas', {PostID: x.ID, Teks: cvOn ? (s ? s.Teks : '') : $('#t_tx').value, Canvas: cvOn ? cv.html() : undefined, Files: arr.map(f => ({id: f.id}))});
+      await api('submitTugas', {PostID: x.ID, Teks: cvOn ? (s ? s.Teks : '') : tx.html(), Canvas: cvOn ? cv.html() : undefined, Files: arr.map(f => ({id: f.id}))});
       delete CVDRAFT[x.ID]; toast('Tugas terkirim'); await kelasDetail();
     }, 'Kirim tugas');
+  if (!cvOn) { o.firstElementChild.classList.add('cv'); tx = rtEditor($('#t_tx_host'), {html: s ? rich(s.Teks) : '', ph: 'Tulis jawaban Anda di sini…', minH: 200}); }
   if (cvOn) {
     o.firstElementChild.classList.add('cv');
     cv = rtEditor($('#t_cv'), {html: CVDRAFT[x.ID] !== undefined ? CVDRAFT[x.ID] : (s ? s.Canvas : ''), nocopy: true, ph: 'Tulis jawaban Anda di sini…', minH: 300, onInput: () => { if (cv) CVDRAFT[x.ID] = cv.html(); }});
@@ -2095,7 +2152,7 @@ async function subsModal(x) {
   const D = await api('kelasSubs', {ID: x.ID}), p = D.post, tg = p.Tipe === 'tugas';
   const stat = r => p.Tipe === 'asesmen' ? (r.selesaiAsm ? `<span class="tag g">Sudah • skor ${r.skor}</span>` : '<span class="tag">Belum</span>') : !r.sub ? '<span class="tag">Belum</span>' : r.sub.Status === 'Dinilai' ? '<span class="tag g">Dinilai</span>' : r.sub.Status === 'Selesai' ? '<span class="tag g">Selesai</span>' : '<span class="tag y">Terkumpul</span>';
   const row = r => { const s = r.sub; return `<div class="sr" data-u="${esc(r.Username)}"><div class="sh"><b>${esc(r.Nama)}</b>${stat(r)}${s ? `<small class="mut">${esc(s.Waktu)}${tg && p.Tenggat && String(s.Waktu).slice(0, 10) > p.Tenggat ? ' • terlambat' : ''}</small>` : ''}${s && s.Dicatat ? `<span class="tag">📈 pertemuan ${s.Pertemuan}</span>` : ''}</div>
-    ${tg && s ? `${s.Teks ? `<div class="tx">${autolink(s.Teks)}</div>` : ''}${s.Canvas ? `<div class="cvsub"><small class="mut">Jawaban di Canvas</small><div class="rte-view">${lmsSafeHTML(s.Canvas)}</div></div>` : ''}${filesHtml(s.Files)}<div class="gr"><input type="number" class="gn" min="0" max="${p.Maks}" step="0.5" placeholder="Nilai (0–${p.Maks})" value="${s.Nilai == null ? '' : s.Nilai}"><input class="gc" maxlength="1000" placeholder="Komentar untuk siswa (opsional)" value="${esc(s.Komentar)}"><button class="btn sm" data-save>Simpan nilai</button></div>` : ''}</div>`; };
+    ${tg && s ? `${s.Teks ? `<div class="tx rte-view">${/<\/?[a-z][^>]*>/i.test(s.Teks) ? rich(s.Teks) : autolink(s.Teks)}</div>` : ''}${s.Canvas ? `<div class="cvsub"><small class="mut">Jawaban di Canvas</small><div class="rte-view">${lmsSafeHTML(s.Canvas)}</div></div>` : ''}${filesHtml(s.Files)}<div class="gr"><input type="number" class="gn" min="0" max="${p.Maks}" step="0.5" placeholder="Nilai (0–${p.Maks})" value="${s.Nilai == null ? '' : s.Nilai}"><input class="gc" maxlength="1000" placeholder="Komentar untuk siswa (opsional)" value="${esc(s.Komentar)}"><button class="btn sm" data-save>Simpan nilai</button></div>` : ''}</div>`; };
   const o = viewModal((tg ? 'Pengumpulan: ' : 'Progres: ') + p.Judul, `<div style="max-height:62vh;overflow:auto">${D.rows.map(row).join('') || '<div class="empty">Belum ada siswa di kelas ini.</div>'}</div>`);
   if (tg) { const rb = document.createElement('button'); rb.className = 'btn ghost'; rb.textContent = '📊 Rekap seluruh tugas'; rb.onclick = () => rekapTugas(KL.id).catch(fail); o.querySelector('.foot').prepend(rb); }
   if (p.Catat) { const b = document.createElement('button'); b.className = 'btn'; b.textContent = 'Catat ke Catatan Progres'; b.onclick = () => catatLms(x); o.querySelector('.foot').prepend(b); }
@@ -2190,86 +2247,281 @@ async function rekapTugas(kid) {
 
 
 /* ---------- Editor pengolah kata: Lembar tugas (guru) & Canvas jawaban (siswa) ---------- */
+/* ===== Pengolah kata lengkap: dipakai Catatan, materi/tugas LMS, jawaban siswa, dan soal asesmen ===== */
+const RT_MAX = 40000;
+const RT_FONTS = ['Arial', 'Times New Roman', 'Georgia', 'Verdana', 'Tahoma', 'Trebuchet MS', 'Courier New', 'Comic Sans MS', 'Cambria', 'Calibri', 'Garamond', 'Palatino Linotype'];
+const RT_SIZES = [8, 9, 10, 11, 12, 14, 16, 18, 20, 24, 28, 32, 36, 48];
+const RT_COLORS = ['#000000', '#434343', '#666666', '#999999', '#cccccc', '#ffffff', '#e03131', '#f76707', '#f59f00', '#2f9e44', '#1971c2', '#7048e8', '#c2255c', '#0b7285', '#a61e4d', '#862e9c', '#5f3dc4', '#1864ab', '#087f5b', '#5c940d', '#e67700', '#d9480f', '#c92a2a', '#495057'];
+const RT_HL = ['#fff3a3', '#ffd8a8', '#ffc9c9', '#d3f9d8', '#c5f6fa', '#d0ebff', '#e5dbff', '#fcc2d7', '#e9ecef', '#ffffff'];
+const RT_BUL = [['disc', '•', 'Bulat penuh'], ['circle', '○', 'Bulat kosong'], ['square', '■', 'Kotak'], ['"➤ "', '➤', 'Panah'], ['"✓ "', '✓', 'Centang'], ['"★ "', '★', 'Bintang'], ['"◆ "', '◆', 'Belah ketupat'], ['"❖ "', '❖', 'Bunga']];
+const RT_NUM = [['decimal', '1. 2. 3.'], ['decimal-leading-zero', '01 02 03'], ['lower-alpha', 'a. b. c.'], ['upper-alpha', 'A. B. C.'], ['lower-roman', 'i. ii. iii.'], ['upper-roman', 'I. II. III.'], ['lower-greek', 'α β γ']];
+const RT_TEX = [
+  ['Dasar', [['\\frac{a}{b}', 'Pecahan'], ['\\dfrac{a}{b}', 'Pecahan besar'], ['\\sqrt{x}', 'Akar'], ['\\sqrt[n]{x}', 'Akar ke-n'], ['x^{n}', 'Pangkat'], ['x_{n}', 'Indeks bawah'], ['x_{i}^{n}', 'Indeks & pangkat'], ['\\left|x\\right|', 'Nilai mutlak'], ['\\left(\\frac{a}{b}\\right)', 'Kurung besar'], ['\\pm', ''], ['\\mp', ''], ['\\times', ''], ['\\div', ''], ['\\cdot', ''], ['\\neq', ''], ['\\approx', ''], ['\\leq', ''], ['\\geq', ''], ['\\equiv', ''], ['\\propto', ''], ['\\infty', ''], ['\\%', ''], ['^{\\circ}', 'Derajat'], ['n!', 'Faktorial']]],
+  ['Aljabar & Kalkulus', [['\\sum_{i=1}^{n} x_i', 'Sigma'], ['\\prod_{i=1}^{n} x_i', 'Phi besar'], ['\\int_{a}^{b} f(x)\\,dx', 'Integral'], ['\\oint', 'Integral tertutup'], ['\\lim_{x \\to 0} f(x)', 'Limit'], ['\\frac{dy}{dx}', 'Turunan'], ['\\frac{\\partial f}{\\partial x}', 'Turunan parsial'], ['\\log_{a} b', 'Logaritma'], ['\\ln x', ''], ['\\sin \\theta', ''], ['\\cos \\theta', ''], ['\\tan \\theta', ''], ['\\binom{n}{k}', 'Kombinasi'], ['x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}', 'Rumus ABC'], ['a^2 + b^2 = c^2', 'Pythagoras'], ['\\begin{cases} x + y = 5 \\\\ x - y = 1 \\end{cases}', 'Sistem persamaan'], ['\\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}', 'Matriks'], ['\\begin{vmatrix} a & b \\\\ c & d \\end{vmatrix}', 'Determinan']]],
+  ['Geometri & Himpunan', [['\\angle ABC', 'Sudut'], ['\\triangle ABC', 'Segitiga'], ['\\overline{AB}', 'Ruas garis'], ['\\vec{v}', 'Vektor'], ['\\perp', ''], ['\\parallel', ''], ['\\cong', ''], ['\\sim', ''], ['\\pi r^2', 'Luas lingkaran'], ['\\in', ''], ['\\notin', ''], ['\\subset', ''], ['\\subseteq', ''], ['\\cup', ''], ['\\cap', ''], ['\\emptyset', ''], ['\\forall', ''], ['\\exists', ''], ['\\Rightarrow', ''], ['\\Leftrightarrow', ''], ['\\therefore', ''], ['\\because', ''], ['\\mathbb{R}', ''], ['\\mathbb{N}', ''], ['\\mathbb{Z}', ''], ['\\mathbb{Q}', '']]],
+  ['Fisika', [['v = \\frac{s}{t}', 'Kecepatan'], ['F = m \\cdot a', 'Hukum II Newton'], ['E = mc^2', 'Energi'], ['E_k = \\frac{1}{2}mv^2', 'Energi kinetik'], ['E_p = mgh', 'Energi potensial'], ['W = F \\cdot s', 'Usaha'], ['P = \\frac{F}{A}', 'Tekanan'], ['V = I R', 'Hukum Ohm'], ['\\Delta x', ''], ['\\vec{F}', ''], ['\\omega', ''], ['\\lambda', ''], ['\\rho', ''], ['\\mu', ''], ['\\Omega', ''], ['\\hbar', ''], ['\\nabla', ''], ['\\mathrm{m/s^2}', 'm/s²'], ['\\mathrm{kg\\,m/s}', 'kg m/s'], ['^{\\circ}\\mathrm{C}', '°C'], ['\\mathrm{N\\,m}', 'N m'], ['\\mathrm{J/(kg\\cdot K)}', 'J/kg K']]],
+  ['Kimia', [['\\ce{H2O}', 'Air'], ['\\ce{CO2}', ''], ['\\ce{H2SO4}', ''], ['\\ce{CH3COOH}', ''], ['\\ce{2H2 + O2 -> 2H2O}', 'Reaksi'], ['\\ce{N2 + 3H2 <=> 2NH3}', 'Kesetimbangan'], ['\\ce{Na+}', 'Ion +'], ['\\ce{SO4^2-}', 'Ion −'], ['\\ce{Fe^{3+}}', ''], ['\\ce{^{14}_{6}C}', 'Isotop'], ['\\ce{A ->[\\Delta] B}', 'Pemanasan'], ['\\ce{CaCO3 v}', 'Endapan'], ['\\ce{CO2 ^}', 'Gas'], ['\\ce{pH = -log[H+]}', 'pH'], ['\\Delta H', ''], ['\\rightleftharpoons', 'Bolak-balik'], ['\\xrightarrow{\\text{katalis}}', 'Katalis']]],
+  ['Yunani', ['\\alpha', '\\beta', '\\gamma', '\\delta', '\\epsilon', '\\zeta', '\\eta', '\\theta', '\\lambda', '\\mu', '\\nu', '\\xi', '\\pi', '\\rho', '\\sigma', '\\tau', '\\phi', '\\chi', '\\psi', '\\omega', '\\Gamma', '\\Delta', '\\Theta', '\\Lambda', '\\Xi', '\\Pi', '\\Sigma', '\\Phi', '\\Psi', '\\Omega'].map(t => [t, ''])]
+];
+const RT_SYM_EXTRA = [
+  ['Operator & himpunan', ['±', '∓', '×', '÷', '·', '∗', '∘', '≠', '≡', '≈', '≅', '∼', '∝', '≤', '≥', '≪', '≫', '∈', '∉', '∋', '⊂', '⊃', '⊆', '⊇', '∪', '∩', '∅', '∀', '∃', '∄', '¬', '∧', '∨', '⊕', '⊗', '⇒', '⇔', '∴', '∵', '∞', '√', '∛', '∜', '∑', '∏', '∫', '∬', '∭', '∮', '∂', '∇', '‰', '′', '″']],
+  ['Panah', ['←', '→', '↑', '↓', '↔', '↕', '↖', '↗', '↘', '↙', '⇐', '⇒', '⇑', '⇓', '⇔', '⇄', '⇆', '⇌', '⇋', '↦', '↩', '↪', '⟵', '⟶', '⟷', '➔', '➜', '➤', '➡', '⬅', '⬆', '⬇', '↺', '↻']],
+  ['Kimia & fisika', ['⇌', '→', '←', '↑', '↓', '⁺', '⁻', '⁰', '¹', '²', '³', '⁴', '⁵', '⁶', '⁷', '⁸', '⁹', '₀', '₁', '₂', '₃', '₄', '₅', '₆', '₇', '₈', '₉', '°', '℃', '℉', 'Å', 'µ', 'Ω', 'ℏ', 'ℓ', '‰', '•', '∆', '∇', '⊥', '∥', '⟂', '⌀']],
+  ['Geometri', ['∠', '∡', '△', '▲', '▽', '□', '■', '▭', '◇', '◆', '○', '●', '◎', '⊥', '∥', '≅', '∼', '⌒', '°', '′', '″', '⊙', '⬠', '⬡', '★', '☆']],
+  ['Pecahan & angka', ['½', '⅓', '⅔', '¼', '¾', '⅕', '⅖', '⅗', '⅘', '⅙', '⅚', '⅛', '⅜', '⅝', '⅞', '①', '②', '③', '④', '⑤', '⑥', '⑦', '⑧', '⑨', '⑩', 'Ⅰ', 'Ⅱ', 'Ⅲ', 'Ⅳ', 'Ⅴ', 'Ⅵ', 'Ⅶ', 'Ⅷ', 'Ⅸ', 'Ⅹ']],
+  ['Mata uang & tanda', ['Rp', '$', '€', '£', '¥', '¢', '₹', '₩', '฿', '©', '®', '™', '§', '¶', '†', '‡', '•', '◦', '…', '—', '–', '«', '»', '“', '”', '‘', '’', '‹', '›', '¡', '¿', '№', '✓', '✔', '✗', '✘', '♥', '♦', '♣', '♠', '☀', '☁', '☂', '⚡']]
+];
+const rtSymInit = () => { if (rtSymInit.d) return; rtSymInit.d = 1; XSYM.push(...RT_SYM_EXTRA.filter(g => !XSYM.some(x => x[0] === g[0]))); };
+
+const RT_TAGS = new Set(['B', 'STRONG', 'I', 'EM', 'U', 'S', 'STRIKE', 'SUP', 'SUB', 'BR', 'P', 'DIV', 'SPAN', 'UL', 'OL', 'LI', 'TABLE', 'THEAD', 'TBODY', 'TR', 'TD', 'TH', 'H1', 'H2', 'H3', 'BLOCKQUOTE', 'A']);
+const RT_DROP = new Set(['SCRIPT', 'STYLE', 'IFRAME', 'OBJECT', 'EMBED', 'SVG', 'MATH', 'FORM', 'TEXTAREA', 'SELECT', 'BUTTON', 'VIDEO', 'AUDIO', 'NOSCRIPT', 'IMG', 'LINK', 'META', 'TITLE', 'HEAD', 'INPUT', 'CANVAS']);
+const RT_BLOCK = new Set(['P', 'DIV', 'LI', 'TD', 'TH', 'H1', 'H2', 'H3', 'BLOCKQUOTE']);
+const RT_COLOR = /^(?!initial$|inherit$|unset$|revert$|currentcolor$)(#[0-9a-f]{3,8}|transparent|rgba?\(\s*\d{1,3}\s*,\s*\d{1,3}\s*,\s*\d{1,3}\s*(,\s*[\d.]+\s*)?\)|[a-z]{3,20})$/i;
+const RT_LST = /^(decimal|decimal-leading-zero|lower-alpha|upper-alpha|lower-latin|upper-latin|lower-roman|upper-roman|lower-greek|upper-greek|disc|circle|square|none|"[\u2022-\u2BFF\u2190-\u21FF ]{1,3}")$/;
+function rtStyle(n) {
+  const st = n.style, out = [];
+  if (!st) return '';
+  const v = k => (st[k] || '').trim(), blk = RT_BLOCK.has(n.tagName);
+  const c = v('color'); if (c && RT_COLOR.test(c)) out.push('color:' + c);
+  const bg = v('backgroundColor'); if (bg && RT_COLOR.test(bg) && bg !== 'transparent') out.push('background-color:' + bg);
+  const fs = v('fontSize'); if (/^\d{1,2}(\.\d)?(px|pt)$/.test(fs) && parseFloat(fs) >= 8 && parseFloat(fs) <= 72) out.push('font-size:' + fs);
+  const ff = v('fontFamily').split(',')[0].replace(/["']/g, '').trim();
+  if (ff && (RT_FONTS.some(x => x.toLowerCase() === ff.toLowerCase()) || /^(serif|sans-serif|monospace|cursive)$/i.test(ff))) out.push('font-family:' + ff);
+  const fw = v('fontWeight'); if (/^(bold|[6-9]00)$/.test(fw)) out.push('font-weight:bold');
+  if (v('fontStyle') === 'italic') out.push('font-style:italic');
+  const td = (v('textDecorationLine') || v('textDecoration')).toLowerCase(), dec = [];
+  if (/underline/.test(td)) dec.push('underline'); if (/line-through/.test(td)) dec.push('line-through');
+  if (dec.length) out.push('text-decoration:' + dec.join(' '));
+  if (blk) {
+    const ta = v('textAlign'); if (/^(left|center|right|justify)$/.test(ta)) out.push('text-align:' + ta);
+    const ti = v('textIndent'); if (/^\d{1,3}(\.\d)?(px|pt|em)$/.test(ti) && parseFloat(ti) <= 240 && parseFloat(ti) > 0) out.push('text-indent:' + ti);
+    const ml = v('marginLeft'); if (/^\d{1,3}(\.\d)?(px|pt|em)$/.test(ml) && parseFloat(ml) <= 240 && parseFloat(ml) > 0) out.push('margin-left:' + ml);
+  }
+  if (n.tagName === 'UL' || n.tagName === 'OL') { const l = v('listStyleType'); if (l && RT_LST.test(l)) out.push('list-style-type:' + l); }
+  return out.join(';');
+}
 function lmsSafeHTML(html) {
   const doc = new DOMParser().parseFromString('<body>' + (html || '') + '</body>', 'text/html');
-  const allowed = new Set(['B', 'STRONG', 'I', 'EM', 'U', 'S', 'STRIKE', 'SUP', 'SUB', 'BR', 'P', 'DIV', 'SPAN', 'UL', 'OL', 'LI', 'TABLE', 'THEAD', 'TBODY', 'TR', 'TD', 'TH', 'H3', 'BLOCKQUOTE']);
-  const drop = new Set(['SCRIPT', 'STYLE', 'IFRAME', 'OBJECT', 'EMBED', 'SVG', 'MATH', 'FORM', 'TEXTAREA', 'SELECT', 'BUTTON', 'VIDEO', 'AUDIO', 'NOSCRIPT', 'IMG', 'LINK', 'META', 'TITLE', 'HEAD']);
-  const alignable = new Set(['P', 'DIV', 'LI', 'TD', 'TH', 'H3', 'BLOCKQUOTE']);
   const clean = parent => {
     for (const n of Array.from(parent.childNodes)) {
       if (n.nodeType === 3) continue;
-      if (n.nodeType !== 1 || drop.has(n.tagName)) { n.remove(); continue; }
-      if (!allowed.has(n.tagName)) { clean(n); n.replaceWith(...n.childNodes); continue; }
-      const ta = n.style && n.style.textAlign, ls = n.style && n.style.listStyleType, cs = n.getAttribute('colspan') || '', rs = n.getAttribute('rowspan') || '';
+      if (n.nodeType !== 1 || RT_DROP.has(n.tagName)) { n.remove(); continue; }
+      if (n.tagName === 'SPAN' && n.classList.contains('mf')) {   // rumus: hanya sumber LaTeX yang disimpan; tampilannya dibuat ulang saat dibaca
+        const tex = String(n.getAttribute('data-tex') || '').slice(0, 600);
+        Array.from(n.attributes).forEach(a => n.removeAttribute(a.name)); n.textContent = '';
+        if (!tex || /[\u0000-\u001f]/.test(tex)) { n.remove(); continue; }
+        n.className = 'mf'; n.setAttribute('data-tex', tex); continue;
+      }
+      if (!RT_TAGS.has(n.tagName)) { clean(n); n.replaceWith(...n.childNodes); continue; }
+      const style = rtStyle(n), cs = n.getAttribute('colspan') || '', rs = n.getAttribute('rowspan') || '', href = n.getAttribute('href') || '';
       Array.from(n.attributes).forEach(a => n.removeAttribute(a.name));
-      if (ta && /^(left|center|right|justify)$/.test(ta) && alignable.has(n.tagName)) n.style.textAlign = ta;
-      if (n.tagName === 'OL' && /^(decimal|lower-alpha|upper-alpha|lower-roman|upper-roman)$/.test(ls || '')) n.style.listStyleType = ls;
+      if (style) n.setAttribute('style', style);
       if (n.tagName === 'TD' || n.tagName === 'TH') { if (/^\d{1,2}$/.test(cs)) n.setAttribute('colspan', cs); if (/^\d{1,2}$/.test(rs)) n.setAttribute('rowspan', rs); }
+      if (n.tagName === 'A') { try { const u = new URL(href); if (u.protocol === 'http:' || u.protocol === 'https:') { n.setAttribute('href', u.href); n.setAttribute('target', '_blank'); n.setAttribute('rel', 'noopener noreferrer'); } } catch (e) {} }
       clean(n);
     }
   };
   clean(doc.body); return doc.body.innerHTML;
 }
-const RT_ALN = {justifyLeft: 'M1 2h14M1 5.5h9M1 9h14M1 12.5h9', justifyCenter: 'M1 2h14M4 5.5h8M1 9h14M4 12.5h8', justifyRight: 'M1 2h14M6 5.5h9M1 9h14M6 12.5h9'};
-const RT_MAX = 40000;
-/* host: elemen kosong tempat editor dipasang. opsi: html (isi awal), nocopy (blokir salin/tempel), ph (placeholder), minH (tinggi minimal px), onInput(fn) */
+const notesSafeHTML = lmsSafeHTML;
+// Tampilan teks berformat. Teks lama (tanpa tag) tetap ditampilkan apa adanya. Bungkus hasilnya dengan <div class="rte-view">.
+const rich = h => { h = String(h == null ? '' : h); return /<\/?[a-z][^>]*>/i.test(h) ? lmsSafeHTML(h) : esc(h).replace(/\n/g, '<br>'); };
+const richBox = (h, cls) => `<div class="rte-view ${cls || ''}">${rich(h)}</div>`;
+
+/* Rumus (LaTeX) dirender KaTeX dari CDN hanya saat ada rumus di halaman atau panel rumus dibuka. */
+const KATEX = {p: null};
+function loadKatex() {
+  if (KATEX.p) return KATEX.p;
+  const base = 'https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/';
+  KATEX.p = new Promise((ok, no) => {
+    const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = base + 'katex.min.css'; document.head.appendChild(l);
+    const s = document.createElement('script'); s.src = base + 'katex.min.js';
+    s.onload = () => { const m = document.createElement('script'); m.src = base + 'contrib/mhchem.min.js'; m.onload = m.onerror = () => ok(window.katex); document.head.appendChild(m); };
+    s.onerror = () => no(new Error('KaTeX tidak dapat dimuat'));
+    document.head.appendChild(s);
+  });
+  KATEX.p.catch(() => { KATEX.p = null; });
+  return KATEX.p;
+}
+function rtMath(root) {
+  const els = Array.from((root || document).querySelectorAll('.mf:not([data-d])'));
+  if (!els.length) return;
+  els.forEach(el => { el.dataset.d = 'p'; });
+  loadKatex().then(k => els.forEach(el => {
+    try { k.render(el.dataset.tex || '', el, {throwOnError: false, displayMode: false, strict: 'ignore', trust: false, maxExpand: 200}); el.dataset.d = '1'; } catch (e) { el.textContent = el.dataset.tex; el.dataset.d = 'x'; }
+  })).catch(() => els.forEach(el => { el.textContent = el.dataset.tex; el.dataset.d = 'x'; el.classList.add('mf-raw'); }));
+}
+new MutationObserver(() => { clearTimeout(rtMath.t); rtMath.t = setTimeout(() => rtMath(document), 60); }).observe(document.documentElement, {childList: true, subtree: true});
+
+/* host: elemen kosong tempat editor dipasang. opsi: html (isi awal), nocopy (blokir salin/tempel), ph (placeholder), minH (tinggi minimal px), onInput(fn), compact (toolbar ringkas) */
 function rtEditor(host, o) {
-  o = o || {};
-  const nocopy = !!o.nocopy, btn = (cmd, label, title) => `<button type="button" data-rc="${cmd}" title="${title}" aria-label="${title}">${label}</button>`;
+  o = o || {}; rtSymInit();
+  const nocopy = !!o.nocopy;
+  const B = (cmd, label, title) => `<button type="button" data-rc="${cmd}" title="${title}" aria-label="${title}">${label}</button>`;
+  const P = (k, label, title) => `<button type="button" data-rp="${k}" title="${title}" aria-label="${title}">${label}</button>`;
+  const ico = (d, w) => `<svg width="${w || 16}" height="14" viewBox="0 0 16 14" aria-hidden="true"><path d="${d}" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>`;
+  const G = (...x) => `<div class="rtg">${x.join('')}</div>`;
   host.innerHTML = `<div class="rte${nocopy ? ' nocopy' : ''}"><div class="rtb" role="toolbar" aria-label="Toolbar pengolah kata">`
-    + btn('bold', '<b>B</b>', 'Tebal') + btn('italic', '<i>I</i>', 'Miring') + btn('underline', '<u>U</u>', 'Garis bawah') + btn('strikeThrough', '<s>S</s>', 'Coret') + btn('superscript', 'x²', 'Pangkat (superscript)') + btn('subscript', 'x₂', 'Indeks (subscript)') + '<i></i>'
-    + btn('insertUnorderedList', '• Poin', 'Daftar poin') + btn('insertOrderedList', '1. Nomor', 'Daftar bernomor')
-    + '<select data-rlist title="Jenis daftar bernomor" aria-label="Jenis daftar bernomor"><option value="">Nomor/huruf</option><option value="decimal">1, 2, 3</option><option value="lower-alpha">a, b, c</option><option value="upper-alpha">A, B, C</option><option value="lower-roman">i, ii, iii</option></select><i></i>'
-    + Object.keys(RT_ALN).map(c => btn(c, `<svg width="16" height="14" viewBox="0 0 16 14" aria-hidden="true"><path d="${RT_ALN[c]}" stroke="currentColor" stroke-width="1.8" fill="none"/></svg>`, c === 'justifyLeft' ? 'Rata kiri' : c === 'justifyCenter' ? 'Rata tengah' : 'Rata kanan')).join('') + '<i></i>'
-    + '<button type="button" data-rp="tbl" title="Sisipkan tabel">▦ Tabel</button><button type="button" data-rp="sym" title="Daftar simbol">Ω Simbol</button><button type="button" data-rp="rum" title="Daftar rumus">ƒx Rumus</button><i></i>'
-    + XQUICK.filter(c => ['√', '×', '÷', '±', '≤', '≥', '≠', '°', 'π', '→'].indexOf(c[1]) >= 0).map(c => `<button type="button" data-ri="${esc(c[1])}" title="${esc(c[1])}">${esc(c[0])}</button>`).join('') + '<i></i>'
-    + btn('undo', '↶', 'Urungkan') + btn('redo', '↷', 'Ulangi') + btn('removeFormat', 'Tx', 'Hapus format')
-    + `</div><div class="rtp" hidden></div><div class="rte-ed" contenteditable="true" role="textbox" aria-multiline="true" data-ph="${esc(o.ph || 'Tulis di sini…')}" spellcheck="false" ${o.minH ? `style="min-height:${Number(o.minH)}px"` : ''}></div><div class="rte-foot"><span class="rte-cnt"></span><span>${nocopy ? '🔒 Salin &amp; tempel dinonaktifkan' : 'Tempel dari Word diperbolehkan (format disederhanakan)'}</span></div></div>`;
-  const ed = host.querySelector('.rte-ed'), pn = host.querySelector('.rtp'), cnt = host.querySelector('.rte-cnt');
-  ed.innerHTML = lmsSafeHTML(o.html || '');
-  let saved = null, kind = '', tab = 0, warnAt = 0;
+    + `<div class="rtr">`
+    + G(`<select data-rfont title="Jenis huruf" aria-label="Jenis huruf"><option value="">Huruf bawaan</option>${RT_FONTS.map(f => `<option value="${f}" style="font-family:'${f}'">${f}</option>`).join('')}</select>`, `<select data-rsize title="Ukuran huruf" aria-label="Ukuran huruf"><option value="">Ukuran</option>${RT_SIZES.map(z => `<option value="${z}">${z}</option>`).join('')}</select>`)
+    + G(B('bold', '<b>B</b>', 'Tebal (Ctrl+B)'), B('italic', '<i>I</i>', 'Miring (Ctrl+I)'), B('underline', '<u>U</u>', 'Garis bawah (Ctrl+U)'), B('strikeThrough', '<s>S</s>', 'Coret'), B('superscript', 'x²', 'Pangkat (superscript)'), B('subscript', 'x₂', 'Indeks bawah (subscript)'))
+    + G(P('col', '<span class="rtc" style="border-bottom-color:#e03131">A</span>', 'Warna huruf'), P('hl', '<span class="rtc hl">ab</span>', 'Sorot teks (highlight)'), P('shd', '▨', 'Shading paragraf / sel'))
+    + G(B('justifyLeft', ico('M1 2h14M1 5.5h9M1 9h14M1 12.5h9'), 'Rata kiri'), B('justifyCenter', ico('M1 2h14M4 5.5h8M1 9h14M4 12.5h8'), 'Rata tengah'), B('justifyRight', ico('M1 2h14M6 5.5h9M1 9h14M6 12.5h9'), 'Rata kanan'), B('justifyFull', ico('M1 2h14M1 5.5h14M1 9h14M1 12.5h14'), 'Rata kiri-kanan (justify)'))
+    + `</div><div class="rtr">`
+    + G(P('bul', '• ▾', 'Daftar poin (berbagai bentuk)'), P('num', '1. ▾', 'Penomoran (berbagai jenis)'), `<button type="button" data-rc="outdent" title="Kurangi menjorok" aria-label="Kurangi menjorok">${ico('M1 2h14M6 5.5h9M6 9h9M1 12.5h14M4 5l-3 2.2 3 2.2')}</button>`, `<button type="button" data-rc="indent" title="Tambah menjorok" aria-label="Tambah menjorok">${ico('M1 2h14M6 5.5h9M6 9h9M1 12.5h14M1 5l3 2.2-3 2.2')}</button>`, `<button type="button" data-rindent title="Tab: baris pertama paragraf menjorok" aria-label="Tab paragraf">⇥¶</button>`)
+    + G(`<button type="button" data-rpaint title="Format painter: salin format teks terpilih ke teks lain" aria-label="Format painter">🖌</button>`, P('tbl', '▦', 'Sisipkan / ubah tabel'), P('sym', 'Ω', 'Simbol lengkap'), P('rum', 'ƒ<small>x</small>', 'Rumus matematika, fisika, kimia'))
+    + G(B('undo', '↶', 'Urungkan (Ctrl+Z)'), B('redo', '↷', 'Ulangi (Ctrl+Y)'), B('removeFormat', 'T<small>×</small>', 'Hapus format'))
+    + `</div></div><div class="rtp" hidden></div><div class="rte-ed" contenteditable="true" role="textbox" aria-multiline="true" data-ph="${esc(o.ph || 'Tulis di sini…')}" spellcheck="false" ${o.minH ? `style="min-height:${Number(o.minH)}px"` : ''}></div><div class="rte-foot"><span class="rte-cnt"></span><span>${nocopy ? '🔒 Salin &amp; tempel dinonaktifkan' : 'Tab = paragraf menjorok • Esc lalu Tab untuk keluar kolom'}</span></div></div>`;
+  const ed = host.querySelector('.rte-ed'), pn = host.querySelector('.rtp'), cnt = host.querySelector('.rte-cnt'), tbar = host.querySelector('.rte');
+  const mount = html => { ed.innerHTML = lmsSafeHTML(html || ''); ed.querySelectorAll('.mf').forEach(m => m.setAttribute('contenteditable', 'false')); rtMath(ed); };
+  mount(o.html);
+  let saved = null, kind = '', tab = 0, warnAt = 0, painter = null, editing = null, draft = '', esc1 = false;
+  const nodeEl = n => n && (n.nodeType === 1 ? n : n.parentElement);
   const remember = () => { const sl = getSelection(); if (sl && sl.rangeCount && ed.contains(sl.anchorNode) && ed.contains(sl.focusNode)) saved = sl.getRangeAt(0).cloneRange(); };
-  const restore = () => { ed.focus({preventScroll: true}); if (saved && ed.contains(saved.commonAncestorContainer)) { const sl = getSelection(); sl.removeAllRanges(); sl.addRange(saved); } };
-  const textOf = () => ed.textContent.replace(/\u00a0/g, ' ').trim();
+  const restore = () => { ed.focus({preventScroll: true}); try { document.execCommand('styleWithCSS', false, true); } catch (e) {} if (saved && ed.contains(saved.commonAncestorContainer)) { const sl = getSelection(); sl.removeAllRanges(); sl.addRange(saved); } };
+  const textOf = () => ed.textContent.replace(/\u00a0|\u200b/g, ' ').trim();
   const update = () => { const len = lmsSafeHTML(ed.innerHTML).length; cnt.innerHTML = len > RT_MAX ? '<span class="bad">Terlalu panjang, persingkat teks Anda</span>' : textOf().length + ' karakter'; if (o.onInput) o.onInput(); };
+  const stateOf = c => { try { return document.queryCommandState(c); } catch (e) { return false; } };
+  const sync = () => {
+    if (!ed.isConnected) return;
+    ['bold', 'italic', 'underline', 'strikeThrough', 'superscript', 'subscript', 'justifyLeft', 'justifyCenter', 'justifyRight', 'justifyFull'].forEach(c => { const b = tbar.querySelector('[data-rc="' + c + '"]'); if (b) b.classList.toggle('on', stateOf(c)); });
+    const el = nodeEl(getSelection().anchorNode); if (!el || !ed.contains(el)) return;
+    const cs = getComputedStyle(el), f = cs.fontFamily.split(',')[0].replace(/["']/g, '').trim(), pt = Math.round(parseFloat(cs.fontSize) * .75);
+    const fs = tbar.querySelector('[data-rfont]'), zs = tbar.querySelector('[data-rsize]');
+    fs.value = RT_FONTS.includes(f) ? f : ''; zs.value = RT_SIZES.includes(pt) && (el.closest('[style*="font-size"]') && ed.contains(el.closest('[style*="font-size"]'))) ? String(pt) : '';
+  };
   ['keyup', 'mouseup', 'touchend', 'focus', 'blur'].forEach(n => ed.addEventListener(n, remember));
   ed.addEventListener('input', () => { remember(); update(); });
-  const onSel = () => { if (!ed.isConnected) return document.removeEventListener('selectionchange', onSel); if (document.activeElement === ed) remember(); };
+  const onSel = () => { if (!ed.isConnected) return document.removeEventListener('selectionchange', onSel); if (document.activeElement === ed) { remember(); sync(); } };
   document.addEventListener('selectionchange', onSel);
-  const done = () => { remember(); update(); };
+  const done = () => { remember(); update(); sync(); };
   const run = (cmd, v) => { restore(); document.execCommand(cmd, false, v == null ? null : v); done(); };
-  const putText = (t, c) => { restore(); document.execCommand('insertText', false, t); const sl = getSelection(); if (c != null && c < t.length && sl && sl.modify) for (let i = 0; i < t.length - c; i++) sl.modify('move', 'backward', 'character'); done(); };
+  const putText = t => { restore(); document.execCommand('insertText', false, t); done(); };
+  const putHTML = h => { restore(); document.execCommand('insertHTML', false, h); ed.querySelectorAll('.mf:not([contenteditable])').forEach(m => m.setAttribute('contenteditable', 'false')); rtMath(ed); done(); };
+  const curBlocks = () => {
+    restore(); const sl = getSelection(); if (!sl.rangeCount) return [];
+    const r = sl.getRangeAt(0), out = new Set(), add = n => { const b = nodeEl(n) && nodeEl(n).closest('p,div,li,td,th,h1,h2,h3,blockquote'); if (b && ed.contains(b) && b !== ed) out.add(b); };
+    add(r.startContainer); add(r.endContainer);
+    ed.querySelectorAll('p,div,li,td,th,h1,h2,h3,blockquote').forEach(b => { if (r.intersectsNode(b) && !b.querySelector('p,div,li,td,th')) out.add(b); });
+    if (!out.size) { document.execCommand('formatBlock', false, 'p'); remember(); add(getSelection().anchorNode); }
+    return Array.from(out);
+  };
+  const setFontSize = pt => {
+    restore(); document.execCommand('fontSize', false, '7');
+    ed.querySelectorAll('font[size="7"],span[style*="xxx-large"]').forEach(n => {
+      if (n.tagName === 'FONT') { const s = document.createElement('span'); s.style.fontSize = pt + 'pt'; while (n.firstChild) s.appendChild(n.firstChild); n.replaceWith(s); } else n.style.fontSize = pt + 'pt';   // span: gaya lain (tebal, miring, warna) tetap dipertahankan
+    });
+    done();
+  };
+  const setList = (tag, type) => {
+    restore(); let el = nodeEl(getSelection().anchorNode), l = el && el.closest(tag);
+    if (!l || !ed.contains(l)) { document.execCommand(tag === 'ul' ? 'insertUnorderedList' : 'insertOrderedList'); el = nodeEl(getSelection().anchorNode); l = el && el.closest(tag); }
+    if (l && ed.contains(l)) l.style.listStyleType = type; done();
+  };
+  const curCell = () => { restore(); const el = nodeEl(getSelection().anchorNode), c = el && el.closest('td,th'); return c && ed.contains(c) ? c : null; };
+  const tableOp = fn => {
+    const cell = curCell(); if (!cell) { toast('Letakkan kursor di dalam tabel terlebih dulu.', true); return; }
+    const tbl = cell.closest('table'), r = cell.parentElement.rowIndex, c = cell.cellIndex, clone = tbl.cloneNode(true);
+    fn(clone, r, c); const rg = document.createRange(); rg.selectNode(tbl); const sl = getSelection(); sl.removeAllRanges(); sl.addRange(rg);
+    document.execCommand('insertHTML', false, clone.outerHTML); done();
+  };
+  const blankRow = (tr) => { const n = tr.cloneNode(true); Array.from(n.cells).forEach(c => { c.innerHTML = '&nbsp;'; c.removeAttribute('colspan'); c.removeAttribute('rowspan'); }); return n; };
+  const TOPS = {
+    rowUp: (t, r) => t.rows[r].before(blankRow(t.rows[r])), rowDown: (t, r) => t.rows[r].after(blankRow(t.rows[r])),
+    colLeft: (t, r, c) => Array.from(t.rows).forEach(tr => { const x = tr.cells[Math.min(c, tr.cells.length - 1)]; const n = document.createElement(x.tagName); n.innerHTML = '&nbsp;'; x.before(n); }),
+    colRight: (t, r, c) => Array.from(t.rows).forEach(tr => { const x = tr.cells[Math.min(c, tr.cells.length - 1)]; const n = document.createElement(x.tagName); n.innerHTML = '&nbsp;'; x.after(n); }),
+    delRow: (t, r) => { if (t.rows.length > 1) t.rows[r].remove(); else t.remove(); },
+    delCol: (t, r, c) => { if (t.rows[0].cells.length <= 1) return t.remove(); Array.from(t.rows).forEach(tr => { if (tr.cells[c]) tr.cells[c].remove(); }); },
+    head: t => { Array.from(t.rows[0].cells).forEach(x => { const n = document.createElement(x.tagName === 'TH' ? 'td' : 'th'); n.innerHTML = x.innerHTML; x.replaceWith(n); }); }
+  };
+  const colorGrid = (cols, attr, extra) => `<div class="rtsw">${cols.map(c => `<button type="button" ${attr}="${c}" style="background:${c}" title="${c}" aria-label="${c}"></button>`).join('')}</div><div class="rtt"><label>Warna lain <input type="color" data-rcust value="#e03131" aria-label="Pilih warna lain"></label><button type="button" ${attr}="" class="rtx">${extra}</button></div>`;
+  const texPick = (t, label) => `<button type="button" data-rtex="${esc(t)}" title="${esc(label || t)}"><span class="mf" data-tex="${esc(t)}"></span></button>`;
   const drawPn = () => {
-    host.querySelectorAll('[data-rp]').forEach(b => b.classList.toggle('on', b.dataset.rp === kind));
+    tbar.querySelectorAll('[data-rp]').forEach(b => b.classList.toggle('on', b.dataset.rp === kind));
     if (!kind) { pn.hidden = true; pn.innerHTML = ''; return; }
     pn.hidden = false;
-    pn.innerHTML = kind === 'sym' ? `<div class="xpt">${XSYM.map((g, i) => `<button type="button" data-rtab="${i}" class="${i === tab ? 'on' : ''}">${esc(g[0])}</button>`).join('')}</div><div class="xpg">${XSYM[tab][1].map(c => `<button type="button" data-ri="${esc(c)}">${esc(c)}</button>`).join('')}</div>`
-      : kind === 'rum' ? `<div class="xpg wide">${XRUM.map(f => `<button type="button" data-ri="${esc(f[1])}" ${f[2] == null ? '' : `data-rcaret="${f[2]}"`}>${esc(f[0])}</button>`).join('')}</div>`
-      : '<div class="rtt">Baris <input type="number" min="1" max="10" value="3" data-trow aria-label="Jumlah baris"> Kolom <input type="number" min="1" max="8" value="3" data-tcol aria-label="Jumlah kolom"> <button type="button" data-rtgo>Sisipkan tabel</button></div>';
+    if (kind === 'col') pn.innerHTML = `<div class="rtt"><b>Warna huruf</b></div>` + colorGrid(RT_COLORS, 'data-rcol', 'Otomatis (hitam)');
+    else if (kind === 'hl') pn.innerHTML = `<div class="rtt"><b>Sorot teks</b></div>` + colorGrid(RT_HL.concat(RT_COLORS.slice(6, 14)), 'data-rhl', 'Hapus sorotan');
+    else if (kind === 'shd') pn.innerHTML = `<div class="rtt"><b>Shading paragraf / sel tabel</b></div>` + colorGrid(RT_HL.concat(['#f1f3f5', '#dee2e6', '#a5d8ff', '#b2f2bb', '#ffec99', '#ffc9c9']), 'data-rshd', 'Hapus shading');
+    else if (kind === 'bul') pn.innerHTML = `<div class="rtt"><b>Daftar poin</b></div><div class="rtl">${RT_BUL.map(b => `<button type="button" data-rbul='${esc(b[0])}' title="${b[2]}"><span class="rtbm">${b[1]}</span>${b[2]}</button>`).join('')}</div>`;
+    else if (kind === 'num') pn.innerHTML = `<div class="rtt"><b>Penomoran</b></div><div class="rtl">${RT_NUM.map(b => `<button type="button" data-rnum="${b[0]}">${b[1]}</button>`).join('')}</div>`;
+    else if (kind === 'sym') pn.innerHTML = `<div class="xpt">${XSYM.map((g, i) => `<button type="button" data-rtab="${i}" class="${i === tab ? 'on' : ''}">${esc(g[0])}</button>`).join('')}</div><div class="xpg">${XSYM[tab][1].map(c => `<button type="button" data-ri="${esc(c)}">${esc(c)}</button>`).join('')}</div>`;
+    else if (kind === 'tbl') pn.innerHTML = `<div class="rtt"><b>Tabel</b> Baris <input type="number" min="1" max="20" value="3" data-trow aria-label="Jumlah baris"> Kolom <input type="number" min="1" max="10" value="3" data-tcol aria-label="Jumlah kolom"> <label class="rtk"><input type="checkbox" data-thead checked> Baris judul</label> <button type="button" data-rtgo>Sisipkan tabel</button></div><div class="rtt rto"><span>Ubah tabel (kursor di dalam sel):</span><button type="button" data-rtop="rowUp">＋ Baris atas</button><button type="button" data-rtop="rowDown">＋ Baris bawah</button><button type="button" data-rtop="colLeft">＋ Kolom kiri</button><button type="button" data-rtop="colRight">＋ Kolom kanan</button><button type="button" data-rtop="delRow">− Baris</button><button type="button" data-rtop="delCol">− Kolom</button><button type="button" data-rtop="head">Baris judul</button><button type="button" data-rtop="delTbl" class="bad">Hapus tabel</button></div>`;
+    else if (kind === 'rum') {
+      pn.innerHTML = `<div class="xpt">${RT_TEX.map((g, i) => `<button type="button" data-rtab="${i}" class="${i === tab ? 'on' : ''}">${esc(g[0])}</button>`).join('')}</div><div class="xpg tex">${RT_TEX[tab][1].map(x => texPick(x[0], x[1])).join('')}</div>`
+        + `<div class="rtf"><label>${editing ? 'Ubah rumus (LaTeX)' : 'Rumus (LaTeX) — klik contoh di atas lalu sesuaikan'}</label><textarea data-rtx rows="2" spellcheck="false" placeholder="mis. \\frac{a}{b} atau \\ce{H2O}">${esc(draft)}</textarea><div class="rtv"><span class="mf-pv"></span></div><div class="rtt"><button type="button" data-rfx>${editing ? 'Perbarui rumus' : 'Sisipkan rumus'}</button><button type="button" data-rfxx>Batal</button></div></div>`;
+      showPv();
+    }
   };
+  const showPv = () => { const pv = pn.querySelector('.mf-pv'); if (!pv) return; pv.innerHTML = ''; const m = document.createElement('span'); m.className = 'mf'; m.dataset.tex = draft || '\\square'; pv.appendChild(m); rtMath(pv); };
   const warn = () => { const t = Date.now(); if (t - warnAt > 1500) { warnAt = t; toast('Salin dan tempel dinonaktifkan pada lembar jawaban ini.', true); } };
-  const tbar = host.querySelector('.rte');
-  tbar.addEventListener('mousedown', e => { if (e.target.closest('.rtb,.rtp') && !e.target.closest('input,select')) e.preventDefault(); });
+  tbar.addEventListener('mousedown', e => { if (e.target.closest('.rtb,.rtp') && !e.target.closest('input,select,textarea,label')) e.preventDefault(); });
+  tbar.addEventListener('input', e => { if (e.target.matches('[data-rtx]')) { draft = e.target.value; clearTimeout(showPv.t); showPv.t = setTimeout(showPv, 160); } });
   tbar.addEventListener('change', e => {
-    if (!e.target.matches('[data-rlist]')) return; const v = e.target.value; e.target.value = ''; if (!v) return;
-    restore(); const sl = getSelection(), el = sl && sl.anchorNode && (sl.anchorNode.nodeType === 1 ? sl.anchorNode : sl.anchorNode.parentElement); let ol = el && el.closest('ol');
-    if (!ol || !ed.contains(ol)) { document.execCommand('insertOrderedList'); const s2 = getSelection(), e2 = s2 && s2.anchorNode && (s2.anchorNode.nodeType === 1 ? s2.anchorNode : s2.anchorNode.parentElement); ol = e2 && e2.closest('ol'); }
-    if (ol && ed.contains(ol)) ol.style.listStyleType = v; done();
+    const t = e.target;
+    if (t.matches('[data-rfont]')) { run('fontName', t.value || 'Figtree'); }
+    else if (t.matches('[data-rsize]') && t.value) setFontSize(Number(t.value));
+    else if (t.matches('[data-rcust]')) applyColor({col: 'rcol', hl: 'rhl', shd: 'rshd'}[kind], t.value);
   });
+  const applyColor = (attr, v) => {
+    if (attr === 'rcol') run('foreColor', v || '#000000');
+    else if (attr === 'rhl') run('hiliteColor', v || 'transparent');
+    else if (attr === 'rshd') { const cell = curCell(); const bl = cell ? [cell] : curBlocks(); bl.forEach(b => { b.style.backgroundColor = v || ''; }); done(); }
+  };
+  const paintApply = c => {
+    restore();
+    [['bold', c.b], ['italic', c.i], ['underline', c.u], ['strikeThrough', c.s], ['superscript', c.sup], ['subscript', c.sub]].forEach(x => { if (stateOf(x[0]) !== x[1]) document.execCommand(x[0], false, null); });
+    document.execCommand('foreColor', false, c.color);
+    document.execCommand('hiliteColor', false, /^rgba\(0, 0, 0, 0\)|transparent/.test(c.bg) ? 'transparent' : c.bg);
+    if (RT_FONTS.includes(c.font)) document.execCommand('fontName', false, c.font);
+    setFontSize(Math.max(8, Math.min(72, Math.round(parseFloat(c.size) * .75))));
+    document.execCommand({left: 'justifyLeft', center: 'justifyCenter', right: 'justifyRight', justify: 'justifyFull'}[c.align] || 'justifyLeft', false, null);
+    done();
+  };
+  const paintCap = () => {
+    restore(); const el = nodeEl(getSelection().anchorNode); if (!el || !ed.contains(el)) return null;
+    const cs = getComputedStyle(el), bl = el.closest('p,div,li,td,th,h1,h2,h3,blockquote') || ed, ta = getComputedStyle(bl).textAlign;
+    return {b: stateOf('bold'), i: stateOf('italic'), u: stateOf('underline'), s: stateOf('strikeThrough'), sup: stateOf('superscript'), sub: stateOf('subscript'), color: cs.color, bg: cs.backgroundColor, font: cs.fontFamily.split(',')[0].replace(/["']/g, '').trim(), size: cs.fontSize, align: /^(center|right|justify)$/.test(ta) ? ta : 'left'};
+  };
+  const endPaint = () => { painter = null; ed.classList.remove('painting'); const b = tbar.querySelector('[data-rpaint]'); if (b) b.classList.remove('on'); };
+  const tryPaint = () => { if (!painter) return; const sl = getSelection(); if (!sl.rangeCount || sl.isCollapsed || !ed.contains(sl.anchorNode)) return; remember(); const c = painter; endPaint(); paintApply(c); };
+  ed.addEventListener('mouseup', () => setTimeout(tryPaint, 0)); ed.addEventListener('touchend', () => setTimeout(tryPaint, 50));
   tbar.addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b || !tbar.contains(b)) return;
+    const d = b.dataset;
+    if (d.rtex != null || b.closest('.xpg.tex')) { e.preventDefault(); const ta = pn.querySelector('[data-rtx]'), t = b.dataset.rtex; draft = (draft ? draft + ' ' : '') + t; if (ta) { ta.value = draft; ta.focus(); } showPv(); return; }
     e.preventDefault();
-    if (b.dataset.rc) return run(b.dataset.rc);
-    if (b.dataset.rp) { kind = kind === b.dataset.rp ? '' : b.dataset.rp; if (kind === 'sym') tab = 0; return drawPn(); }
-    if (b.dataset.rtab != null) { tab = Number(b.dataset.rtab) || 0; return drawPn(); }
-    if (b.dataset.ri != null) return putText(b.dataset.ri, b.dataset.rcaret != null ? Number(b.dataset.rcaret) : null);
-    if (b.hasAttribute('data-rtgo')) {
-      const r = Math.min(10, Math.max(1, Number(pn.querySelector('[data-trow]').value) || 3)), c = Math.min(8, Math.max(1, Number(pn.querySelector('[data-tcol]').value) || 3));
-      restore(); document.execCommand('insertHTML', false, '<table><tbody>' + ('<tr>' + '<td>&nbsp;</td>'.repeat(c) + '</tr>').repeat(r) + '</tbody></table><p><br></p>'); kind = ''; drawPn(); done();
+    if (d.rc) return run(d.rc);
+    if (d.rp) { kind = kind === d.rp ? '' : d.rp; tab = 0; if (kind === 'rum' && !editing) draft = ''; if (kind !== 'rum') editing = null; if (kind === 'rum') loadKatex().catch(() => {}); return drawPn(); }
+    if (d.rtab != null) { tab = Number(d.rtab) || 0; return drawPn(); }
+    if (d.ri != null) return putText(d.ri);
+    const ck = ['rcol', 'rhl', 'rshd'].find(k => k in d); if (ck) return applyColor(ck, d[ck]);
+    if (d.rbul != null) { kind = ''; drawPn(); return setList('ul', d.rbul); }
+    if (d.rnum != null) { kind = ''; drawPn(); return setList('ol', d.rnum); }
+    if ('rindent' in d) { const bl = curBlocks(); const on = bl.some(x => x.style.textIndent); bl.forEach(x => { x.style.textIndent = on ? '' : '36pt'; }); return done(); }
+    if ('rpaint' in d) { if (painter) return endPaint(); painter = paintCap(); if (!painter) return toast('Pilih/letakkan kursor pada teks yang formatnya ingin disalin.', true); ed.classList.add('painting'); b.classList.add('on'); toast('Sekarang blok teks tujuan untuk menempelkan format.'); return; }
+    if ('rtgo' in d) {
+      const r = Math.min(20, Math.max(1, Number(pn.querySelector('[data-trow]').value) || 3)), c = Math.min(10, Math.max(1, Number(pn.querySelector('[data-tcol]').value) || 3)), hd = pn.querySelector('[data-thead]').checked;
+      const row = (tag) => '<tr>' + `<${tag}>&nbsp;</${tag}>`.repeat(c) + '</tr>';
+      putHTML('<table><tbody>' + (hd ? row('th') : '') + row('td').repeat(r - (hd ? 1 : 0)) + '</tbody></table><p><br></p>'); kind = ''; return drawPn();
     }
+    if (d.rtop) { if (d.rtop === 'delTbl') { const cell = curCell(); if (!cell) return toast('Letakkan kursor di dalam tabel.', true); const tbl = cell.closest('table'), rg = document.createRange(); rg.selectNode(tbl); const sl = getSelection(); sl.removeAllRanges(); sl.addRange(rg); document.execCommand('delete'); return done(); } return tableOp(TOPS[d.rtop]); }
+    if ('rfx' in d) { const tex = draft.trim(); if (!tex) return toast('Tulis atau pilih rumus terlebih dulu.', true); if (editing && ed.contains(editing)) { editing.dataset.tex = tex; delete editing.dataset.d; editing.textContent = ''; rtMath(ed); editing = null; draft = ''; kind = ''; drawPn(); return done(); } const h = `<span class="mf" data-tex="${esc(tex)}" contenteditable="false">&#8203;</span>&nbsp;`; draft = ''; kind = ''; drawPn(); return putHTML(h); }
+    if ('rfxx' in d) { editing = null; draft = ''; kind = ''; return drawPn(); }
+  });
+  ed.addEventListener('click', e => { const m = e.target.closest && e.target.closest('.mf'); if (m && ed.contains(m)) { editing = m; draft = m.dataset.tex || ''; kind = 'rum'; tab = 0; drawPn(); } });
+  ed.addEventListener('keydown', e => {
+    if (e.key === 'Escape') { esc1 = true; return; }
+    if (e.key !== 'Tab' || e.ctrlKey || e.altKey || e.metaKey) { esc1 = false; return; }
+    if (esc1) { esc1 = false; return; }
+    e.preventDefault(); const el = nodeEl(getSelection().anchorNode);
+    if (el && el.closest('li') && ed.contains(el)) return run(e.shiftKey ? 'outdent' : 'indent');
+    if (e.shiftKey) return run('outdent');
+    const sl = getSelection(), r = sl.rangeCount && sl.getRangeAt(0), bl = el && el.closest('p,div,h1,h2,h3,blockquote');
+    let atStart = false; if (r && r.collapsed && bl && ed.contains(bl)) { const pre = document.createRange(); pre.selectNodeContents(bl); pre.setEnd(r.startContainer, r.startOffset); atStart = !pre.toString().replace(/\u200b/g, ''); }
+    if (atStart) { bl.style.textIndent = bl.style.textIndent ? '' : '36pt'; done(); } else putText('\u00a0\u00a0\u00a0\u00a0');
   });
   if (nocopy) {
-    /* Canvas siswa: salin, potong, tempel, seret-lepas teks, dan menu klik kanan diblokir */
     ['copy', 'cut', 'paste', 'drop'].forEach(n => ed.addEventListener(n, e => { e.preventDefault(); e.stopPropagation(); warn(); }));
     ['dragstart', 'dragover', 'contextmenu'].forEach(n => ed.addEventListener(n, e => e.preventDefault()));
     ed.addEventListener('beforeinput', e => { if (/^(insertFromPaste|insertFromPasteAsQuotation|insertFromDrop|insertFromYank|deleteByCut)$/.test(e.inputType)) { e.preventDefault(); warn(); } });
@@ -2283,9 +2535,10 @@ function rtEditor(host, o) {
     });
   }
   update();
-  return {el: ed, focus: () => ed.focus(), text: textOf,
-    html: () => { const h = lmsSafeHTML(ed.innerHTML).trim(); return !textOf() && !ed.querySelector('table') ? '' : h; }};
+  return {el: ed, focus: () => ed.focus(), text: textOf, set: h => { mount(h); update(); },
+    html: () => { const h = lmsSafeHTML(ed.innerHTML).trim(); return !textOf() && !ed.querySelector('table,.mf') ? '' : h; }};
 }
+
 
 /* ---------- Hasil & dashboard siswa ---------- */
 async function vResults() {
@@ -5622,10 +5875,13 @@ async function vAsesmen() {
   bind('[data-d]', async a => { if (!await askConfirm(`Hapus asesmen ${a.Nama}? Hasil siswa yang sudah ada tetap tersimpan.`)) return; try { await api('delAsesmen', {Kode: a.Kode}); toast('Asesmen dihapus'); vAsesmen(); } catch (e) { fail(e); } });
 }
 function asmForm(a, per) {
-  const Q = JSON.parse(JSON.stringify(a.soal || []));
+  const Q = JSON.parse(JSON.stringify(a.soal || [])), QED = [];
   const rq = () => { $('#qb').innerHTML = Q.map((q, i) => `<div class="qc"><div class="qh"><b>Soal ${i + 1}</b><select class="qt">${['pg', 'js', 'es'].map(t => `<option value="${t}" ${q.t === t ? 'selected' : ''}>${TJ[t]} (${PTS[t]} poin)</option>`).join('')}</select><button class="btn del sm qx" type="button">Hapus</button></div>
-    <textarea class="qq" rows="2" placeholder="Tulis pertanyaan">${esc(q.q)}</textarea>${q.t === 'pg' ? ['A', 'B', 'C', 'D'].map((L, j) => `<div class="qo"><label><input type="radio" name="k${i}" value="${L}" ${q.k === L ? 'checked' : ''}> ${L}</label><input class="qop" value="${esc((q.o || [])[j])}" placeholder="Opsi ${L}"></div>`).join('') : `<input class="qk" value="${esc(q.k)}" placeholder="${q.t === 'js' ? 'Kunci jawaban singkat (acuan koreksi)' : 'Pedoman jawaban (acuan koreksi)'}">`}</div>`).join('') || '<div class="empty">Belum ada soal.</div>'; };
-  const sync = () => document.querySelectorAll('#qb .qc').forEach((c, i) => { const q = Q[i]; q.t = c.querySelector('.qt').value; q.q = c.querySelector('.qq').value;
+    <div class="qq" data-qi="${i}"></div>${q.t === 'pg' ? ['A', 'B', 'C', 'D'].map((L, j) => `<div class="qo"><label><input type="radio" name="k${i}" value="${L}" ${q.k === L ? 'checked' : ''}> ${L}</label><input class="qop" value="${esc((q.o || [])[j])}" placeholder="Opsi ${L}"></div>`).join('') : `<input class="qk" value="${esc(q.k)}" placeholder="${q.t === 'js' ? 'Kunci jawaban singkat (acuan koreksi)' : 'Pedoman jawaban (acuan koreksi)'}">`}</div>`).join('') || '<div class="empty">Belum ada soal.</div>';
+    // Teks soal memakai toolbar lengkap (rumus, simbol, tabel, dll.).
+    QED.length = 0; document.querySelectorAll('#qb .qq').forEach(h => { const i = Number(h.dataset.qi); QED[i] = rtEditor(h, {html: rich(Q[i].q), ph: 'Tulis pertanyaan…', minH: 110}); });
+  };
+  const sync = () => document.querySelectorAll('#qb .qc').forEach((c, i) => { const q = Q[i]; q.t = c.querySelector('.qt').value; q.q = QED[i] ? QED[i].html() : q.q;
     if (q.t === 'pg') { q.o = [...c.querySelectorAll('.qop')].map(x => x.value); q.k = (c.querySelector('input[type=radio]:checked') || {}).value || ''; } else { q.o = []; q.k = (c.querySelector('.qk') || {}).value || ''; } });
   modal(a.Kode ? 'Ubah asesmen' : 'Buat asesmen',
     `<div class="row">${fld('an', 'Nama asesmen', a.Nama)}${sel('ap', 'Program', opts([...new Set(['English', 'Mathematics'].concat(per.map(p => p.Program)))], a.Program))}${sel('aj', 'Jenjang', '<option value="">Semua jenjang</option>' + opts(JENJANG, a.Jenjang))}${fld('ak', 'Kelompok (kosong = semua)', a.Kelompok)}</div>
@@ -5661,7 +5917,7 @@ async function vLap() {
 }
 function korForm(a, r, reload) {
   const ans = JSON.parse(r.Jawaban || '[]'), kor = JSON.parse(r.Koreksi || '{}'), qs = a.soal.map((q, i) => [q, i]).filter(x => x[0].t !== 'pg');
-  modal('Koreksi: ' + r.Nama, qs.map(([q, i]) => `<div class="qc"><b>Soal ${i + 1}</b> <small>(${TJ[q.t]}, maks ${PTS[q.t]})</small><p>${esc(q.q)}</p><p><b>Jawaban siswa:</b> ${esc(ans[i]) || '<i>Tidak dijawab</i>'}</p>${q.k ? `<p><small>Acuan: ${esc(q.k)}</small></p>` : ''}${ans[i] ? `<select data-i="${i}"><option value="">Belum dinilai</option>${OPT[q.t].map(w => `<option ${kor[i] === w ? 'selected' : ''}>${w}</option>`).join('')}</select>` : ''}</div>`).join('') || '<div class="empty">Tidak ada soal yang perlu dikoreksi.</div>',
+  modal('Koreksi: ' + r.Nama, qs.map(([q, i]) => `<div class="qc"><b>Soal ${i + 1}</b> <small>(${TJ[q.t]}, maks ${PTS[q.t]})</small><div class="rte-view">${rich(q.q)}</div><p><b>Jawaban siswa:</b> ${esc(ans[i]) || '<i>Tidak dijawab</i>'}</p>${q.k ? `<p><small>Acuan: ${esc(q.k)}</small></p>` : ''}${ans[i] ? `<select data-i="${i}"><option value="">Belum dinilai</option>${OPT[q.t].map(w => `<option ${kor[i] === w ? 'selected' : ''}>${w}</option>`).join('')}</select>` : ''}</div>`).join('') || '<div class="empty">Tidak ada soal yang perlu dikoreksi.</div>',
     async () => { for (const s of document.querySelectorAll('.modal select[data-i]')) { if (s.value !== '' && Number(s.value) !== kor[s.dataset.i]) await api('nilai', {ID: r.ID, idx: s.dataset.i, bobot: s.value}); } toast('Nilai diperbarui'); reload(); });
 }
 
@@ -6011,7 +6267,7 @@ function examRun(r, ex, a, pv, stream, needFs) {
     const body = q.t === 'pg' ? q.o.map((t, j) => t ? `<div class="xopt ${ans[q.i] === 'ABCD'[j] ? 'on' : ''}" data-v="${'ABCD'[j]}"><b>${'ABCD'[j]}</b><span>${esc(t)}</span></div>` : '').join('')
       : q.t === 'js' ? xedHtml(`<input class="xi" id="xin" maxlength="60" value="${esc(ans[q.i] || '')}" placeholder="Ketik jawaban singkat" autocomplete="off" autocapitalize="off" spellcheck="false">`, true) : xedHtml(`<textarea class="xi" id="xin" rows="7" placeholder="Tulis jawabanmu di sini">${esc(ans[q.i] || '')}</textarea>`, false);
     r.innerHTML = `<div class="xin"><div class="xhead"><b style="font-size:18px">${esc(ex.Nama)}</b>${pv ? '<span class="xtag">Pratinjau</span>' : ''}<span class="xtmr" id="xt"><span id="xtt"></span></span><button class="xbtn sm ghost" id="xend">${pv ? 'Tutup pratinjau' : 'Akhiri asesmen'}</button></div><div class="xbar"><i id="xb"></i></div>
-      <div class="xg"><div class="xcard"><div class="xqh"><span>Soal ${cur + 1} dari ${Q.length}</span><span class="xtype" style="background:var(--${q.t === 'pg' ? 'xpg' : q.t === 'js' ? 'xjs' : 'xes'});color:var(--xqt)">${TJ[q.t]}</span></div><div class="xq">${esc(q.q)}</div>${body}
+      <div class="xg"><div class="xcard"><div class="xqh"><span>Soal ${cur + 1} dari ${Q.length}</span><span class="xtype" style="background:var(--${q.t === 'pg' ? 'xpg' : q.t === 'js' ? 'xjs' : 'xes'});color:var(--xqt)">${TJ[q.t]}</span></div><div class="xq rte-view">${rich(q.q)}</div>${body}
       <div class="xnav"><button class="xbtn" id="xp" ${cur ? '' : 'disabled'}>Sebelumnya</button><button class="xbtn" id="xn">${cur < Q.length - 1 ? 'Berikutnya' : 'Selesai'}</button></div></div>
       <div class="xcard xside"><b>Navigasi soal</b><div class="xmap">${Q.map((s, n) => `<b class="${ans[s.i] ? 'g' : seen[s.i] ? 'y' : ''} ${n === cur ? 'c' : ''}" data-n="${n}">${n + 1}</b>`).join('')}</div><small>Terjawab ${cnt()} dari ${Q.length}</small>${stream ? '<br><small>📷 Kamera aktif</small>' : ''}</div></div></div>`;
     r.querySelectorAll('.xopt').forEach(o => o.onclick = () => { ans[q.i] = o.dataset.v; draw(); });
