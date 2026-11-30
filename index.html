@@ -1004,6 +1004,88 @@ a.btn{display:inline-block;text-align:center;text-decoration:none}
 .jadwal-info p{margin:0;font-size:13px;color:var(--mute)}
 .jadwal-badge{display:inline-block;padding:4px 10px;border-radius:12px;background:var(--mist);color:var(--royal);font-size:11px;font-weight:600;margin-right:6px}
 @media(max-width:900px){.jadwal-cal{font-size:11px}.jadwal-grid{grid-template-columns:50px repeat(7,minmax(80px,1fr))}.jadwal-evt{font-size:10px;padding:4px 6px}}
+
+/* ===== Toolbar pengolah kata (versi final: menimpa aturan lama, warna tetap) ===== */
+.rte,.rte .rtb,.rte .rtp,.rte .rte-foot{color:#12315c;font-family:Figtree,system-ui,sans-serif}
+.rte .rtb{display:flex;flex-direction:column;gap:7px;padding:10px;background:linear-gradient(#f7f9fd,#eef2f9);border-bottom:1.5px solid var(--line)}
+.rte .rtb .rtr{display:flex;flex-wrap:wrap;gap:7px;justify-content:center;align-items:center}
+.rte .rtb .rtg{display:flex;gap:2px;align-items:center;padding:3px;border:1px solid #d9e1ee;border-radius:10px;background:#fff;box-shadow:0 1px 2px rgba(18,49,92,.06)}
+.rte .rtb .rtg button{all:unset;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;min-width:32px;height:32px;padding:0 6px;border-radius:7px;font:700 13.5px/1 Figtree,sans-serif;color:#12315c;cursor:pointer;white-space:nowrap}
+.rte .rtb .rtg button:hover{background:#eaf1fb}.rte .rtb .rtg button:focus-visible{outline:2px solid var(--royal);outline-offset:1px}
+.rte .rtb .rtg button.on{background:var(--royal);color:#fff}
+.rte .rtb .rtg button b,.rte .rtb .rtg button em,.rte .rtb .rtg button u,.rte .rtb .rtg button s{all:unset;font-size:14px;color:inherit}
+.rte .rtb .rtg button b{font-weight:800}.rte .rtb .rtg button em{font-style:italic;font-family:Georgia,serif;font-weight:700}.rte .rtb .rtg button u{text-decoration:underline}.rte .rtb .rtg button s{text-decoration:line-through}
+.rte .rtb .rtg svg{display:block}
+.rte .rtb .rtg select{height:32px;border:1px solid #d9e1ee;border-radius:7px;background:#fff;color:#12315c;font:600 13px Figtree,sans-serif;padding:0 6px;margin:0;width:auto;min-width:0;box-shadow:none}
+.rte .rtb .rtg select[data-rfont]{width:134px}.rte .rtb .rtg select[data-rsize]{width:78px}
+.rte .rtp{padding:10px 12px;background:#fcfdff;border-bottom:1.5px solid var(--line);max-height:300px;overflow:auto}
+.rte .rtp,.rte .rtp *{color:#12315c}
+.rte .rtp button{all:unset;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:32px;padding:4px 10px;border:1px solid #d9e1ee;border-radius:8px;background:#fff;font:600 13px Figtree,sans-serif;color:#12315c;cursor:pointer}
+.rte .rtp button:hover{border-color:var(--royal);background:#f1f7ff}
+.rte .rtp button.on{background:var(--royal);color:#fff;border-color:var(--royal)}
+.rte .rtp .xpt{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}.rte .rtp .xpt button{min-height:30px;font-size:12.5px;padding:3px 10px}
+.rte .rtp .xpg{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:5px}.rte .rtp .xpg button{padding:2px;font-size:16px;font-weight:500}
+.rte .rtp .xpg.tex{grid-template-columns:repeat(auto-fill,minmax(96px,1fr))}.rte .rtp .xpg.tex button{min-height:48px;padding:6px 4px;font-weight:400;font-size:15px}
+.rte .rtp .rtsw{display:grid;grid-template-columns:repeat(auto-fill,minmax(30px,1fr));gap:7px;max-width:480px}.rte .rtp .rtsw button{min-height:0;height:30px;width:100%;padding:0;border:1.5px solid rgba(0,0,0,.2);border-radius:7px}
+.rte .rtp .rtl{display:flex;flex-wrap:wrap;gap:7px}.rte .rtp .rtl button{min-width:104px;min-height:38px}
+.rte .rtp .rtt{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px;margin:6px 0}
+.rte .rtp .rtt input[type=number]{width:62px;height:32px;padding:0 8px;margin:0;border:1px solid #d9e1ee;border-radius:7px;background:#fff;color:#12315c}
+.rte .rtp .rtt input[type=color]{width:38px;height:30px;padding:0;border:1px solid #d9e1ee;border-radius:6px;background:#fff;margin:0 0 0 4px;vertical-align:middle}
+.rte .rtp .rtt.rto{margin-top:10px;padding-top:10px;border-top:1px dashed #cfd8e6}.rte .rtp .rtt .bad{color:#c0392b;border-color:#f3c2c2}
+.rte .rtp .rtf textarea{width:100%;box-sizing:border-box;min-height:58px;margin:0 0 8px;padding:8px 10px;border:1px solid #d9e1ee;border-radius:8px;background:#fff;color:#12315c;font:13.5px ui-monospace,Menlo,Consolas,monospace}
+.rte .rtp .rtv{min-height:50px;display:grid;place-items:center;border:1.5px dashed #cfd8e6;border-radius:10px;background:#fff;margin:0 0 8px;padding:8px;overflow:auto;font-size:1.2em;color:#12315c}
+.rte .rtp .rtbm{font-size:18px;min-width:20px;text-align:center;color:var(--royal)}
+.rte .rte-ed{color:#12315c;background:#fff;caret-color:#12315c}.rte .rte-ed .katex,.rte .rtp .katex{color:inherit}
+.rte .rte-ed:empty::before{color:#8a97ad}
+.rte-view .mf,.rte-view .katex{color:inherit}
+.rte .rte-foot{background:#f4f7fc;color:#5d6d89}
+@media(max-width:560px){
+  .rte .rtb{padding:8px;gap:6px}.rte .rtb .rtr{gap:6px}
+  .rte .rtb .rtg button{min-width:30px;height:30px;padding:0 4px}.rte .rtb .rtg select{height:30px}
+  .rte .rtb .rtg select[data-rfont]{width:112px}.rte .rtb .rtg select[data-rsize]{width:68px}
+  .rte .rtp{padding:8px}.rte .rtp .xpg{grid-template-columns:repeat(auto-fill,minmax(36px,1fr))}.rte .rtp .xpg.tex{grid-template-columns:repeat(auto-fill,minmax(84px,1fr))}
+  .rte .rte-ed{padding:12px;font-size:16px}.rte .rte-foot span:last-child{display:none}
+}
+
+.kbar .kb-l{display:flex;align-items:center;gap:10px;flex-wrap:wrap;min-width:0}
+.kb-f{display:flex;align-items:center;gap:8px;margin:0;font:700 12.5px Figtree,sans-serif;color:var(--ink);min-width:0}.kb-f select{width:auto;max-width:min(340px,100%);margin:0}
+.toc-list .tmk{display:flex;flex-wrap:wrap;gap:4px;margin-top:3px}.toc-list .tmk em{font-style:normal;font-size:10.5px;font-weight:700;padding:1px 7px;border-radius:99px}
+.toc-list .tmk .last{background:#ffe8cc;color:#9a4b00}.toc-list .tmk .bm{background:#e5dbff;color:#5f3dc4}
+.tag.last{background:#ffe8cc;color:#9a4b00}
+
+/* ===== LMS tampilan ponsel (≤700px): rapi, sejajar, tombol seukuran ===== */
+@media(max-width:700px){
+  #kroot .top{flex-direction:column;align-items:stretch;gap:12px}
+  #kroot .top .kh-r{width:100%}#kroot #kback{width:100%;justify-content:center}
+  .bars2{gap:10px}.bars2>.class-progress{flex-basis:100%}
+  .kr-card{align-items:flex-start}.kr-card>div:last-child{min-width:0}.kr-card span,.kr-card small{overflow-wrap:anywhere}
+  .kbar{flex-direction:column;align-items:stretch;gap:12px;padding:12px}
+  .kbar .kb-l,.kbar .kb-r{flex-direction:column;align-items:stretch;gap:8px;width:100%}
+  .kbar .kb-l>.btn{width:100%;justify-content:center;min-height:40px}
+  .kb-f{flex-direction:column;align-items:stretch;gap:5px;width:100%}.kb-f select,.kbar .kb-r select{width:100%;max-width:100%}
+  .tabbar{flex-direction:column;align-items:stretch;gap:8px}
+  .tabbar .tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;overflow:visible;flex-wrap:wrap}
+  .tabbar .tabs button{width:100%;padding:9px 4px;font-size:13px;white-space:nowrap}
+  .tabbar .ord-btn{width:100%}
+  .tl-toc{padding:12px}.tl-toc .toc-h small{display:none}.toc-list{grid-template-columns:1fr}
+  .tl-wrap .timeline-head{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;align-items:start}
+  .tm-toggle{flex:none;width:100%;align-items:flex-start}.tm-title{flex:1}.tm-name{font-size:18px;margin-bottom:5px}
+  .tm-mini{flex:none;width:100%;min-width:0}
+  .timeline-head .seg{display:flex;width:100%}.timeline-head .seg button{flex:1;justify-content:center;padding:8px 4px}
+  .tm-title .tag,.tm-title .bmk{font-size:11.5px}.bmk{padding:4px 11px 4px 5px;gap:6px;font-size:11.5px}.bmk i,.bmk svg{transform:scale(.85)}
+  .timeline-actions{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;width:100%}
+  .timeline-actions>*{grid-column:span 2;white-space:nowrap;width:100%;justify-content:center;text-align:center;font-size:12.5px;min-height:40px;padding:8px 6px;margin:0}
+  .timeline-actions [data-texec],.timeline-actions [data-tbookmark]{grid-column:span 3;white-space:normal;line-height:1.2}.timeline-actions [data-tedit]{grid-column:1/-1}
+  .meeting-room{flex-direction:column;align-items:stretch;gap:8px}.meeting-room .btn{width:100%;justify-content:center}.meeting-room small{text-align:center}
+  .tl-item .tl-tools{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .tl-tools .dnd-handle{display:none}
+  .tl-tools .seg{grid-column:1/-1;display:flex;width:100%}.tl-tools .seg button{flex:1;justify-content:center;padding:8px 4px}
+  .tl-tools select{grid-column:1/-1;width:100%;max-width:none}
+  .tl-tools .btn{width:100%;justify-content:center;min-height:38px}
+  .lockcard{padding:13px;gap:12px}
+  .emb-corner{width:100%}
+}
+@media(hover:none){.tl-tools .dnd-handle{display:none}}
 </style>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
 </head>
@@ -1861,17 +1943,19 @@ function timelineHtml(D, list, staff) {
     KL.openFor = D.k.ID; KL.open = new Set((D.bookmarkedMeetings || []).map(String));
     try { const l = localStorage.getItem('ca_kl_open_' + S.user.Username + '_' + D.k.ID); if (l && known.has(l)) KL.open.add(l); } catch (e) {}
   }
+  const lastM = staff ? lmsLast(D) : 0;
   const toc = groups.filter(g => g.m).map(({m}) => {
     const st = stateOf(m), ex = timelineFlag(m.Executed, false), r = stat[m.Pertemuan], cls = ex ? 'done' : st === 'kunci' ? 'lock' : st === 'sembunyi' ? 'hid' : firstOpen && firstOpen.Pertemuan === m.Pertemuan ? 'next' : '';
+    const isBm = staff && (D.bookmarkedMeetings || []).includes(Number(m.Pertemuan)), isLast = staff && lastM > 0 && Number(m.Pertemuan) === lastM;
     const label = ex ? 'Sudah dilaksanakan' : st === 'kunci' ? 'Dikunci' : st === 'sembunyi' ? 'Disembunyikan dari siswa' : firstOpen && firstOpen.Pertemuan === m.Pertemuan ? 'Berikutnya' : 'Belum dilaksanakan';
-    return `<li><button type="button" class="${cls}" data-toc="${esc(m.Pertemuan)}"><span class="ti">${ex ? '✓' : st === 'kunci' ? '🔒' : st === 'sembunyi' ? '🙈' : esc(m.Pertemuan)}</span><span class="tt">Pertemuan ${esc(m.Pertemuan)}<small>${label}</small></span>${r.total ? `<span class="tp" title="${staff ? 'Rata-rata penyelesaian siswa' : 'Progres belajar Anda'}">${r.pct}%</span>` : ''}</button></li>`;
+    return `<li><button type="button" class="${cls}" data-toc="${esc(m.Pertemuan)}"><span class="ti">${ex ? '✓' : st === 'kunci' ? '🔒' : st === 'sembunyi' ? '🙈' : esc(m.Pertemuan)}</span><span class="tt">Pertemuan ${esc(m.Pertemuan)}<small>${label}</small>${isBm || isLast ? `<span class="tmk">${isLast ? '<em class="last">📍 Terakhir diberikan</em>' : ''}${isBm ? '<em class="bm">🔖 Ditandai</em>' : ''}</span>` : ''}</span>${r.total ? `<span class="tp" title="${staff ? 'Rata-rata penyelesaian siswa' : 'Progres belajar Anda'}">${r.pct}%</span>` : ''}</button></li>`;
   }).join('');
   const body = groups.map(({m, posts}) => {
     posts = posts.slice().sort((a, b) => (Number(a.Urutan) || 0) - (Number(b.Urutan) || 0));
     const st = m ? stateOf(m) : 'tampil', locked = st === 'kunci', visible = st !== 'sembunyi', executed = m && timelineFlag(m.Executed, false), bmOn = !!(m && (D.bookmarkedMeetings || []).includes(Number(m.Pertemuan)));
     const cls = !m ? '' : executed ? ' tm-done' : st === 'kunci' ? ' tm-lock' : st === 'sembunyi' ? ' tm-hid' : firstOpen && firstOpen.Pertemuan === m.Pertemuan ? ' tm-next' : '';
     const isOpen = !m || KL.open.has(String(m.Pertemuan)), r = m ? stat[m.Pertemuan] : null;
-    const tags = m ? `<span class="tag ${executed ? 'g' : 'y'}">${executed ? '✔ Sudah dilaksanakan' : '⏳ Belum dilaksanakan'}</span> ${locked ? '<span class="tag y">🔒 Dikunci</span>' : '<span class="tag g">Terbuka</span>'} ${staff && !visible ? '<span class="tag">🙈 Disembunyikan dari siswa</span>' : ''}${staff && bmOn ? ' <span class="bmk">Pertemuan ditandai</span>' : ''}` : '';
+    const tags = m ? `<span class="tag ${executed ? 'g' : 'y'}">${executed ? '✔ Sudah dilaksanakan' : '⏳ Belum dilaksanakan'}</span> ${locked ? '<span class="tag y">🔒 Dikunci</span>' : '<span class="tag g">Terbuka</span>'} ${staff && !visible ? '<span class="tag">🙈 Disembunyikan dari siswa</span>' : ''}${staff && lastM && Number(m.Pertemuan) === lastM ? ' <span class="tag last">📍 Terakhir diberikan</span>' : ''}${staff && bmOn ? ' <span class="bmk">Pertemuan ditandai</span>' : ''}` : '';
     const mini = r && r.total ? `<div class="tm-mini${staff ? '' : ' me'}" title="${staff ? 'Rata-rata penyelesaian siswa pada pertemuan ini' : 'Progres belajar Anda pada pertemuan ini'}"><span>${staff ? 'Siswa selesai' : 'Selesai'} <b>${r.pct}%</b>${staff ? '' : ` • ${r.done}/${r.total}`}</span><div class="bar"><i style="width:${r.pct}%"></i></div></div>` : '';
     const brk = r && r.total ? `<div class="tm-break">${['materi', 'tugas', 'asesmen'].filter(t => r.t[t][1]).map(t => `<span>${TIPE[t][0]} ${TIPE[t][1]} ${staff ? Math.round(r.t[t][0] * 100 / r.t[t][1]) + '% siswa selesai' : r.t[t][0] + '/' + r.t[t][1] + (t === 'materi' ? ' dibaca/selesai' : t === 'tugas' ? ' dikumpulkan' : ' ujian selesai')}</span>`).join('')}</div>` : '';
     const head = m ? `<div class="timeline-head"><button type="button" class="tm-toggle" data-ttoggle="${esc(m.Pertemuan)}" aria-expanded="${isOpen}" aria-controls="tmb-${esc(m.Pertemuan)}"><span class="tm-chev" aria-hidden="true">▸</span><span class="tm-title"><span class="tm-name">Pertemuan ${esc(m.Pertemuan)}</span>${tags}</span></button>${mini}${staff ? seg(st, 'mseg', `data-meet="${esc(m.Pertemuan)}"`) : ''}</div>`
@@ -1883,6 +1967,12 @@ function timelineHtml(D, list, staff) {
   }).join('') || '<div class="panel empty">Belum ada item di bagian ini.</div>';
   let tocOpen = true; try { tocOpen = localStorage.getItem('ca_kl_toc_' + S.user.Username) !== '0'; } catch (e) {}
   return (toc ? `<nav class="panel tl-toc${tocOpen ? '' : ' toc-closed'}" aria-label="Daftar isi pertemuan"><button type="button" class="toc-h" data-tocfold aria-expanded="${tocOpen}" aria-controls="toclist"><span class="tm-chev" aria-hidden="true">▸</span><h4>📑 Daftar isi</h4><small>klik judul untuk membuka/menutup</small></button><ul class="toc-list" id="toclist">${toc}</ul></nav>` : '') + `<div class="tl-wrap">${body}</div>`;
+}
+// Pertemuan terakhir yang telah diberikan: yang terbesar antara pertemuan "Materi terakhir diberikan" dan pertemuan yang sudah dilaksanakan.
+function lmsLast(D) {
+  const bp = D.posts.find(p => p.ID === D.bookmarkPostID), a = bp ? Number(bp.Pertemuan) || 0 : 0;
+  const b = (D.meetings || []).filter(m => timelineFlag(m.Executed, false)).reduce((x, m) => Math.max(x, Number(m.Pertemuan) || 0), 0);
+  return Math.max(a, b);
 }
 // Rekapitulasi di atas daftar isi. Konten "disembunyikan" = item atau pertemuannya disembunyikan; "dikunci" = item atau pertemuannya dikunci.
 function lmsRecap(D, staff) {
@@ -1924,10 +2014,19 @@ function drawKelas() {
     })() +
     (k.Deskripsi ? `<div class="panel tx" style="margin-top:0">${autolink(k.Deskripsi)}</div>` : '') +
     lmsRecap(D, staff) +
-    (staff ? `<div class="kbar"><button class="btn sm" id="krekap" style="background:#7c5cf0">📊 Rekap Tugas</button><div class="kb-r"><span class="bmk">Materi terakhir diberikan</span><select id="kbookmark" aria-label="Materi terakhir diberikan"><option value="">Belum ditandai</option>${D.posts.filter(p => p.Tipe === 'materi').map(p => `<option value="${esc(p.ID)}" ${D.bookmarkPostID === p.ID ? 'selected' : ''}>${esc(p.Judul)}</option>`).join('')}</select></div></div>` : '') +
+    (staff ? `<div class="kbar"><div class="kb-l"><button class="btn sm" id="krekap" style="background:#7c5cf0">📊 Rekap Tugas</button><label class="kb-f">Penampilan Konten<select id="kmass" aria-label="Penampilan konten (aksi cepat)"><option value="">Pilih aksi cepat…</option><option value="tampil">👁️ Tampilkan semua konten</option><option value="sembunyi_sisa">🙈 Sembunyikan semua kecuali yang telah diberikan (sampai pertemuan terakhir)</option><option value="kunci">🔒 Kunci semua konten</option><option value="kunci_sisa">🔒 Kunci semua kecuali yang telah diberikan (sampai pertemuan terakhir)</option></select></label></div><div class="kb-r"><span class="bmk">Materi terakhir diberikan</span><select id="kbookmark" aria-label="Materi terakhir diberikan"><option value="">Belum ditandai</option>${D.posts.filter(p => p.Tipe === 'materi').map(p => `<option value="${esc(p.ID)}" ${D.bookmarkPostID === p.ID ? 'selected' : ''}>${esc(p.Judul)}</option>`).join('')}</select></div></div>` : '') +
     tabBar('kelas', 'tab', tabs, KL.tab) +
     (KL.tab === 'anggota' ? `<div class="panel tw"><table><tr><th>Nama</th><th>Username</th><th>Kelompok</th></tr>${D.members.map(m => `<tr><td><b>${esc(m.Nama)}</b></td><td>${esc(m.Username)}</td><td>${esc(m.Kelompok || '-')}</td></tr>`).join('') || '<tr><td colspan="3" class="empty">Belum ada siswa dengan paket ini.</td></tr>'}</table></div>`
       : timelineHtml(D, list, staff)) + '<button class="fab-note" id="knote" type="button" aria-label="Buka catatan pribadi"><i>📝</i><span>Catatan Pribadi</span></button></div>';
+  const mass = $('#kmass');
+  if (mass) mass.onchange = async () => {
+    const mode = mass.value; if (!mode) return;
+    const L = lmsLast(D), sisa = /_sisa$/.test(mode), txt = {tampil: 'Tampilkan SEMUA konten (pertemuan dan item) kepada siswa?', sembunyi_sisa: `Pertemuan 1–${L} ditampilkan, pertemuan setelahnya DISEMBUNYIKAN dari siswa?`, kunci: 'KUNCI semua konten? Siswa hanya melihat judulnya.', kunci_sisa: `Pertemuan 1–${L} ditampilkan, pertemuan setelahnya DIKUNCI?`}[mode];
+    if (sisa && !L) { mass.value = ''; return toast('Tandai dulu "Materi terakhir diberikan" atau tandai pertemuan yang sudah dilaksanakan agar batas pertemuan terakhir diketahui.', true); }
+    if (!await askConfirm(txt + ' Berlaku untuk semua materi, tugas, dan asesmen di kelas ini.')) { mass.value = ''; return; }
+    mass.disabled = true;
+    try { await api('aksesMassal', {KelasID: k.ID, Mode: mode, Batas: L}); toast('Penampilan konten diperbarui'); await kelasDetail(); } catch (e) { fail(e); mass.disabled = false; mass.value = ''; }
+  };
   const bookmark = $('#kbookmark'); if (bookmark) bookmark.onchange = async () => { const previous = D.bookmarkPostID, value = bookmark.value; bookmark.disabled = true; try { await api('saveBookmark', {ID: k.ID, PostID: value}); D.bookmarkPostID = value; drawKelas(); toast('Penanda tersimpan'); } catch (e) { bookmark.value = previous || ''; fail(e); } finally { bookmark.disabled = false; } };
   $('#kroot').onchange = e => {
     const select = e.target.closest('[data-tmove]'); if (!staff || !select) return;
@@ -2364,13 +2463,14 @@ function rtEditor(host, o) {
   host.innerHTML = `<div class="rte${nocopy ? ' nocopy' : ''}"><div class="rtb" role="toolbar" aria-label="Toolbar pengolah kata">`
     + `<div class="rtr">`
     + G(`<select data-rfont title="Jenis huruf" aria-label="Jenis huruf"><option value="">Huruf bawaan</option>${RT_FONTS.map(f => `<option value="${f}" style="font-family:'${f}'">${f}</option>`).join('')}</select>`, `<select data-rsize title="Ukuran huruf" aria-label="Ukuran huruf"><option value="">Ukuran</option>${RT_SIZES.map(z => `<option value="${z}">${z}</option>`).join('')}</select>`)
-    + G(B('bold', '<b>B</b>', 'Tebal (Ctrl+B)'), B('italic', '<i>I</i>', 'Miring (Ctrl+I)'), B('underline', '<u>U</u>', 'Garis bawah (Ctrl+U)'), B('strikeThrough', '<s>S</s>', 'Coret'), B('superscript', 'x²', 'Pangkat (superscript)'), B('subscript', 'x₂', 'Indeks bawah (subscript)'))
     + G(P('col', '<span class="rtc" style="border-bottom-color:#e03131">A</span>', 'Warna huruf'), P('hl', '<span class="rtc hl">ab</span>', 'Sorot teks (highlight)'), P('shd', '▨', 'Shading paragraf / sel'))
+    + G(B('undo', '↶', 'Urungkan (Ctrl+Z)'), B('redo', '↷', 'Ulangi (Ctrl+Y)'), B('removeFormat', 'T<small>×</small>', 'Hapus format'))
+    + `</div><div class="rtr">`
+    + G(B('bold', '<b>B</b>', 'Tebal (Ctrl+B)'), B('italic', '<em>I</em>', 'Miring (Ctrl+I)'), B('underline', '<u>U</u>', 'Garis bawah (Ctrl+U)'), B('strikeThrough', '<s>S</s>', 'Coret'), B('superscript', 'x²', 'Pangkat (superscript)'), B('subscript', 'x₂', 'Indeks bawah (subscript)'))
     + G(B('justifyLeft', ico('M1 2h14M1 5.5h9M1 9h14M1 12.5h9'), 'Rata kiri'), B('justifyCenter', ico('M1 2h14M4 5.5h8M1 9h14M4 12.5h8'), 'Rata tengah'), B('justifyRight', ico('M1 2h14M6 5.5h9M1 9h14M6 12.5h9'), 'Rata kanan'), B('justifyFull', ico('M1 2h14M1 5.5h14M1 9h14M1 12.5h14'), 'Rata kiri-kanan (justify)'))
     + `</div><div class="rtr">`
     + G(P('bul', '• ▾', 'Daftar poin (berbagai bentuk)'), P('num', '1. ▾', 'Penomoran (berbagai jenis)'), `<button type="button" data-rc="outdent" title="Kurangi menjorok" aria-label="Kurangi menjorok">${ico('M1 2h14M6 5.5h9M6 9h9M1 12.5h14M4 5l-3 2.2 3 2.2')}</button>`, `<button type="button" data-rc="indent" title="Tambah menjorok" aria-label="Tambah menjorok">${ico('M1 2h14M6 5.5h9M6 9h9M1 12.5h14M1 5l3 2.2-3 2.2')}</button>`, `<button type="button" data-rindent title="Tab: baris pertama paragraf menjorok" aria-label="Tab paragraf">⇥¶</button>`)
     + G(`<button type="button" data-rpaint title="Format painter: salin format teks terpilih ke teks lain" aria-label="Format painter">🖌</button>`, P('tbl', '▦', 'Sisipkan / ubah tabel'), P('sym', 'Ω', 'Simbol lengkap'), P('rum', 'ƒ<small>x</small>', 'Rumus matematika, fisika, kimia'))
-    + G(B('undo', '↶', 'Urungkan (Ctrl+Z)'), B('redo', '↷', 'Ulangi (Ctrl+Y)'), B('removeFormat', 'T<small>×</small>', 'Hapus format'))
     + `</div></div><div class="rtp" hidden></div><div class="rte-ed" contenteditable="true" role="textbox" aria-multiline="true" data-ph="${esc(o.ph || 'Tulis di sini…')}" spellcheck="false" ${o.minH ? `style="min-height:${Number(o.minH)}px"` : ''}></div><div class="rte-foot"><span class="rte-cnt"></span><span>${nocopy ? '🔒 Salin &amp; tempel dinonaktifkan' : 'Tab = paragraf menjorok • Esc lalu Tab untuk keluar kolom'}</span></div></div>`;
   const ed = host.querySelector('.rte-ed'), pn = host.querySelector('.rtp'), cnt = host.querySelector('.rte-cnt'), tbar = host.querySelector('.rte');
   const mount = html => { ed.innerHTML = lmsSafeHTML(html || ''); ed.querySelectorAll('.mf').forEach(m => m.setAttribute('contenteditable', 'false')); rtMath(ed); };

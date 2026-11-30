@@ -96,6 +96,8 @@ Aturan ini berlaku untuk setiap pembaruan dan fitur baru. Jangan menghapus optim
 - Batas panjang: Catatan 45.000, materi/tugas/jawaban 40.000, teks soal 12.000 karakter termasuk format (satu asesmen total 48.000). Tabel besar dan format berlapis memakan batas ini.
 - Satu halaman dengan banyak editor (pembuat soal) memasang satu editor per soal; tetap ringan karena pendengar `selectionchange` hanya bekerja saat editor itu difokuskan.
 
+- Aksi cepat "Penampilan Konten" (`aksesMassal`) mengubah pertemuan dan item sekaligus dalam satu permintaan; "pertemuan terakhir diberikan" = yang terbesar antara pertemuan Materi terakhir diberikan dan pertemuan yang sudah dilaksanakan (`lmsLast`). Toolbar `rtEditor` memakai warna tetap (tidak mengikuti tema ujian) dan tata letak 3 baris; jangan menaruh aturan CSS toolbar tanpa awalan `.rte`.
+
 ## Emblem siswa di LMS
 - `kelasView_` (siswa) mengirim `Emblem` dari catatan `Progress` yang `LmsID`-nya milik kelas itu (rata-rata indikator 1–10), tanpa permintaan tambahan. Tampilan memakai `BADGE`/`medal3D` yang sama dengan rapor.
 
