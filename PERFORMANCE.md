@@ -98,6 +98,8 @@ Aturan ini berlaku untuk setiap pembaruan dan fitur baru. Jangan menghapus optim
 
 - Aksi cepat "Penampilan Konten" (`aksesMassal`) mengubah pertemuan dan item sekaligus dalam satu permintaan; "pertemuan terakhir diberikan" = yang terbesar antara pertemuan Materi terakhir diberikan dan pertemuan yang sudah dilaksanakan (`lmsLast`). Toolbar `rtEditor` memakai warna tetap (tidak mengikuti tema ujian) dan tata letak 3 baris; jangan menaruh aturan CSS toolbar tanpa awalan `.rte`.
 
+- Penilaian tugas: `gradeModal` (kelasSubs + nilaiTugas, tanpa permintaan tambahan); emblem nilai tugas (`taskEmb`, level 1–10 dari persen nilai) tampil di kartu tugas dan dihitung dari data `kelasView_` (`rata` untuk guru, `sub.Nilai` untuk siswa). Jangan memakai nama kelas `sr` untuk komponen baru: sr-only kini bernama `.sr-only` (sebelumnya bentrok dan menyembunyikan blok pengumpulan tugas).
+
 ## Emblem siswa di LMS
 - `kelasView_` (siswa) mengirim `Emblem` dari catatan `Progress` yang `LmsID`-nya milik kelas itu (rata-rata indikator 1–10), tanpa permintaan tambahan. Tampilan memakai `BADGE`/`medal3D` yang sama dengan rapor.
 
