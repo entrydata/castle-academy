@@ -103,6 +103,12 @@ Aturan ini berlaku untuk setiap pembaruan dan fitur baru. Jangan menghapus optim
 ## Emblem siswa di LMS
 - `kelasView_` (siswa) mengirim `Emblem` dari catatan `Progress` yang `LmsID`-nya milik kelas itu (rata-rata indikator 1–10), tanpa permintaan tambahan. Tampilan memakai `BADGE`/`medal3D` yang sama dengan rapor.
 
+## Kartu Identitas & login QR
+- Satu permintaan `kartuData` memuat pengaturan kartu + daftar pengguna (kolom aman; HP pegawai hanya untuk admin; siswa hanya menerima datanya sendiri). `KodeReg` yang kosong dibuat otomatis (`kodeBaru_`) untuk semua peran. Pengaturan (desain, warna, teks, logo, ornamen) disimpan sebagai satu JSON `KartuCfg` di Settings lewat `saveKartu` (admin saja, divalidasi `cleanKartuSet_`).
+- Kartu dibuat dari elemen HTML biasa dengan posisi mutlak; ornamen, QR, logo, dan foto berupa `<img>` data URL (bukan `::before/::after` dan bukan URL luar) agar ikut terunduh lewat `nodeToCanvas`. Foto, QR, dan logo disiapkan dulu (`kPrep`) sebelum penyusunan sinkron; QR memuat `qrcode-generator` hanya saat dibutuhkan. Pratinjau tidak memanggil server per perubahan warna/teks.
+- Login menerima Username **atau** KodeReg (`login`, Username diutamakan bila bentrok). QR hanya berisi KodeReg dan tidak melewati password; pindai hanya mengisi kolom Username.
+- Kelas `sr-only` (bukan `sr`) dipakai untuk teks khusus pembaca layar.
+
 ## Verifikasi sebelum rilis
 1. Periksa sintaks JavaScript `Code.gs`, `Kantin.gs`, dan `index.html`.
 2. Uji buka/tutup tab Catatan Guru, Catatan Siswa, LMS, dan Kantin berulang; kunjungan kedua dalam TTL tidak boleh mengirim request baca baru.

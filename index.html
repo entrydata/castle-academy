@@ -1169,6 +1169,42 @@ a.btn{display:inline-block;text-align:center;text-decoration:none}
 }
 .pf .sr .pbar{flex-direction:column;align-items:flex-start;gap:4px;background:#f6f2ff;border:1px solid #e5dbff;border-radius:12px;padding:10px 12px!important;margin-top:10px!important}
 .pf .sr .pbar b{color:#4a3aa8}
+.lprog-pt{display:flex;flex-direction:column;gap:6px;padding:12px;margin:8px 0 12px;border:1.5px solid #cfdcf3;border-radius:14px;background:linear-gradient(135deg,#f3f8ff,#fff)}.lprog-pt label{font-weight:700;margin:0}.lprog-pt select{margin:0;font-weight:700}.lprog-pt small{color:var(--mute)}
+
+/* ===== Login: ikon, tombol QR ===== */
+#login .lfield{position:relative;margin:0 0 14px}
+#login .lfield input{margin:0;padding-left:50px;height:52px;border-radius:14px}
+#login .lfield .lico{position:absolute;left:15px;top:50%;margin-top:-10px;width:20px;height:20px;color:var(--royal);display:grid;place-items:center;pointer-events:none}
+#login .lfield .leye{position:absolute;right:8px;top:50%;margin-top:-18px;width:36px;height:36px;border:0;border-radius:10px;background:transparent;color:var(--mute);cursor:pointer;display:grid;place-items:center;padding:0}
+#login .lfield .leye:hover,#login .lfield .leye[aria-pressed="true"]{color:var(--royal);background:var(--mist)}
+#login #lp{padding-right:50px}
+#login .lqr{width:100%;display:flex;align-items:center;gap:14px;margin:0 0 16px;padding:11px 16px;border:1.5px dashed color-mix(in srgb,var(--royal) 45%,#fff);border-radius:16px;background:linear-gradient(135deg,color-mix(in srgb,var(--royal) 9%,#fff),#fff);cursor:pointer;text-align:left;font-family:inherit;color:var(--ink);transition:transform .15s,box-shadow .15s,border-color .15s}
+#login .lqr:hover{border-style:solid;border-color:var(--royal);transform:translateY(-1px);box-shadow:0 8px 20px color-mix(in srgb,var(--royal) 22%,transparent)}
+#login .lqr-ic{flex:none;width:44px;height:44px;border-radius:13px;display:grid;place-items:center;color:#fff;background:linear-gradient(135deg,var(--royal),color-mix(in srgb,var(--royal) 55%,#000));box-shadow:0 6px 14px color-mix(in srgb,var(--royal) 40%,transparent)}
+#login .lqr-t{display:flex;flex-direction:column;line-height:1.25;min-width:0}#login .lqr-t b{font-size:14.5px}#login .lqr-t small{color:var(--mute);font-size:12px}
+/* ===== Kartu Identitas ===== */
+.kid-grid{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:16px;align-items:start}.kid-grid.one{grid-template-columns:minmax(0,1fr);max-width:640px;margin:0 auto}
+.kid-left,.kid-right{display:flex;flex-direction:column;gap:14px;min-width:0}.kid-right{position:sticky;top:12px}.kid-grid.one .kid-right{position:static}
+.kid-left h3,.kid-right h3{margin:0 0 12px;font-size:15px}
+.kd-tabs{display:flex;gap:8px;padding:8px!important}.kd-tabs button{flex:1;border:0;border-radius:12px;padding:11px 8px;background:var(--mist);font:700 14px Figtree,sans-serif;color:var(--mute);cursor:pointer}.kd-tabs button.on{background:var(--royal);color:#fff}
+.kd-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.kd-th{display:flex;flex-direction:column;align-items:center;gap:7px;padding:10px 6px 9px;border:2px solid var(--line);border-radius:14px;background:#fff;cursor:pointer;font-family:inherit;min-width:0}
+.kd-th.on{border-color:var(--royal);box-shadow:0 0 0 3px rgba(42,125,225,.18)}.kd-th:hover{border-color:var(--royal)}
+.kd-pv{display:block;position:relative;overflow:hidden;border-radius:6px;box-shadow:0 3px 10px rgba(18,49,92,.2);flex:none}
+.kd-th b{font:700 12px Figtree,sans-serif;color:var(--ink);text-align:center}
+.kfg{display:grid;gap:10px}.kf{display:flex;flex-direction:column;gap:5px;margin-bottom:10px}.kf label{font:700 12.5px Figtree,sans-serif;margin:0}.kf input,.kf select,.kf textarea{margin:0}.kf input[type=range]{padding:0;accent-color:var(--royal)}
+.kcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-bottom:10px}
+.kc{display:flex;align-items:center;gap:8px;padding:6px 8px;border:1.5px solid var(--line);border-radius:12px;background:#fff;cursor:pointer;margin:0;font-weight:600}
+.kc input[type=color]{width:34px;height:34px;padding:0;border:0;border-radius:9px;background:none;margin:0;cursor:pointer;flex:none}.kc span{flex:1;font-size:13px}.kc code{font-size:10.5px;color:var(--mute)}
+.kid-pvp{padding:16px!important}.kid-face{display:flex;justify-content:center;gap:6px;margin-bottom:14px}.kid-face button{border:1.5px solid var(--line);background:#fff;border-radius:99px;padding:7px 16px;font:700 13px Figtree,sans-serif;color:var(--mute);cursor:pointer}.kid-face button.on{background:var(--royal);border-color:var(--royal);color:#fff}
+.kid-stage{width:100%;max-width:560px;margin:0 auto;position:relative;border-radius:14px;background:repeating-conic-gradient(#e9eef6 0 25%,#f6f9fd 0 50%) 0 0/20px 20px;padding:0;overflow:hidden;box-shadow:inset 0 0 0 1px var(--line)}
+.kid-stage #kpv{position:absolute;left:0;top:0}
+.kid-stage{box-sizing:content-box}
+.kul-act{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}.kul{display:flex;flex-direction:column;gap:4px;max-height:300px;overflow:auto}
+.kur{display:flex;align-items:center;gap:8px;padding:4px 8px;border-radius:10px;border:1.5px solid transparent}.kur.on{border-color:var(--royal);background:var(--mist)}.kur input{width:auto;margin:0}.kur button{flex:1;text-align:left;border:0;background:transparent;cursor:pointer;font-family:inherit;padding:4px;min-width:0}.kur b{display:block;font-size:13.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.kur small{color:var(--mute);font-size:11.5px}
+.kid-btns{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+@media(max-width:980px){.kid-grid{grid-template-columns:minmax(0,1fr)}.kid-right{position:static;order:-1}}
+@media(max-width:560px){.kd-list{gap:8px}.kid-btns .btn{width:100%;justify-content:center}.kcs{grid-template-columns:1fr 1fr}}
 </style>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
 </head>
@@ -1189,7 +1225,7 @@ a.btn{display:inline-block;text-align:center;text-decoration:none}
     </svg>
   </div>
   <div class="lside">
-    <h1 class="bn sr">Castle Academy</h1>
+    <h1 class="bn sr-only">Castle Academy</h1>
     <img class="logo4" alt="Castle Academy - Group Learning Center" decoding="async" onload="this.classList.add('ld')">
     <img class="quote" alt="Learn Together, Grow Further." decoding="async" onload="this.classList.add('ld')">
   </div>
@@ -1197,8 +1233,11 @@ a.btn{display:inline-block;text-align:center;text-decoration:none}
     <div class="lcard">
       <h2>Selamat Datang!</h2>
       <p>Satu langkah lagi untuk melanjutkan perjalanan belajarmu hari ini.</p>
-      <label for="lu">Username</label><input id="lu" autocomplete="username" placeholder="Masukkan username">
-      <label for="lp">Password</label><input id="lp" type="password" autocomplete="current-password" placeholder="Masukkan password">
+      <label for="lu">Username atau Kode Registrasi</label>
+      <div class="lfield"><span class="lico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg></span><input id="lu" autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="Masukkan username atau scan QR"></div>
+      <button type="button" class="lqr" id="lqr"><span class="lqr-ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8V5a2 2 0 0 1 2-2h3M16 3h3a2 2 0 0 1 2 2v3M21 16v3a2 2 0 0 1-2 2h-3M8 21H5a2 2 0 0 1-2-2v-3"/><rect x="7" y="7" width="4" height="4" rx=".6"/><rect x="13" y="7" width="4" height="4" rx=".6"/><rect x="7" y="13" width="4" height="4" rx=".6"/><path d="M13 13h4v4h-4z"/></svg></span><span class="lqr-t"><b>Scan QR Kartu Identitas</b><small>Isi username otomatis dari kartumu</small></span></button>
+      <label for="lp">Password</label>
+      <div class="lfield"><span class="lico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><input id="lp" type="password" autocomplete="current-password" placeholder="Masukkan password"><button type="button" class="leye" id="leye" aria-label="Tampilkan password" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button></div>
       <div class="err" id="lerr"></div>
       <button class="btn full" id="lbtn">Masuk</button>
       <div id="setup" class="hide"><p style="color:var(--mute);font-size:13px;margin-top:16px">Alamat server belum diatur. Tempel URL Web App Apps Script (berakhiran /exec) sekali di perangkat ini, atau isi file config.json di repositori GitHub agar tidak perlu menempel lagi.</p><input id="apiu" placeholder="https://script.google.com/macros/s/.../exec"><button class="btn ghost full" id="apis" type="button" style="margin-top:10px">Simpan alamat server</button></div>
@@ -1345,6 +1384,14 @@ async function doLogin() {
 }
 $('#lbtn').onclick = doLogin;
 $('#lp').onkeydown = e => { if (e.key === 'Enter') doLogin(); };
+$('#leye').onclick = () => { const p = $('#lp'), on = p.type === 'password'; p.type = on ? 'text' : 'password'; $('#leye').setAttribute('aria-pressed', String(on)); $('#leye').setAttribute('aria-label', on ? 'Sembunyikan password' : 'Tampilkan password'); };
+// Scan QR di kartu identitas: isinya Kode Registrasi (pengganti Username). Password tetap diketik.
+$('#lqr').onclick = () => scanCode(code => {
+  const k = String(code || '').trim();
+  if (!/^[A-Za-z0-9._-]{3,40}$/.test(k)) { toast('QR ini bukan kartu identitas Castle Academy.', true); return false; }
+  $('#lu').value = k; toast('Kode terbaca. Masukkan password lalu tekan Masuk.'); setTimeout(() => $('#lp').focus(), 250); return true;
+}, {title: 'Scan QR Kartu Identitas'});
+$('#lu').addEventListener('keydown', e => { if (e.key === 'Enter') $('#lp').focus(); });
 function doLogout(msg) {
   zoomLeave();
   const t = S.token; S.token = null; S.user = null; S.view = 'dash'; S.busy = false; clearInterval(S.tm); RC.clear();
@@ -1389,8 +1436,8 @@ function start() {
 function menuItems() {
   const staff = S.user.Role !== 'siswa', adm = S.user.Role === 'admin';
   const items = staff
-    ? [['dash', '🏫', 'Dashboard'], ['users', '👥', adm ? 'Pengguna' : 'Siswa'], ['paket', '🎓', 'Daftar Program Paket'], ['progress', '📈', 'Catatan Progres'], ['kelas', '🎒', 'Grup Kelas - LMS'], ['jadwal', '📅', 'Jadwal Belajar'], ['cert', '🏆', 'Sertifikat'], ['kantin', '🛒', 'Kantin Siswa'], ['keuangan', '💳', 'Keuangan'], ['aktif', '✅', 'Paket Aktif'], ['asesmen', '📚', 'Daftar asesmen'], ['lap', '📊', 'Laporan hasil asesmen'], ['pantau', '📡', 'Pantau ujian'], ['lpp', '🗓️', 'Laporan Periode']].concat(adm ? [['settings', '⚙️', 'Pengaturan']] : [])
-    : [['dash', '🏫', 'Beranda'], ['aktif', '✅', 'Paket aktif'], ['kelas', '🎒', 'Grup Kelas - LMS'], ['jadwal', '📅', 'Jadwal Belajar'], ['exam', '✏️', 'Ujian'], ['catprog', '📈', 'Catatan Progres'], ['report', '🖨️', 'Laporan saya'], ['cert', '🏆', 'Sertifikat saya']];
+    ? [['dash', '🏫', 'Dashboard'], ['users', '👥', adm ? 'Pengguna' : 'Siswa'], ['paket', '🎓', 'Daftar Program Paket'], ['progress', '📈', 'Catatan Progres'], ['kelas', '🎒', 'Grup Kelas - LMS'], ['jadwal', '📅', 'Jadwal Belajar'], ['cert', '🏆', 'Sertifikat'], ['kartu', '🪪', 'Kartu Identitas'], ['kantin', '🛒', 'Kantin Siswa'], ['keuangan', '💳', 'Keuangan'], ['aktif', '✅', 'Paket Aktif'], ['asesmen', '📚', 'Daftar asesmen'], ['lap', '📊', 'Laporan hasil asesmen'], ['pantau', '📡', 'Pantau ujian'], ['lpp', '🗓️', 'Laporan Periode']].concat(adm ? [['settings', '⚙️', 'Pengaturan']] : [])
+    : [['dash', '🏫', 'Beranda'], ['aktif', '✅', 'Paket aktif'], ['kelas', '🎒', 'Grup Kelas - LMS'], ['jadwal', '📅', 'Jadwal Belajar'], ['exam', '✏️', 'Ujian'], ['catprog', '📈', 'Catatan Progres'], ['kartu', '🪪', 'Kartu Identitas'], ['report', '🖨️', 'Laporan saya'], ['cert', '🏆', 'Sertifikat saya']];
   if (staff) items.splice(items.findIndex(i => i[0] === 'kelas') + 1, 0, ['notes', '📝', 'Catatan Guru']);
   else items.push(['notes', '📝', 'Catatan Siswa']);
   return items;
@@ -1480,7 +1527,7 @@ async function go(v) {
   clearInterval(S.tm); S.view = v; $('#side').classList.remove('open'); $('#scrim').classList.add('hide');
   document.querySelectorAll('#nav button').forEach(b => b.classList.toggle('on', b.dataset.v === v));
   $('#main').innerHTML = '<div class="empty"><span class="spn"></span> Memuat...</div>';
-  const f = {dash: S.user.Role === 'siswa' ? vStudentDash : vStaffDash, users: vUsers, progress: vProgress, results: vResults, exam: vExam, paket: vPaket, keuangan: vKeuangan, aktif: vAktif, report: vReport, cert: vCertificates, kantin: vKantin, jadwal: vJadwal, settings: vSettings, asesmen: vAsesmen, catprog: vCatProg, kelas: vKelas, lap: vLap, pantau: vPantau, lpp: vLpp, notes: vNotes}[v];
+  const f = {dash: S.user.Role === 'siswa' ? vStudentDash : vStaffDash, users: vUsers, progress: vProgress, results: vResults, exam: vExam, paket: vPaket, keuangan: vKeuangan, aktif: vAktif, report: vReport, cert: vCertificates, kartu: vKartu, kantin: vKantin, jadwal: vJadwal, settings: vSettings, asesmen: vAsesmen, catprog: vCatProg, kelas: vKelas, lap: vLap, pantau: vPantau, lpp: vLpp, notes: vNotes}[v];
   f().catch(e => { if (e.staleNavigation || S.view !== v) return; $('#main').innerHTML = `<div class="empty">${esc(e.message)}</div>`; });
 }
 const head = (t, sub, btn, isDash) => `<div class="top${isDash ? ' dash-head' : ''}">${isDash ? `<div class="dash-title">${t}</div>` : `<div><h2>${t}</h2><p>${sub || ''}</p></div>`}${btn || ''}</div>`;
@@ -2295,7 +2342,7 @@ async function catatLms(x) {
   catch (e) { head.innerHTML = `<div class="lprog-error" role="alert">${esc(e.message || String(e))}</div>`; return; }
   if (!o.isConnected) return;
   const rows = D.rows || [], P = Array.isArray(D.P) ? D.P : [], K = Array.isArray(D.K) ? D.K : [];
-  rows.forEach(r => { const n = r.Nilai || {}; drafts.set(String(r.Username), {Nilai: {P: Object.assign({}, n.P || {}), K: Object.assign({}, n.K || {})}, Catatan: r.Catatan || '', noteKnown: !!r.dicatat, noteEdited: false, dirty: false}); });
+  rows.forEach(r => { const n = r.Nilai || {}; drafts.set(String(r.Username), {Pertemuan: r.pertemuan || r.pertemuanBerikut || '', Nilai: {P: Object.assign({}, n.P || {}), K: Object.assign({}, n.K || {})}, Catatan: r.Catatan || '', noteKnown: !!r.dicatat, noteEdited: false, dirty: false}); });
   const blocked = r => !r.selesai || !!r.konflik || (!r.dicatat && !r.pertemuanBerikut);
   const status = r => !r.selesai ? 'Belum selesai' : r.konflik ? 'Konflik pertemuan' : !r.dicatat && !r.pertemuanBerikut ? 'Paket penuh' : r.dicatat ? 'Sudah dicatat' : 'Siap dicatat';
   let current = rows.find(r => !blocked(r)) || null;
@@ -2307,9 +2354,11 @@ async function catatLms(x) {
     if (!current) { form.innerHTML = '<div class="empty">Belum ada siswa yang dapat dicatat.</div>'; return; }
     const d = drafts.get(String(current.Username));
     const scores = (g, names) => names.map((name, i) => `<div class="item"><span>${esc(name)}</span><div class="sc" data-group="${g}" data-index="${i}">${Array.from({length: 10}, (_, j) => { const v = j + 1; return `<button type="button" data-score="${v}" class="${Number(d.Nilai[g][name]) === v ? 'on' : ''}" aria-pressed="${Number(d.Nilai[g][name]) === v}">${v}</button>`; }).join('')}</div></div>`).join('') || '<small class="mut">Belum ada aspek penilaian.</small>';
-    form.innerHTML = `<h3>${esc(current.Nama || current.Username)}</h3><div class="lprog-status">${current.dicatat ? 'Sudah dicatat • dapat diubah' : 'Selesai • siap dicatat'}${current.pertemuan || current.pertemuanBerikut ? ' • Pertemuan ' + esc(current.pertemuan || current.pertemuanBerikut) : ''}${d.dirty ? ' • Perubahan belum disimpan' : ''}</div><h4>Pemahaman materi</h4>${scores('P', P)}<h4>Keterampilan</h4>${scores('K', K)}<label for="lprog-note">Catatan tutor</label><textarea id="lprog-note" rows="3">${esc(d.Catatan)}</textarea><div class="lprog-error" role="alert"></div><button type="button" class="btn" data-lprog-save>${current.dicatat ? 'Simpan perubahan' : 'Catat progres siswa'}</button>`;
+    const ptSel = `<div class="lprog-pt"><label for="lprog-pt">📌 Catat untuk pertemuan ke-</label><select id="lprog-pt">${Array.from({length: Number(current.maks) || 0}, (_, i) => i + 1).map(n => { const used = (current.terpakai || []).includes(n); return `<option value="${n}" ${used ? 'disabled' : ''} ${Number(d.Pertemuan) === n ? 'selected' : ''}>Pertemuan ${n}${used ? ' — sudah terpakai' : ''}</option>`; }).join('')}</select><small>Pilih pertemuan di Catatan Progres siswa yang sesuai dengan nilai ini.</small></div>`;
+    form.innerHTML = `<h3>${esc(current.Nama || current.Username)}</h3>${ptSel}<div class="lprog-status">${current.dicatat ? 'Sudah dicatat • dapat diubah' : 'Selesai • siap dicatat'}${current.pertemuan || current.pertemuanBerikut ? ' • Pertemuan ' + esc(current.pertemuan || current.pertemuanBerikut) : ''}${d.dirty ? ' • Perubahan belum disimpan' : ''}</div><h4>Pemahaman materi</h4>${scores('P', P)}<h4>Keterampilan</h4>${scores('K', K)}<label for="lprog-note">Catatan tutor</label><textarea id="lprog-note" rows="3">${esc(d.Catatan)}</textarea><div class="lprog-error" role="alert"></div><button type="button" class="btn" data-lprog-save>${current.dicatat ? 'Simpan perubahan' : 'Catat progres siswa'}</button>`;
   };
   list.onclick = e => { const b = e.target.closest('[data-student]'); if (!b || saving) return; current = rows[Number(b.dataset.student)]; drawList(); drawForm(); };
+  form.onchange = e => { if (e.target.id !== 'lprog-pt' || !current) return; const d = drafts.get(String(current.Username)); d.Pertemuan = Number(e.target.value) || ''; d.dirty = true; drawList(); };
   form.oninput = e => { if (e.target.id !== 'lprog-note' || !current) return; const d = drafts.get(String(current.Username)); d.Catatan = e.target.value; d.noteEdited = true; d.dirty = true; drawList(); };
   form.onclick = async e => {
     const score = e.target.closest('[data-score]');
@@ -2318,10 +2367,11 @@ async function catatLms(x) {
     const r = current, d = drafts.get(String(r.Username)); saving = true; b.disabled = true; drawList(); form.querySelector('.lprog-error').textContent = '';
     try {
       const payload = {ID: x.ID, Username: r.Username, Nilai: d.Nilai};
+      if (d.Pertemuan) payload.Pertemuan = d.Pertemuan;
       if ((r.dicatat && (d.noteKnown || d.noteEdited)) || (!r.dicatat && d.Catatan.trim())) payload.Catatan = d.Catatan;
       const result = await api('saveLmsProgress', payload);
       if (!r.dicatat) { const post = KL.D && KL.D.posts && KL.D.posts.find(p => String(p.ID) === String(x.ID)); if (post) post.dicatat = (Number(post.dicatat) || 0) + 1; }
-      r.dicatat = true; r.pertemuan = result && result.pertemuan != null ? result.pertemuan : r.pertemuan || r.pertemuanBerikut;
+      r.dicatat = true; r.pertemuan = result && result.pertemuan != null ? result.pertemuan : r.pertemuan || r.pertemuanBerikut; d.Pertemuan = r.pertemuan;
       if (result && result.Catatan != null) { d.Catatan = result.Catatan; d.noteKnown = true; }
       else if (Object.prototype.hasOwnProperty.call(payload, 'Catatan')) d.noteKnown = true;
       d.noteEdited = false; d.dirty = false; changed = true; toast('Catatan progres tersimpan');
@@ -2792,6 +2842,281 @@ function rtEditor(host, o) {
     html: () => { const h = lmsSafeHTML(ed.innerHTML).trim(); return !textOf() && !ed.querySelector('table,.mf') ? '' : h; }};
 }
 
+
+/* ===== Kartu Identitas: kartu pelajar & kartu pegawai (10 desain, dapat diubah) =====
+   Setiap kartu dibuat dari elemen HTML biasa (gambar & ornamen berupa <img> SVG/data URL), sehingga ikut terunduh sebagai JPG/PDF.
+   QR berisi KodeReg pengguna: dipindai di halaman login untuk mengisi Username. */
+const KD = [
+  {n: 'Royal Klasik', o: 'l', pal: {bg: '#ffffff', pri: '#12315c', acc: '#c9a24a', txt: '#12315c', sec: '#eef3fa'}, orn: 'dots'},
+  {n: 'Gradien Modern', o: 'l', pal: {bg: '#ffffff', pri: '#2a7de1', acc: '#7c5cf0', txt: '#ffffff', sec: '#ffffff'}, orn: 'circles'},
+  {n: 'Minimal Bersih', o: 'l', pal: {bg: '#ffffff', pri: '#1f2937', acc: '#2a7de1', txt: '#1f2937', sec: '#f3f4f6'}, orn: 'none'},
+  {n: 'Potret Melengkung', o: 'p', pal: {bg: '#ffffff', pri: '#2a7de1', acc: '#f4b740', txt: '#12315c', sec: '#eaf2ff'}, orn: 'waves'},
+  {n: 'Pita Elegan', o: 'l', pal: {bg: '#fbf7ee', pri: '#7a1f2b', acc: '#c9a24a', txt: '#3b1d22', sec: '#f3ead8'}, orn: 'stars'},
+  {n: 'Geometri', o: 'l', pal: {bg: '#ffffff', pri: '#0b7285', acc: '#f59f00', txt: '#12313a', sec: '#e3f6f8'}, orn: 'hex'},
+  {n: 'Gelap Premium', o: 'l', pal: {bg: '#0f1a2e', pri: '#c9a24a', acc: '#e6c36a', txt: '#f4efe0', sec: '#1b2a47'}, orn: 'lines'},
+  {n: 'Ceria Anak', o: 'p', pal: {bg: '#fff8e7', pri: '#f76707', acc: '#2f9e44', txt: '#3d2c1e', sec: '#ffe8cc'}, orn: 'stars'},
+  {n: 'Garis Lanyard', o: 'p', pal: {bg: '#ffffff', pri: '#7048e8', acc: '#f06595', txt: '#2b2250', sec: '#f1ecff'}, orn: 'lines'},
+  {n: 'Batik Nusantara', o: 'l', pal: {bg: '#f7efe0', pri: '#5b3a1e', acc: '#b8860b', txt: '#3a2412', sec: '#efe2c8'}, orn: 'batik'}
+];
+const K_ORN = [['none', 'Tanpa ornamen'], ['dots', 'Titik-titik'], ['waves', 'Gelombang'], ['grid', 'Kotak-kotak'], ['circles', 'Lingkaran'], ['stars', 'Bintang'], ['lines', 'Garis miring'], ['hex', 'Segi enam'], ['batik', 'Batik kawung']];
+const K_LOGO = [['Logo', 'Logo utama (ikon)'], ['LogoHD', 'Logo utama HD'], ['LogoMono', 'Logo transparan 1 warna (otomatis)'], ['LogoCenter', 'Logo Deskripsi Center'], ['LogoRect', 'Logo Deskripsi Segi Panjang'], ['', 'Tanpa logo']];
+const kDims = d => KD[d - 1].o === 'l' ? {W: 856, H: 540, wmm: 85.6, hmm: 54} : {W: 540, H: 856, wmm: 54, hmm: 85.6};
+const kLum = h => monoLum(monoRgb(h));
+const kOn = (bg, dark, light) => kLum(bg) < .45 ? (light || '#ffffff') : (dark || '#12315c');
+const kInit = n => String(n || '?').trim().split(/\s+/).slice(0, 2).map(w => w[0]).join('').toUpperCase();
+const KC = {qr: {}, foto: {}, logo: {}};
+function kOrn(kind, color, op, W, H) {
+  if (!kind || kind === 'none') return '';
+  const c = color, P = {
+    dots: `<pattern id="p" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="2.8" fill="${c}"/></pattern>`,
+    waves: `<pattern id="p" width="90" height="34" patternUnits="userSpaceOnUse"><path d="M0 17Q22 0 45 17T90 17" fill="none" stroke="${c}" stroke-width="2.4"/></pattern>`,
+    grid: `<pattern id="p" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="${c}" stroke-width="1.5"/></pattern>`,
+    circles: `<pattern id="p" width="70" height="70" patternUnits="userSpaceOnUse"><circle cx="35" cy="35" r="26" fill="none" stroke="${c}" stroke-width="2.2"/><circle cx="0" cy="0" r="26" fill="none" stroke="${c}" stroke-width="2.2"/><circle cx="70" cy="70" r="26" fill="none" stroke="${c}" stroke-width="2.2"/></pattern>`,
+    stars: `<pattern id="p" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M16 4l3.4 8.6 9.2.6-7.1 5.9 2.3 9-7.8-5-7.8 5 2.3-9-7.1-5.9 9.2-.6z" fill="${c}" transform="translate(8 8)"/></pattern>`,
+    lines: `<pattern id="p" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="3" height="16" fill="${c}"/></pattern>`,
+    hex: `<pattern id="p" width="56" height="97" patternUnits="userSpaceOnUse"><path d="M28 2l25 14v29L28 59 3 45V16zM28 61l25 14v22M28 61L3 75v22" fill="none" stroke="${c}" stroke-width="2"/></pattern>`,
+    batik: `<pattern id="p" width="80" height="80" patternUnits="userSpaceOnUse"><g fill="none" stroke="${c}" stroke-width="2.4"><ellipse cx="40" cy="20" rx="14" ry="20"/><ellipse cx="40" cy="60" rx="14" ry="20"/><ellipse cx="20" cy="40" rx="20" ry="14"/><ellipse cx="60" cy="40" rx="20" ry="14"/></g><circle cx="40" cy="40" r="3.5" fill="${c}"/></pattern>`
+  }[kind];
+  if (!P) return '';
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}"><defs>${P}</defs><rect width="100%" height="100%" fill="url(#p)"/></svg>`;
+  return `<img alt="" src="data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}" style="position:absolute;left:0;top:0;width:${W}px;height:${H}px;opacity:${op}">`;
+}
+async function kQR(code) {
+  if (KC.qr[code]) return KC.qr[code];
+  if (!window.qrcode) await loadJs('https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js');
+  if (!window.qrcode) throw new Error('Pustaka QR belum termuat. Periksa koneksi internet.');
+  const q = window.qrcode(0, 'M'); q.addData(code); q.make();
+  return (KC.qr[code] = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(q.createSvgTag(6, 0)));
+}
+const kSquare = src => new Promise(ok => {
+  const i = new Image(); i.onload = () => { const s = Math.min(i.naturalWidth, i.naturalHeight), cv = document.createElement('canvas'); cv.width = cv.height = Math.min(360, s); cv.getContext('2d').drawImage(i, (i.naturalWidth - s) / 2, (i.naturalHeight - s) / 2, s, s, 0, 0, cv.width, cv.height); ok(cv.toDataURL('image/jpeg', .9)); };
+  i.onerror = () => ok(''); i.src = src;
+});
+async function kFoto(un) {
+  if (KC.foto[un] !== undefined) return KC.foto[un];
+  let d = ''; try { d = await api('foto', {Username: un}); } catch (e) {}
+  return (KC.foto[un] = d ? await kSquare(d) : '');
+}
+async function kLogoData(key) {
+  if (!key) return '';
+  if (KC.logo[key] !== undefined) return KC.logo[key];
+  let src = key === 'LogoMono' ? '' : (S.cfg && S.cfg[key]) || '';
+  if (!src && key !== 'LogoMono') {   // gambar bawaan di folder assets → data URL agar ikut terunduh
+    try { const b = await (await fetch(key === 'LogoRect' ? 'assets/castle-academy-logo.png' : 'assets/castle-academy-login-logo.webp')).blob(); src = await new Promise(r => { const f = new FileReader(); f.onload = () => r(f.result); f.readAsDataURL(b); }); } catch (e) { src = ''; }
+  }
+  return (KC.logo[key] = src);
+}
+// Menyiapkan semua gambar (foto, QR, logo) lebih dulu agar penyusunan kartu bersifat sinkron.
+async function kPrep(users, set) {
+  await MONO.ready.catch(() => {});
+  await Promise.all([kLogoData(set.logo), ...users.map(async u => { if (set.qr && u.KodeReg) await kQR(u.KodeReg); if (set.foto) await kFoto(u.Username); })]);
+}
+const kRows = (u, type) => type === 'pegawai'
+  ? [['ID Pegawai', u.Username], ['Jabatan', ROLE[u.Role] || 'Pegawai'], ['Kode', u.KodeReg || '-']]
+  : [['No. Induk', u.Username], ['Jenjang', u.Jenjang || '-'], ['Program', u.Program || u.Paket || u.Kelompok || '-']];
+// Satu sisi depan. Setiap desain disusun dari potongan yang sama (foto, QR, logo, teks) dengan posisi mutlak.
+function kFront(u, set, type) {
+  const d = set.d, {W, H} = kDims(d), c = set.c, rows = kRows(u, type), nm = String(u.Nama || '');
+  const ns = (big, mid, sm) => nm.length > 26 ? sm : nm.length > 17 ? mid : big;
+  const T = (x, y, w, txt, st) => `<div style="position:absolute;left:${x}px;top:${y}px;width:${w}px;${st || ''}">${esc(txt)}</div>`;
+  const R = (x, y, w, o) => rows.map((r, i) => `<div style="position:absolute;left:${x}px;top:${y + i * (o.gap || 50)}px;width:${w}px"><div style="font:600 ${o.ls || 13}px Figtree,sans-serif;letter-spacing:1.4px;text-transform:uppercase;color:${o.lc}">${esc(r[0])}</div><div style="font:700 ${o.vs || 21}px Figtree,sans-serif;color:${o.vc};white-space:nowrap;overflow:hidden">${esc(r[1])}</div></div>`).join('');
+  const PH = (x, y, s, o) => { if (!set.foto) return ''; const f = KC.foto[u.Username], br = o.sq ? o.sq + 'px' : '50%'; return `<div style="position:absolute;left:${x}px;top:${y}px;width:${s}px;height:${s}px;border-radius:${br};overflow:hidden;border:${o.rw || 0}px solid ${o.ring || 'transparent'};box-sizing:border-box;background:${o.bg || c.sec}">${f ? `<img alt="" src="${f}" style="width:100%;height:100%;object-fit:cover;display:block">` : `<div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font:800 ${Math.round(s * .38)}px Figtree,sans-serif;color:${o.fc || c.pri}">${esc(kInit(nm))}</div>`}</div>`; };
+  const QR = (x, y, s, o) => { if (!set.qr || !u.KodeReg) return ''; return `<div style="position:absolute;left:${x}px;top:${y}px;width:${s}px;height:${s}px;background:#fff;border-radius:${o.r || 14}px;padding:${o.p || 9}px;box-sizing:border-box;${o.b ? 'border:' + o.b + ';' : ''}"><img alt="QR" src="${KC.qr[u.KodeReg] || ''}" style="width:100%;height:100%;display:block"></div>${o.cap === false ? '' : `<div style="position:absolute;left:${x - 20}px;top:${y + s + 6}px;width:${s + 40}px;text-align:center;font:700 ${o.cs || 13}px ui-monospace,Menlo,monospace;letter-spacing:1px;color:${o.cc}">${esc(u.KodeReg)}</div>`}`; };
+  const LG = (x, y, h, onBg, o) => {
+    const key = set.logo; if (!key) return '';
+    let src = key === 'LogoMono' ? monoSrc(kLum(onBg) < .45 ? 'light' : 'dark') : KC.logo[key]; if (!src) return '';
+    const w = (o && o.w) || h * 2.4;
+    return `<img alt="" src="${src}" style="position:absolute;left:${x}px;top:${y}px;width:${w}px;height:${h}px;object-fit:contain;object-position:${(o && o.al) || 'left'} center">`;
+  };
+  const OR = col => kOrn(set.orn, col, set.ornOp, W, H);
+  const judul = esc(set.judul), sub = esc(set.sub), foot = set.foot;
+  const base = (bg, inner) => `<div class="kid" style="position:relative;overflow:hidden;width:${W}px;height:${H}px;background:${bg};font-family:Figtree,system-ui,sans-serif;box-sizing:border-box;color:${c.txt}">${inner}</div>`;
+  switch (d) {
+    case 1: return base(c.bg, `<div style="position:absolute;left:0;top:0;width:270px;height:${H}px;background:${c.pri}"></div>${OR(c.acc)}${LG(34, 30, 62, c.pri, {w: 200})}${PH(35, 142, 200, {ring: c.acc, rw: 8})}${T(20, 372, 230, set.berlaku, `text-align:center;font:600 13px Figtree,sans-serif;color:${kOn(c.pri)};opacity:.85`)}`
+      + T(310, 42, 520, set.judul, `font:800 24px Figtree,sans-serif;letter-spacing:4px;color:${c.pri}`) + T(310, 76, 520, set.sub, `font:600 17px Figtree,sans-serif;color:${c.acc}`)
+      + T(310, 130, 520, nm, `font:800 ${ns(50, 42, 34)}px 'Bricolage Grotesque',Figtree,sans-serif;line-height:1.1;color:${c.txt}`) + `<div style="position:absolute;left:310px;top:196px;width:90px;height:6px;border-radius:6px;background:${c.acc}"></div>` + R(310, 226, 330, {lc: c.acc, vc: c.txt})
+      + QR(690, 330, 130, {cc: c.pri}) + `<div style="position:absolute;left:270px;top:${H - 22}px;width:${W - 270}px;height:22px;background:${c.acc}"></div>`);
+    case 2: return base(`linear-gradient(135deg,${c.pri},${c.acc})`, `${OR('#ffffff')}<div style="position:absolute;left:34px;top:30px;width:${W - 68}px;height:${H - 60}px;border-radius:28px;background:rgba(255,255,255,.16);border:1.5px solid rgba(255,255,255,.4)"></div>${LG(64, 54, 56, c.pri, {w: 170})}`
+      + T(560, 62, 240, set.judul, `font:800 21px Figtree,sans-serif;letter-spacing:3px;text-align:right;color:${c.txt}`) + PH(70, 156, 210, {sq: 36, ring: '#ffffff', rw: 6, bg: 'rgba(255,255,255,.3)', fc: '#fff'})
+      + T(312, 160, 480, nm, `font:800 ${ns(48, 40, 33)}px 'Bricolage Grotesque',Figtree,sans-serif;line-height:1.1;color:${c.txt}`) + R(312, 250, 300, {lc: 'rgba(255,255,255,.75)', vc: c.txt, gap: 52}) + QR(640, 300, 150, {r: 20, p: 10, cc: c.txt})
+      + T(64, 440, 540, set.sub, `font:600 16px Figtree,sans-serif;color:${c.txt};opacity:.9`) + T(64, 470, 540, set.berlaku, `font:500 13px Figtree,sans-serif;color:${c.txt};opacity:.75`));
+    case 3: return base(c.bg, `${OR(c.acc)}<div style="position:absolute;left:0;top:0;width:${W}px;height:10px;background:${c.acc}"></div>${LG(56, 44, 54, c.bg, {w: 180})}`
+      + T(560, 56, 240, set.judul, `font:700 15px Figtree,sans-serif;letter-spacing:5px;text-align:right;color:${c.acc}`) + PH(56, 150, 190, {sq: 22, bg: c.sec})
+      + T(284, 156, 520, nm, `font:700 ${ns(46, 38, 32)}px 'Bricolage Grotesque',Figtree,sans-serif;line-height:1.1;color:${c.pri}`) + T(284, 214, 520, set.sub, `font:500 17px Figtree,sans-serif;color:${c.txt};opacity:.7`) + R(284, 262, 330, {lc: c.acc, vc: c.pri, gap: 54})
+      + QR(654, 304, 150, {r: 12, p: 8, b: `2px solid ${c.sec}`, cc: c.txt}) + `<div style="position:absolute;left:56px;top:${H - 62}px;width:${W - 112}px;height:2px;background:${c.sec}"></div>` + T(56, H - 48, 560, set.berlaku, `font:500 13px Figtree,sans-serif;color:${c.txt};opacity:.7`));
+    case 4: return base(c.bg, `<div style="position:absolute;left:-90px;top:-250px;width:720px;height:560px;border-radius:50%;background:${c.pri}"></div>${OR(c.acc)}${LG(60, 40, 64, c.pri, {w: 420, al: 'center'})}`
+      + T(40, 118, 460, set.judul, `text-align:center;font:800 25px Figtree,sans-serif;letter-spacing:4px;color:${kOn(c.pri)}`) + PH(160, 190, 220, {ring: c.bg, rw: 10}) + `<div style="position:absolute;left:150px;top:180px;width:240px;height:240px;border-radius:50%;border:5px solid ${c.acc};box-sizing:border-box"></div>`
+      + T(30, 446, 480, nm, `text-align:center;font:800 ${ns(44, 36, 30)}px 'Bricolage Grotesque',Figtree,sans-serif;line-height:1.1;color:${c.txt}`) + T(30, 506, 480, set.sub, `text-align:center;font:600 18px Figtree,sans-serif;color:${c.acc}`)
+      + `<div style="position:absolute;left:36px;top:562px;width:468px;height:200px;border-radius:24px;background:${c.sec}"></div>` + R(66, 586, 250, {lc: c.pri, vc: c.txt, gap: 56, vs: 22}) + QR(350, 584, 130, {r: 12, p: 8, cap: false})
+      + T(350, 722, 130, u.KodeReg || '', `text-align:center;font:700 13px ui-monospace,Menlo,monospace;color:${c.pri}`) + `<div style="position:absolute;left:0;top:${H - 40}px;width:${W}px;height:40px;background:${c.acc}"></div>` + T(20, H - 30, 500, set.berlaku, `text-align:center;font:600 13px Figtree,sans-serif;color:${kOn(c.acc)}`));
+    case 5: return base(c.bg, `${OR(c.acc)}<div style="position:absolute;left:0;top:0;width:${W}px;height:136px;background:${c.pri}"></div><div style="position:absolute;left:0;top:136px;width:${W}px;height:6px;background:${c.acc}"></div>${LG(40, 34, 68, c.pri, {w: 190})}`
+      + T(250, 36, 570, set.judul, `text-align:right;font:700 34px 'Cormorant Garamond',Georgia,serif;letter-spacing:5px;color:${c.acc}`) + T(250, 84, 570, set.sub, `text-align:right;font:italic 500 20px 'Cormorant Garamond',Georgia,serif;color:${kOn(c.pri)};opacity:.9`)
+      + PH(54, 190, 200, {ring: c.acc, rw: 5, sq: 8}) + `<div style="position:absolute;left:42px;top:178px;width:224px;height:224px;border:2px solid ${c.pri};box-sizing:border-box"></div>`
+      + T(300, 190, 520, nm, `font:700 ${ns(46, 38, 31)}px 'Cormorant Garamond',Georgia,serif;line-height:1.1;color:${c.pri}`) + `<div style="position:absolute;left:300px;top:252px;width:200px;height:3px;background:${c.acc}"></div>` + R(300, 276, 330, {lc: c.acc, vc: c.txt, gap: 52, vs: 22})
+      + QR(664, 292, 140, {r: 6, p: 8, b: `3px solid ${c.acc}`, cc: c.pri}) + T(54, 452, 580, set.berlaku, `font:italic 500 16px 'Cormorant Garamond',Georgia,serif;color:${c.txt}`));
+    case 6: return base(c.bg, `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" style="position:absolute;left:0;top:0"><polygon points="0,0 250,0 0,250" fill="${c.pri}"/><polygon points="0,0 140,0 0,140" fill="${c.acc}"/><polygon points="${W},${H} ${W - 360},${H} ${W},${H - 360}" fill="${c.pri}"/><polygon points="${W},${H} ${W - 200},${H} ${W},${H - 200}" fill="${c.acc}"/></svg>${OR(c.pri)}`
+      + LG(250, 36, 56, c.bg, {w: 170}) + T(250, 100, 420, set.judul, `font:800 24px Figtree,sans-serif;letter-spacing:4px;color:${c.pri}`) + PH(92, 190, 190, {ring: c.pri, rw: 7})
+      + T(300, 170, 520, nm, `font:800 ${ns(46, 38, 31)}px 'Bricolage Grotesque',Figtree,sans-serif;line-height:1.1;color:${c.txt}`) + T(300, 226, 520, set.sub, `font:600 17px Figtree,sans-serif;color:${c.acc}`) + R(300, 276, 300, {lc: c.pri, vc: c.txt, gap: 52})
+      + QR(425, 332, 118, {cc: c.txt, r: 12, p: 8}) + T(70, 410, 220, set.berlaku, `font:600 12.5px Figtree,sans-serif;color:${c.txt};opacity:.8`));
+    case 7: return base(c.bg, `${OR(c.pri)}<div style="position:absolute;left:28px;top:28px;width:${W - 56}px;height:${H - 56}px;border:2px solid ${c.pri};border-radius:20px;box-sizing:border-box"></div><div style="position:absolute;left:38px;top:38px;width:${W - 76}px;height:${H - 76}px;border:1px solid ${c.acc};border-radius:14px;box-sizing:border-box;opacity:.6"></div>${LG(70, 60, 58, c.bg, {w: 180})}`
+      + T(500, 70, 290, set.judul, `text-align:right;font:800 22px Figtree,sans-serif;letter-spacing:5px;color:${c.pri}`) + PH(74, 160, 200, {ring: c.pri, rw: 4, bg: c.sec, fc: c.pri})
+      + T(310, 160, 500, nm, `font:800 ${ns(46, 38, 31)}px 'Bricolage Grotesque',Figtree,sans-serif;line-height:1.1;color:${c.txt}`) + `<div style="position:absolute;left:310px;top:222px;width:120px;height:3px;background:${c.pri}"></div>` + R(310, 250, 320, {lc: c.pri, vc: c.txt, gap: 52})
+      + QR(654, 318, 130, {r: 14, p: 8, cc: c.pri}) + T(74, 408, 240, set.sub, `font:500 14px Figtree,sans-serif;color:${c.txt};opacity:.75`) + T(74, 458, 560, set.berlaku, `font:500 13px Figtree,sans-serif;color:${c.txt};opacity:.65`));
+    case 8: return base(c.bg, `${OR(c.pri)}<div style="position:absolute;left:-70px;top:-70px;width:260px;height:260px;border-radius:50%;background:${c.pri}"></div><div style="position:absolute;left:400px;top:-80px;width:200px;height:200px;border-radius:50%;background:${c.acc}"></div><div style="position:absolute;left:380px;top:560px;width:240px;height:240px;border-radius:50%;background:${c.sec}"></div>${LG(34, 34, 70, c.pri, {w: 160})}`
+      + T(30, 132, 480, set.judul, `text-align:center;font:800 28px 'Bricolage Grotesque',Figtree,sans-serif;letter-spacing:3px;color:${c.pri}`) + `<div style="position:absolute;left:150px;top:194px;width:240px;height:240px;border-radius:50%;background:${c.acc}"></div>` + PH(160, 204, 220, {ring: '#ffffff', rw: 8})
+      + T(30, 462, 480, nm, `text-align:center;font:800 ${ns(44, 36, 30)}px 'Bricolage Grotesque',Figtree,sans-serif;line-height:1.1;color:${c.txt}`) + T(30, 520, 480, set.sub, `text-align:center;font:700 18px Figtree,sans-serif;color:${c.pri}`)
+      + `<div style="position:absolute;left:34px;top:572px;width:472px;height:216px;border-radius:30px;background:${c.sec};border:3px dashed ${c.pri};box-sizing:border-box"></div>` + R(68, 594, 250, {lc: c.pri, vc: c.txt, gap: 58, vs: 22}) + QR(352, 600, 120, {r: 16, p: 8, cap: false}) + T(332, 728, 160, u.KodeReg || '', `text-align:center;font:700 13px ui-monospace,Menlo,monospace;color:${c.pri}`)
+      + T(20, H - 44, 500, set.berlaku, `text-align:center;font:600 13px Figtree,sans-serif;color:${c.txt};opacity:.8`));
+    case 9: return base(c.bg, `<div style="position:absolute;left:0;top:0;width:44px;height:${H}px;background:${c.pri}"></div><div style="position:absolute;left:44px;top:0;width:14px;height:${H}px;background:${c.acc}"></div>${OR(c.pri)}<div style="position:absolute;left:${W / 2 - 40}px;top:26px;width:80px;height:16px;border-radius:12px;background:${c.sec};border:2px solid ${c.pri};box-sizing:border-box"></div>${LG(110, 66, 60, c.bg, {w: 380, al: 'center'})}`
+      + T(80, 140, 440, set.judul, `text-align:center;font:800 24px Figtree,sans-serif;letter-spacing:5px;color:${c.pri}`) + PH(170, 190, 220, {sq: 40, ring: c.acc, rw: 6})
+      + T(80, 440, 440, nm.toUpperCase(), `text-align:center;font:800 ${ns(38, 31, 26)}px 'Bricolage Grotesque',Figtree,sans-serif;line-height:1.15;color:${c.txt}`) + T(80, 520, 440, set.sub, `text-align:center;font:600 17px Figtree,sans-serif;color:${c.acc}`)
+      + R(110, 568, 220, {lc: c.pri, vc: c.txt, gap: 56, vs: 21}) + QR(350, 574, 150, {r: 14, p: 9, b: `2px solid ${c.sec}`, cc: c.pri}) + `<div style="position:absolute;left:58px;top:${H - 70}px;width:${W - 58}px;height:70px;background:${c.sec}"></div>` + T(70, H - 48, 460, set.berlaku, `text-align:center;font:600 13px Figtree,sans-serif;color:${c.txt}`));
+    default: return base(c.bg, `${OR(c.pri)}<div style="position:absolute;left:24px;top:24px;width:${W - 48}px;height:${H - 48}px;border:3px solid ${c.pri};box-sizing:border-box"></div><div style="position:absolute;left:36px;top:36px;width:${W - 72}px;height:${H - 72}px;border:1.5px solid ${c.acc};box-sizing:border-box"></div><div style="position:absolute;left:56px;top:56px;width:${W - 112}px;height:${H - 112}px;background:${c.bg}"></div>${LG(76, 66, 58, c.bg, {w: 180})}`
+      + T(420, 76, 360, set.judul, `text-align:right;font:800 23px 'Cormorant Garamond',Georgia,serif;letter-spacing:5px;color:${c.pri}`) + T(420, 110, 360, set.sub, `text-align:right;font:italic 600 17px 'Cormorant Garamond',Georgia,serif;color:${c.acc}`)
+      + PH(80, 168, 200, {sq: 100, ring: c.acc, rw: 5, bg: c.sec}) + T(310, 168, 480, nm, `font:700 ${ns(44, 37, 30)}px 'Cormorant Garamond',Georgia,serif;line-height:1.1;color:${c.pri}`) + `<div style="position:absolute;left:310px;top:226px;width:140px;height:3px;background:${c.acc}"></div>` + R(310, 250, 320, {lc: c.acc, vc: c.txt, gap: 50, vs: 21})
+      + QR(650, 322, 124, {r: 8, p: 7, b: `3px solid ${c.acc}`, cc: c.pri, cs: 12}) + T(80, 400, 240, set.berlaku, `font:italic 500 14px 'Cormorant Garamond',Georgia,serif;color:${c.txt}`));
+  }
+}
+function kBack(set, type, nama) {
+  const {W, H} = kDims(set.d), c = set.c, port = H > W, kk = kLum(c.pri) < .45 ? '#ffffff' : '#12315c';
+  const key = set.logo, lg = key ? (key === 'LogoMono' ? monoSrc(kLum(c.bg) < .45 ? 'light' : 'dark') : KC.logo[key]) : '';
+  return `<div class="kid" style="position:relative;overflow:hidden;width:${W}px;height:${H}px;background:${c.bg};font-family:Figtree,system-ui,sans-serif;box-sizing:border-box;color:${c.txt}">${kOrn(set.orn, c.pri, set.ornOp * .7, W, H)}
+    <div style="position:absolute;left:0;top:${port ? 70 : 52}px;width:${W}px;height:${port ? 64 : 56}px;background:${c.pri}"></div><div style="position:absolute;left:0;top:${(port ? 70 : 52) + (port ? 64 : 56)}px;width:${W}px;height:6px;background:${c.acc}"></div>
+    ${lg ? `<img alt="" src="${lg}" style="position:absolute;left:${W / 2 - 90}px;top:${port ? 190 : 150}px;width:180px;height:${port ? 90 : 80}px;object-fit:contain">` : ''}
+    <div style="position:absolute;left:40px;top:${port ? 310 : 244}px;width:${W - 80}px;text-align:center;font:800 24px 'Bricolage Grotesque',Figtree,sans-serif;color:${c.pri}">${esc(nama || '')}</div>
+    <div style="position:absolute;left:50px;top:${port ? 360 : 290}px;width:${W - 100}px;text-align:center;font:500 ${port ? 19 : 18}px/1.5 Figtree,sans-serif;color:${c.txt}">${esc(set.back)}</div>
+    <div style="position:absolute;left:50px;top:${H - (port ? 150 : 108)}px;width:${W - 100}px;text-align:center;font:500 14px/1.45 Figtree,sans-serif;color:${c.txt};opacity:.75">${esc(set.foot)}</div>
+    <div style="position:absolute;left:0;top:${H - 36}px;width:${W}px;height:36px;background:${c.acc};text-align:center;font:700 13px/36px Figtree,sans-serif;color:${kOn(c.acc)}">${esc(set.berlaku)}</div></div>`;
+}
+
+const KR = {data: null, type: 'siswa', set: {}, sel: new Set(), user: '', q: '', face: 'front', busy: false};
+const kSample = type => ({Username: type === 'pegawai' ? 'GR-0001' : '20260001', Nama: type === 'pegawai' ? 'Nama Lengkap Pegawai' : 'Nama Lengkap Siswa', Role: type === 'pegawai' ? 'pegawai' : 'siswa', Jenjang: 'SD', Program: 'Calistung', Kelompok: '', KodeReg: 'CA-000000', Paket: ''});
+const kList = () => { const q = KR.q.trim().toLowerCase(); return KR.data.users.filter(u => (KR.type === 'siswa' ? u.Role === 'siswa' : u.Role !== 'siswa') && (!q || String(u.Nama).toLowerCase().includes(q) || String(u.Username).toLowerCase().includes(q))); };
+const kTargets = () => { const all = KR.data.users.filter(u => KR.type === 'siswa' ? u.Role === 'siswa' : u.Role !== 'siswa'), sel = all.filter(u => KR.sel.has(u.Username)); return sel.length ? sel : all.filter(u => u.Username === KR.user); };
+const kCur = () => KR.data.users.find(u => u.Username === KR.user) || kList()[0] || kSample(KR.type);
+async function kScalePv() {
+  const st = document.querySelector('#kpv'); if (!st) return;
+  const set = KR.set[KR.type], {W, H} = kDims(set.d), u = kCur();
+  try { await kPrep([u], set); } catch (e) { toast(e.message, true); }
+  const wrap = st.parentElement, k = Math.min(1, (wrap.clientWidth - 2) / W, 620 / H);
+  st.style.cssText = `width:${W}px;height:${H}px;transform:scale(${k});transform-origin:0 0;left:${Math.round((wrap.clientWidth - W * k) / 2)}px`;
+  wrap.style.height = Math.round(H * k) + 'px';
+  st.innerHTML = KR.face === 'back' ? kBack(set, KR.type, u.Nama) : kFront(u, set, KR.type);
+}
+async function kThumbs() {
+  const box = document.querySelector('#kdl'); if (!box) return;
+  const set = KR.set[KR.type]; await kQR('CA-000000').catch(() => {}); await Promise.all([kLogoData(set.logo)]); await MONO.ready.catch(() => {});
+  box.innerHTML = KD.map((d, i) => {
+    const s = Object.assign({}, set, {d: i + 1, c: d.pal, orn: d.orn, foto: true, qr: true}), {W, H} = kDims(i + 1), k = (d.o === 'l' ? 170 : 96) / W;
+    return `<button type="button" class="kd-th${set.d === i + 1 ? ' on' : ''}" data-kd="${i + 1}" aria-label="Desain ${i + 1}: ${esc(d.n)}" aria-pressed="${set.d === i + 1}"><span class="kd-pv" style="width:${Math.round(W * k)}px;height:${Math.round(H * k)}px"><span style="display:block;width:${W}px;height:${H}px;transform:scale(${k});transform-origin:0 0">${kFront(kSample(KR.type), s, KR.type)}</span></span><b>${i + 1}. ${esc(d.n)}</b></button>`;
+  }).join('');
+}
+function kDrawAll() {
+  const staff = S.user.Role !== 'siswa', admin = S.user.Role === 'admin', set = KR.set[KR.type], c = set.c;
+  const fld = (k, label, ml) => `<div class="kf"><label for="kf_${k}">${label}</label><input id="kf_${k}" data-kf="${k}" maxlength="${ml}" value="${esc(set[k])}"></div>`;
+  const col = (k, label) => `<label class="kc"><input type="color" data-kc="${k}" value="${c[k]}" aria-label="${label}"><span>${label}</span><code>${c[k]}</code></label>`;
+  const left = !staff ? '' : `<div class="kid-left">
+    <div class="panel kd-tabs" role="tablist"><button type="button" data-kt="siswa" class="${KR.type === 'siswa' ? 'on' : ''}">🎓 Kartu Siswa</button><button type="button" data-kt="pegawai" class="${KR.type === 'pegawai' ? 'on' : ''}">👔 Kartu Pegawai</button></div>
+    <div class="panel"><h3>1. Pilih desain</h3><div class="kd-list" id="kdl"><div class="mut">Memuat desain…</div></div></div>
+    <div class="panel"><h3>2. Kata-kata pada kartu</h3><div class="kfg">${fld('judul', 'Judul kartu', 40)}${fld('sub', 'Sub judul / nama lembaga', 60)}${fld('berlaku', 'Keterangan masa berlaku', 40)}</div>
+      <div class="kf"><label for="kf_back">Teks sisi belakang</label><textarea id="kf_back" data-kf="back" rows="3" maxlength="420">${esc(set.back)}</textarea></div>
+      <div class="kf"><label for="kf_foot">Catatan kecil di belakang</label><textarea id="kf_foot" data-kf="foot" rows="2" maxlength="90">${esc(set.foot)}</textarea></div></div>
+    <div class="panel"><h3>3. Warna</h3><div class="kcs">${col('bg', 'Latar')}${col('pri', 'Utama')}${col('acc', 'Aksen')}${col('txt', 'Teks')}${col('sec', 'Permukaan')}</div><button type="button" class="btn ghost sm" data-kreset>↺ Pulihkan warna bawaan desain</button></div>
+    <div class="panel"><h3>4. Logo &amp; ornamen</h3>
+      <div class="kf"><label for="kf_logo">Logo</label><select id="kf_logo" data-ks="logo">${K_LOGO.map(o => `<option value="${o[0]}" ${set.logo === o[0] ? 'selected' : ''}>${o[1]}</option>`).join('')}</select></div>
+      <div class="kf"><label for="kf_orn">Ornamen latar</label><select id="kf_orn" data-ks="orn">${K_ORN.map(o => `<option value="${o[0]}" ${set.orn === o[0] ? 'selected' : ''}>${o[1]}</option>`).join('')}</select></div>
+      <div class="kf"><label for="kf_op">Kepekatan ornamen</label><input id="kf_op" type="range" min="4" max="50" value="${Math.round(set.ornOp * 100)}" data-kop></div>
+      <label class="chk"><input type="checkbox" data-kb="foto" ${set.foto ? 'checked' : ''}><span>Tampilkan foto</span></label><label class="chk"><input type="checkbox" data-kb="qr" ${set.qr ? 'checked' : ''}><span>Tampilkan QR login</span></label><label class="chk"><input type="checkbox" data-kb="belakang" ${set.belakang ? 'checked' : ''}><span>Sertakan sisi belakang saat diunduh</span></label></div></div>`;
+  const list = !staff ? '' : `<div class="panel"><h3>Pilih pengguna</h3><input type="search" id="kq" placeholder="Cari nama atau username…" value="${esc(KR.q)}" aria-label="Cari pengguna"><div class="kul-act"><button type="button" class="btn ghost sm" data-kall>Pilih semua yang tampil</button><button type="button" class="btn ghost sm" data-knone>Kosongkan</button><small class="mut" id="kcnt"></small></div><div class="kul" id="kul"></div></div>`;
+  $('#kroot2').innerHTML = `<div class="kid-grid${staff ? '' : ' one'}">${left}<div class="kid-right"><div class="panel kid-pvp"><div class="kid-face" role="tablist"><button type="button" data-kface="front" class="${KR.face === 'front' ? 'on' : ''}">Sisi depan</button><button type="button" data-kface="back" class="${KR.face === 'back' ? 'on' : ''}">Sisi belakang</button></div><div class="kid-stage"><div id="kpv"></div></div><p class="mut" id="kwho" style="text-align:center;margin:10px 0 0"></p></div>${list}
+    <div class="panel kid-act"><h3>Unduh &amp; cetak</h3><div class="kid-btns">${admin ? '<button type="button" class="btn" data-ksave>💾 Simpan sebagai pengaturan kartu</button>' : ''}<button type="button" class="btn ghost" data-kdl="jpg">🖼️ Unduh JPG</button><button type="button" class="btn ghost" data-kdl="pdf">📄 PDF ukuran kartu</button>${staff ? '<button type="button" class="btn ghost" data-kdl="a4">🖨️ PDF lembar A4 (banyak kartu)</button>' : ''}</div><small class="mut">${staff ? 'Kartu yang dicentang diunduh semua; bila tidak ada yang dicentang, kartu yang sedang dipratinjau.' : ''} Ukuran kartu 85,6 × 54 mm (CR80). Perubahan desain hanya tersimpan untuk semua pengguna bila admin menekan Simpan.</small></div></div></div>`;
+  kUserList(); kScalePv(); if (staff) kThumbs();
+}
+function kUserList() {
+  const box = document.querySelector('#kul'); if (!box) return;
+  const l = kList(), show = l.slice(0, 200);
+  box.innerHTML = show.map(u => `<div class="kur${u.Username === KR.user ? ' on' : ''}" data-ku="${esc(u.Username)}"><input type="checkbox" data-ksel="${esc(u.Username)}" ${KR.sel.has(u.Username) ? 'checked' : ''} aria-label="Pilih ${esc(u.Nama)}"><button type="button" data-kpick="${esc(u.Username)}"><b>${esc(u.Nama)}</b><small>${esc(u.Username)} • ${esc(u.KodeReg || '')}</small></button></div>`).join('') || '<div class="empty">Tidak ada pengguna.</div>';
+  const c = document.querySelector('#kcnt'); if (c) c.textContent = `${KR.sel.size} dipilih • ${l.length} pengguna${l.length > 200 ? ' (200 teratas, gunakan pencarian)' : ''}`;
+}
+async function vKartu() {
+  const staff = S.user.Role !== 'siswa';
+  $('#main').innerHTML = head('Kartu Identitas', staff ? 'Buat kartu pelajar dan kartu pegawai: pilih desain, ubah kata-kata, warna, logo, dan ornamen, lalu unduh atau cetak.' : 'Kartu identitas Anda. QR di kartu dipakai untuk login cepat.') + '<div id="kroot2"><div class="panel">Memuat data kartu…</div></div>';
+  const D = await api('kartuData'); KR.data = D;
+  KR.set = {siswa: JSON.parse(JSON.stringify(D.cfg.siswa)), pegawai: JSON.parse(JSON.stringify(D.cfg.pegawai))};
+  KR.type = !staff || S.user.Role === 'siswa' ? 'siswa' : 'siswa'; if (!staff) KR.user = S.user.Username; else KR.user = '';
+  KR.sel = new Set(); KR.q = ''; KR.face = 'front';
+  if (!staff && S.user.Role !== 'siswa') KR.type = 'pegawai';
+  kDrawAll();
+  if (!KR.bound) { KR.bound = true; addEventListener('resize', () => { if (S.view === 'kartu') kScalePv(); }); }
+  $('#kroot2').onclick = async e => {
+    const b = e.target.closest('button'); if (!b) return;
+    const d = b.dataset, set = KR.set[KR.type];
+    if (d.kt) { KR.type = d.kt; KR.user = ''; KR.sel = new Set(); KR.q = ''; return kDrawAll(); }
+    if (d.kd) { const i = Number(d.kd); set.d = i; set.c = Object.assign({}, KD[i - 1].pal); set.orn = KD[i - 1].orn; return kDrawAll(); }
+    if (d.kface) { KR.face = d.kface; document.querySelectorAll('[data-kface]').forEach(x => x.classList.toggle('on', x === b)); return kScalePv(); }
+    if ('kreset' in d) { set.c = Object.assign({}, KD[set.d - 1].pal); return kDrawAll(); }
+    if (d.kpick) { KR.user = d.kpick; document.querySelectorAll('.kur').forEach(x => x.classList.toggle('on', x.dataset.ku === KR.user)); return kScalePv(); }
+    if ('kall' in d) { kList().forEach(u => KR.sel.add(u.Username)); return kUserList(); }
+    if ('knone' in d) { KR.sel.clear(); return kUserList(); }
+    if ('ksave' in d) { b.disabled = true; try { await api('saveKartu', {siswa: KR.set.siswa, pegawai: KR.set.pegawai}); toast('Pengaturan kartu tersimpan untuk semua pengguna.'); } catch (er) { fail(er); } b.disabled = false; return; }
+    if (d.kdl) return kExport(d.kdl, b);
+  };
+  $('#kroot2').oninput = e => {
+    const t = e.target, set = KR.set[KR.type];
+    if (t.dataset.kf) { set[t.dataset.kf] = t.value; return kScalePv(); }
+    if (t.dataset.kc) { set.c[t.dataset.kc] = t.value; t.nextElementSibling.nextElementSibling.textContent = t.value; return kScalePv(); }
+    if (t.dataset.kop !== undefined) { set.ornOp = Number(t.value) / 100; return kScalePv(); }
+    if (t.id === 'kq') { KR.q = t.value; return kUserList(); }
+  };
+  $('#kroot2').onchange = e => {
+    const t = e.target, set = KR.set[KR.type];
+    if (t.dataset.ks) { set[t.dataset.ks] = t.value; return kScalePv(); }
+    if (t.dataset.kb) { set[t.dataset.kb] = t.checked; return kScalePv(); }
+    if (t.dataset.ksel) { t.checked ? KR.sel.add(t.dataset.ksel) : KR.sel.delete(t.dataset.ksel); return kUserList(); }
+  };
+}
+async function kRenderCanvas(html, W, H) {
+  const css = await fontCss(), box = document.createElement('div');
+  box.style.cssText = `position:fixed;left:-99999px;top:0;width:${W}px;height:${H}px;overflow:hidden;background:#fff`;
+  box.innerHTML = html + (css ? `<style>${css}</style>` : ''); document.body.appendChild(box);
+  try { await new Promise(r => setTimeout(r, 80)); return await nodeToCanvas(box, 2); } finally { box.remove(); }
+}
+const kBlob = cv => new Promise((ok, no) => cv.toBlob(b => b ? ok(b) : no(new Error('Gagal menyimpan gambar.')), 'image/jpeg', .93));
+async function kExport(kind, btn) {
+  if (KR.busy) return; const set = KR.set[KR.type], {W, H, wmm, hmm} = kDims(set.d), users = kTargets();
+  if (!users.length) return toast('Pilih pengguna terlebih dulu.', true);
+  if (users.length > 60 && !await askConfirm(`Membuat ${users.length} kartu bisa memakan waktu beberapa menit. Lanjutkan?`)) return;
+  KR.busy = true; btn.disabled = true;
+  try {
+    await kPrep(users, set); const cards = [];
+    for (let i = 0; i < users.length; i++) {
+      toast(`Menyusun kartu ${i + 1} dari ${users.length}…`);
+      const u = users[i], front = await kRenderCanvas(kFront(u, set, KR.type), W, H), back = set.belakang ? await kRenderCanvas(kBack(set, KR.type, u.Nama), W, H) : null;
+      cards.push({u, front, back});
+    }
+    const nm = (KR.type === 'siswa' ? 'kartu-pelajar' : 'kartu-pegawai');
+    if (kind === 'jpg') {
+      for (const c of cards) { saveBlob(await kBlob(c.front), `${nm}-${c.u.Username}-depan.jpg`); if (c.back) { await new Promise(r => setTimeout(r, 400)); saveBlob(await kBlob(c.back), `${nm}-${c.u.Username}-belakang.jpg`); } await new Promise(r => setTimeout(r, 400)); }
+      toast('JPG diunduh');
+    } else if (kind === 'pdf') {
+      const pages = []; for (const c of cards) for (const cv of [c.front, c.back]) if (cv) pages.push({bytes: new Uint8Array(await (await kBlob(cv)).arrayBuffer()), w: cv.width, h: cv.height});
+      saveBlob(buildPdf(pages, wmm, hmm), nm + '.pdf'); toast(`PDF diunduh (${pages.length} halaman)`);
+    } else {   // lembar A4: kartu disusun berderet dengan garis potong tipis; depan dulu, lalu belakang
+      const PX = 300 / 25.4, A4w = Math.round(210 * PX), A4h = Math.round(297 * PX), cw = Math.round(wmm * PX), ch = Math.round(hmm * PX), cols = W > H ? 2 : 3, rows = W > H ? 5 : 3, per = cols * rows;
+      const gx = Math.round((A4w - cols * cw) / (cols + 1)), gy = Math.round((A4h - rows * ch) / (rows + 1)), pages = [];
+      const sheet = async faces => {
+        for (let i = 0; i < faces.length; i += per) {
+          const cv = document.createElement('canvas'); cv.width = A4w; cv.height = A4h; const x = cv.getContext('2d'); x.fillStyle = '#fff'; x.fillRect(0, 0, A4w, A4h);
+          faces.slice(i, i + per).forEach((f, j) => { const cx = gx + (j % cols) * (cw + gx), cy = gy + Math.floor(j / cols) * (ch + gy); x.drawImage(f, cx, cy, cw, ch); x.strokeStyle = '#c9ced8'; x.lineWidth = 2; x.strokeRect(cx, cy, cw, ch); });
+          pages.push({bytes: new Uint8Array(await (await kBlob(cv)).arrayBuffer()), w: A4w, h: A4h});
+        }
+      };
+      await sheet(cards.map(c => c.front)); if (set.belakang) await sheet(cards.map(c => c.back));
+      saveBlob(buildPdf(pages, 210, 297), nm + '-A4.pdf'); toast(`PDF A4 diunduh (${pages.length} halaman, ${cards.length} kartu)`);
+    }
+  } catch (e) { fail(e); }
+  KR.busy = false; btn.disabled = false;
+}
 
 /* ---------- Hasil & dashboard siswa ---------- */
 async function vResults() {
