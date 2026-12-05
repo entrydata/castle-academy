@@ -109,6 +109,13 @@ Aturan ini berlaku untuk setiap pembaruan dan fitur baru. Jangan menghapus optim
 - Login menerima Username **atau** KodeReg (`login`, Username diutamakan bila bentrok). QR hanya berisi KodeReg dan tidak melewati password; pindai hanya mengisi kolom Username.
 - Kelas `sr-only` (bukan `sr`) dipakai untuk teks khusus pembaca layar.
 
+## Login, ujian, sertifikat, daftar kelas
+- `setup_()` hanya melakukan pemeriksaan ringan (daftar nama sheet) tiap 10 menit; pemformatan berat dijalankan sekali per versi skema/kolom/mode database dan ditandai di Script Properties (`SUOK_<id>`). Jangan mengembalikan pemformatan semua sheet ke jalur login/baca. Ubah `SCHEMA`, `TIME_COLS_`, atau `TEXT_COLS_` otomatis memicu penyiapan ulang satu kali.
+- Jawaban uraian ujian memakai `rtEditor` (mode `nocopy`, tanpa pemilih warna sistem agar jendela tidak kehilangan fokus) dan disimpan sebagai HTML yang dibersihkan `cleanRich_`; bila terlalu panjang, server menyimpannya sebagai teks biasa agar pengumpulan tidak gagal. Tampilkan jawaban hanya lewat `rich()`.
+- Tata letak ujian: `.xroot` memakai `zoom:.75`, jadi lebar `.xin` (1700px) berarti ±1275px layar. Navigasi nomor ada di kiri (`.xside`), legendanya `.xleg`. Jangan memakai nama kelas `.xpg` (dipakai panel simbol lama).
+- Sertifikat: 12 desain; `LogoUkuran` (40–200%) menjadi variabel CSS `--ls` yang dipakai semua tinggi logo. Hiasan tetap berupa `<img>` SVG.
+- Hindari nama kelas CSS yang umum untuk komponen baru (`.kc`, `.sr`, `.xpg`): sebelumnya bentrok dan merusak kartu kelas/blok pengumpulan.
+
 ## Verifikasi sebelum rilis
 1. Periksa sintaks JavaScript `Code.gs`, `Kantin.gs`, dan `index.html`.
 2. Uji buka/tutup tab Catatan Guru, Catatan Siswa, LMS, dan Kantin berulang; kunjungan kedua dalam TTL tidak boleh mengirim request baca baru.
