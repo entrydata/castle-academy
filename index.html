@@ -1268,6 +1268,47 @@ a.btn{display:inline-block;text-align:center;text-decoration:none}
 .kc-sw{font-size:12.5px;font-weight:700;color:var(--mute)}.kc-warn{font-size:12.5px;font-weight:700;color:#b4540a}.kc-ok{font-size:12.5px;font-weight:700;color:#0f7a4b}
 .kc-foot .kact{display:flex;gap:6px;margin:0}
 @media(max-width:700px){.kg-sec .kg{grid-template-columns:minmax(0,1fr)}.kc-foot .kact{width:100%}.kc-foot .kact .btn{flex:1;justify-content:center}.kg-h h2{font-size:17px}}
+
+/* ===== Hasil asesmen ala game (mengikuti tema ujian; emblem sama di semua tema) ===== */
+.xres-wrap{display:grid;place-items:center;min-height:100vh;box-sizing:border-box}
+.xres{position:relative;overflow:hidden;width:min(560px,100%);text-align:center;padding:30px 26px 28px;background:var(--xc);color:var(--xt);border:2px solid var(--xbd);border-radius:calc(var(--xr2) * 1.5);box-shadow:var(--xg),0 30px 80px rgba(0,0,0,.35)}
+.xres>*:not(.xres-rays):not(.xres-fx){position:relative}
+.xres-rays{position:absolute;left:50%;top:170px;width:660px;height:660px;margin:-330px 0 0 -330px;background:repeating-conic-gradient(from 0deg,color-mix(in srgb,var(--xa) 30%,transparent) 0 7deg,transparent 7deg 18deg);-webkit-mask:radial-gradient(circle,#000 0,rgba(0,0,0,.55) 30%,transparent 66%);mask:radial-gradient(circle,#000 0,rgba(0,0,0,.55) 30%,transparent 66%);animation:xrSpin 26s linear infinite,xrFade 1s ease-out .1s both}
+.xres-fx{position:absolute;inset:0;pointer-events:none;overflow:hidden}.xres-fx i{position:absolute;top:-24px;border-radius:2px;opacity:0;animation:xrFall linear forwards}
+.xres-top{font:700 13px Figtree,sans-serif;letter-spacing:2px;text-transform:uppercase;opacity:.75;margin-bottom:2px}
+.xres-medal{width:230px;margin:4px auto 0;filter:drop-shadow(0 0 26px color-mix(in srgb,var(--bc) 65%,transparent));animation:xrPop 1s cubic-bezier(.2,1.5,.35,1) .2s both}
+.xres-medal .bd3{width:230px;height:auto}.xres-medal .mdt{display:none}
+.xres-lv{display:inline-block;margin-top:2px;padding:4px 14px;border-radius:99px;background:var(--bc);color:#fff;font:800 12px Figtree,sans-serif;letter-spacing:2px;animation:xrUp .6s ease-out .9s both}
+.xres-name{margin:8px 0 0;font:800 32px/1.15 'Bricolage Grotesque',Figtree,sans-serif;animation:xrUp .6s ease-out 1s both}
+.xres-stars{display:flex;justify-content:center;gap:6px;margin:6px 0 2px}.xres-stars i{font-style:normal;font-size:26px;color:rgba(127,127,127,.35);transform:scale(.4);opacity:0;animation:xrStar .5s cubic-bezier(.2,1.6,.4,1) var(--d) both}.xres-stars i.on{color:#ffc928;text-shadow:0 0 12px rgba(255,201,40,.7)}
+.xres-score{display:flex;align-items:baseline;justify-content:center;gap:6px;margin:4px 0 6px}.xres-score span{font:800 78px/1 'Bricolage Grotesque',Figtree,sans-serif;color:var(--xa);font-variant-numeric:tabular-nums}.xres-score small{font:700 20px Figtree,sans-serif;opacity:.65}
+.xres-tag{display:inline-block;padding:6px 14px;border-radius:12px;font:700 13px Figtree,sans-serif;background:rgba(255,193,7,.18);color:inherit;border:1.5px solid rgba(255,193,7,.55);margin:2px auto 6px;max-width:100%}.xres-tag.fin{background:rgba(34,160,107,.16);border-color:rgba(34,160,107,.5)}
+.xres-msg{font:700 17px/1.4 Figtree,sans-serif;margin:8px 0 14px;opacity:.95}
+.xres-xp{max-width:380px;margin:0 auto 14px}.xres-xpb{height:12px;border-radius:99px;background:rgba(127,127,127,.25);overflow:hidden;box-shadow:inset 0 1px 3px rgba(0,0,0,.25)}.xres-xpb i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--bc),#ffd34d);animation:xrBar 1.4s cubic-bezier(.2,.8,.2,1) 1.3s forwards}.xres-xp small{display:block;margin-top:6px;opacity:.8;font-size:12.5px}
+.xres-chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:16px}.xres-chips span{padding:6px 12px;border-radius:99px;font:600 13px Figtree,sans-serif;background:rgba(127,127,127,.16);border:1px solid rgba(127,127,127,.3)}.xres-chips .warn{background:rgba(224,49,49,.14);border-color:rgba(224,49,49,.4)}
+.xres .xbtn{min-width:200px;font-size:16px;animation:xrUp .6s ease-out 1.6s both}
+.xres.still *{animation:none!important;opacity:1!important;transform:none!important}.xres.still .xres-xpb i{width:var(--w)}.xres.still .xres-fx,.xres.still .xres-rays{display:none}
+@keyframes xrSpin{to{transform:rotate(360deg)}}@keyframes xrFade{from{opacity:0}to{opacity:1}}
+@keyframes xrPop{0%{transform:scale(.2) rotate(-14deg);opacity:0}60%{transform:scale(1.12) rotate(3deg);opacity:1}100%{transform:none;opacity:1}}
+@keyframes xrUp{from{transform:translateY(14px);opacity:0}to{transform:none;opacity:1}}
+@keyframes xrStar{to{transform:scale(1);opacity:1}}@keyframes xrBar{to{width:var(--w)}}
+@keyframes xrFall{0%{transform:translateY(0) rotate(0);opacity:0}10%{opacity:1}100%{transform:translateY(105vh) rotate(var(--rot));opacity:.9}}
+@media(prefers-reduced-motion:reduce){.xres *,.xres{animation:none!important;opacity:1!important}.xres-xpb i{width:var(--w)!important}.xres-fx,.xres-rays{display:none}}
+@media(max-width:560px){.xres{padding:24px 16px 22px}.xres-medal,.xres-medal .bd3{width:190px}.xres-name{font-size:26px}.xres-score span{font-size:64px}}
+.xl-res{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+
+.xres-snd{position:absolute!important;right:12px;top:12px;width:38px;height:38px;border-radius:50%;border:1.5px solid rgba(127,127,127,.4);background:rgba(127,127,127,.15);color:inherit;font-size:18px;cursor:pointer;z-index:3}
+.xres-snd:hover{background:rgba(127,127,127,.3)}
+.xres-medal{position:relative}
+.xres-medal .spk{position:absolute;color:#ffe27a;font-size:22px;text-shadow:0 0 10px rgba(255,214,64,.9);opacity:0;animation:xrTwinkle 2.4s ease-in-out infinite;pointer-events:none}
+.xres-medal .s1{left:2%;top:18%;animation-delay:1.1s}.xres-medal .s2{right:0;top:10%;font-size:28px;animation-delay:1.5s}.xres-medal .s3{left:-4%;top:58%;font-size:18px;animation-delay:2s}.xres-medal .s4{right:2%;top:62%;animation-delay:1.3s}.xres-medal .s5{left:22%;top:-4%;font-size:16px;animation-delay:1.8s}.xres-medal .s6{right:22%;top:-2%;font-size:20px;animation-delay:2.2s}
+.xres-medal .shine{position:absolute;left:18%;top:8%;width:64%;height:62%;overflow:hidden;border-radius:46% 46% 50% 50%;pointer-events:none;-webkit-mask:linear-gradient(#000,#000);mask:linear-gradient(#000,#000)}
+.xres-medal .shine::after{content:'';position:absolute;top:-20%;left:-60%;width:36%;height:140%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.75),transparent);transform:rotate(16deg);animation:xrShine 3.6s ease-in-out 1.6s infinite}
+.xres-medal .bd3{animation:xrBob 3.2s ease-in-out 1.3s infinite}
+@keyframes xrTwinkle{0%,100%{opacity:0;transform:scale(.4) rotate(0)}50%{opacity:1;transform:scale(1.15) rotate(25deg)}}
+@keyframes xrShine{0%{left:-60%}45%,100%{left:130%}}
+@keyframes xrBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.xres.still .spk,.xres.still .shine{display:none}
 </style>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
 </head>
@@ -3211,7 +3252,7 @@ async function vExam() {
   const l = await api('myAsesmen');
   $('#main').innerHTML = head('Ujian', 'Pilih asesmen yang tersedia. Setiap asesmen hanya bisa dikerjakan satu kali.') +
     (l.map(a => `<div class="panel" style="display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap"><div><h3 style="margin:0">${esc(a.Nama)}</h3><small style="color:var(--mute)">${esc(a.Program)} • ${a.Jumlah} soal • ${a.Durasi} menit • ${esc(a.Tipe)}${a.Kamera === 'Ya' ? ' • kamera aktif' : ''}</small>${a.msg ? `<div style="color:var(--mute);margin-top:6px">🔒 ${esc(a.msg)}</div>` : ''}</div>
-    ${a.state === 'open' ? `<button class="btn" data-k="${esc(a.Kode)}">Mulai ujian</button>` : a.state === 'done' ? `<div><span class="tag g">Selesai</span> <b>${a.nilai}</b>${Number(a.pending) > 0 ? ' <span class="tag y">sementara</span>' : ''}</div>` : '<span class="tag y">Terkunci</span>'}</div>`).join('') || '<div class="panel empty">Belum ada asesmen untuk Anda.</div>');
+    ${a.state === 'open' ? `<button class="btn" data-k="${esc(a.Kode)}">Mulai ujian</button>` : a.state === 'done' ? `<div class="xl-res"><div><span class="tag g">Selesai</span>${Number(a.pending) > 0 ? ' <span class="tag y">sementara</span>' : ''}</div>${taskEmb(a.nilai, 100, 'Nilai')}</div>` : '<span class="tag y">Terkunci</span>'}</div>`).join('') || '<div class="panel empty">Belum ada asesmen untuk Anda.</div>');
   document.querySelectorAll('[data-k]').forEach(b => b.onclick = () => examIntro(l.find(x => x.Kode === b.dataset.k)));
 }
 
@@ -6873,6 +6914,67 @@ async function liveCam(kode, un, nama) {
 /* ---------- Mode ujian siswa (exam browser) ---------- */
 const XTH = [['def', 'Klasik'], ['mil', 'Kuis Jutawan'], ['f100', 'Family Seratus'], ['adv', 'Petualangan'], ['clr', 'Clear'], ['game', 'Game Arcade'], ['spc', 'Luar Angkasa'], ['ocn', 'Samudra'], ['cnd', 'Permen Ceria'], ['kls', 'Papan Tulis'], ['btk', 'Batik Nusantara'], ['sak', 'Sakura Jepang'], ['aur', 'Aurora Kutub'], ['snt', 'Senja Pantai'], ['lab', 'Blueprint Sains']];
 const MOB = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Mac/.test(navigator.platform));
+/* ===== Layar hasil asesmen ala game: emblem muncul sesuai nilai =====
+   Bentuk & jenis emblem SAMA di semua tema (medal3D + BADGE level 1-10); tema ujian hanya mewarnai latar, kartu, sinar, dan konfeti. */
+/* Efek suara hasil asesmen: disintesis dengan WebAudio (tanpa berkas audio). Bisa dimatikan; pilihan diingat di perangkat. */
+const xSfx = (() => {
+  let ctx = null, on = true; try { on = localStorage.getItem('ca_sfx') !== '0'; } catch (e) {}
+  const get = () => { try { if (!ctx) ctx = new (window.AudioContext || window.webkitAudioContext)(); if (ctx.state === 'suspended') ctx.resume(); } catch (e) {} return ctx; };
+  const N = {C5: 523.25, E5: 659.25, G5: 783.99, C6: 1046.5, E6: 1318.5, G6: 1568, A5: 880, B5: 987.77};
+  const tone = (f, t, d, type, g, f2) => {
+    const c = get(); if (!c || !on || c.state !== 'running') return;
+    const o = c.createOscillator(), v = c.createGain(), t0 = c.currentTime + t; o.type = type || 'sine'; o.frequency.setValueAtTime(f, t0); if (f2) o.frequency.exponentialRampToValueAtTime(f2, t0 + d);
+    v.gain.setValueAtTime(.0001, t0); v.gain.exponentialRampToValueAtTime(g || .1, t0 + .02); v.gain.exponentialRampToValueAtTime(.0001, t0 + d); o.connect(v); v.connect(c.destination); o.start(t0); o.stop(t0 + d + .06);
+  };
+  // Urutan nada naik sesuai level: makin tinggi nilai, makin meriah.
+  const fanfare = (lv, t0) => {
+    const seq = lv <= 3 ? ['C5', 'E5'] : lv <= 6 ? ['C5', 'E5', 'G5', 'C6'] : lv < 10 ? ['C5', 'E5', 'G5', 'C6', 'E6'] : ['C5', 'E5', 'G5', 'C6', 'E6', 'G6'];
+    seq.forEach((n, i) => tone(N[n], t0 + i * .11, .32, 'triangle', .13));
+    if (lv >= 4) ['C6', 'E6', 'G6'].forEach(n => tone(N[n], t0 + seq.length * .11 + .02, .9, 'sawtooth', .045));
+    if (lv >= 7) [0, 1, 2, 3, 4].forEach(i => tone(1800 + i * 330, t0 + seq.length * .11 + .25 + i * .09, .16, 'sine', .05));
+    if (lv === 10) [0, 1, 2].forEach(i => tone(N.C6 * (1 + i * .5), t0 + 1.1 + i * .12, .5, 'triangle', .07));
+  };
+  return {
+    prime: get, get on() { return on; }, set(v) { on = !!v; try { localStorage.setItem('ca_sfx', on ? '1' : '0'); } catch (e) {} },
+    ready: () => { const c = get(); return !!c && c.state === 'running'; },
+    result(lv, stars, count) {   // jadwal suara selaras dengan animasi (pop 0,2s • bintang • hitung nilai • fanfare)
+      tone(180, .18, .3, 'sine', .1, 900); tone(90, .2, .35, 'triangle', .12, 60);
+      for (let i = 0; i < stars; i++) tone(880 + i * 120, .9 + (i + 1) * .18, .25, 'sine', .08);
+      for (let i = 0; i < Math.min(18, count); i++) tone(520 + i * 28, .55 + i * .075, .045, 'square', .02);
+      fanfare(lv, 1.0 + (count ? .0 : 0));
+    }
+  };
+})();
+['pointerdown', 'keydown', 'touchstart'].forEach(e => addEventListener(e, () => xSfx.prime(), {passive: true}));
+const X_MSG = ['', 'Awal yang baik! Terus berlatih ya.', 'Kamu mulai tumbuh. Lanjutkan!', 'Semangat menjelajah ilmu!', 'Pejuang sejati, jangan menyerah!', 'Bintang yang bersinar. Hebat!', 'Tepat sasaran. Keren!', 'Terampil sekali. Mantap!', 'Unggul! Pertahankan ya.', 'Luar biasa! Kamu juara!', 'SEMPURNA! Kamu Master Akademi!'];
+function xResultHtml(x, a, total, reason) {
+  const sk = Math.max(0, Math.min(100, Number(x.Skor) || 0)), lv = taskLv(sk, 100), b = BADGE[lv], pend = Number(x.Pending) > 0, nPg = (a.soal || []).filter(q => q.t === 'pg').length;
+  const next = lv < 10 ? Math.max(0, Math.ceil((lv + 1) * 10 - 5 - sk)) : 0, start = lv === 1 ? 0 : lv * 10 - 5, end = lv * 10 + 5, pr = lv < 10 ? Math.max(0, Math.min(100, Math.round((sk - start) * 100 / (end - start)))) : 100;
+  const stars = Math.ceil(lv / 2);
+  return `<div class="xin xres-wrap"><div class="xres" style="--bc:${b[2]}" data-lv="${lv}"><div class="xres-rays" aria-hidden="true"></div><div class="xres-fx" aria-hidden="true"></div>
+    <button type="button" class="xres-snd" id="xsnd" aria-pressed="${xSfx.on}" title="Suara hasil">${xSfx.on ? '🔊' : '🔇'}</button><div class="xres-top">${esc(a.Nama || 'Asesmen')}</div>
+    <div class="xres-medal"><span class="spk s1">✦</span><span class="spk s2">✦</span><span class="spk s3">✧</span><span class="spk s4">✦</span><span class="spk s5">✧</span><span class="spk s6">✦</span>${medal3D(b[2], b[0], b[1], 'Emblem ' + b[1], 'LV ' + lv)}<span class="shine" aria-hidden="true"></span></div>
+    <div class="xres-lv">LEVEL ${lv} dari 10</div><h2 class="xres-name">${esc(b[1])}</h2>
+    <div class="xres-stars" aria-label="${stars} dari 5 bintang">${[1, 2, 3, 4, 5].map(i => `<i class="${i <= stars ? 'on' : ''}" style="--d:${.9 + i * .18}s">★</i>`).join('')}</div>
+    <div class="xres-score"><span id="xcount" data-to="${sk}">0</span><small>/ 100</small></div>
+    ${pend ? '<div class="xres-tag">⏳ Nilai sementara — emblem bisa berubah setelah jawaban uraian dikoreksi tutor</div>' : '<div class="xres-tag fin">✅ Nilai akhir</div>'}
+    <p class="xres-msg">${X_MSG[lv]}</p>
+    <div class="xres-xp" title="Perjalanan menuju level berikutnya"><div class="xres-xpb"><i style="--w:${pr}%"></i></div><small>${lv < 10 ? `Butuh ${next} poin lagi menuju <b>${esc(BADGE[lv + 1][1])}</b>` : '🌟 Level tertinggi tercapai!'}</small></div>
+    <div class="xres-chips"><span>✅ Pilihan ganda benar <b>${x.Benar}</b>${nPg ? ' / ' + nPg : ''}</span>${pend ? `<span>📝 Menunggu koreksi <b>${x.Pending}</b></span>` : ''}${reason ? `<span class="warn">⚠️ ${esc(reason)}</span>` : ''}</div>
+    <button class="xbtn" id="xfin">Lihat hasilku</button></div></div>`;
+}
+function xResultFx(r) {
+  const el = r.querySelector('.xres'); if (!el) return; const to = Number(r.querySelector('#xcount').dataset.to) || 0, c = r.querySelector('#xcount'), reduce = matchMedia('(prefers-reduced-motion: reduce)').matches, lv = Number(el.dataset.lv);
+  const stars = Math.ceil(lv / 2), snd = r.querySelector('#xsnd');
+  if (snd) snd.onclick = () => { xSfx.prime(); xSfx.set(!xSfx.on); snd.textContent = xSfx.on ? '🔊' : '🔇'; snd.setAttribute('aria-pressed', String(xSfx.on)); if (xSfx.on) xSfx.result(lv, stars, to ? 12 : 0); };
+  if (reduce) { c.textContent = to; el.classList.add('still'); return; }
+  xSfx.result(lv, stars, to ? 18 : 0);
+  const t0 = performance.now(), dur = 1500 + to * 8; const tick = t => { const k = Math.min(1, (t - t0 - 500) / dur); c.textContent = Math.round(to * (1 - Math.pow(1 - Math.max(0, k), 3))); if (k < 1) requestAnimationFrame(tick); }; requestAnimationFrame(tick);
+  if (lv >= 4) {   // konfeti: warna dari tema (aksen), emblem, dan emas
+    const cols = ['var(--xa)', getComputedStyle(el).getPropertyValue('--bc') || '#f4b740', '#ffd34d', '#ffffff', 'var(--xs)'], fx = el.querySelector('.xres-fx'), n = 18 + lv * 4;
+    fx.innerHTML = Array.from({length: n}, (_, i) => `<i style="left:${Math.round(Math.random() * 100)}%;background:${cols[i % cols.length]};animation-delay:${(Math.random() * 1.6 + .3).toFixed(2)}s;animation-duration:${(2.4 + Math.random() * 2).toFixed(2)}s;width:${6 + (i % 3) * 3}px;height:${9 + (i % 4) * 3}px;--rot:${Math.round(Math.random() * 720 - 360)}deg"></i>`).join('');
+  }
+}
 function xroot(theme) { document.querySelectorAll('.xroot').forEach(e => e.remove()); const r = document.createElement('div'); r.className = 'xroot'; r.dataset.xt = theme || 'def'; document.body.appendChild(r); return r; }
 function xask(r, msg, yes, cb) {
   const d = document.createElement('div'); d.className = 'xdlg'; d.innerHTML = `<div class="xcard"><p>${esc(msg)}</p><div style="display:flex;gap:10px;justify-content:center"><button class="xbtn" id="xy">${yes}</button><button class="xbtn ghost" id="xn2">Kembali</button></div></div>`;
@@ -7039,7 +7141,7 @@ function examRun(r, ex, a, pv, stream, needFs) {
       r.innerHTML = '<div class="xin"><div class="xcard" style="max-width:520px;margin:20vh auto;text-align:center"><h3>Mengirim jawaban...</h3></div></div>';
       try {
         const x = await api('examSubmit', {kode: a.Kode, answers: A, reason});
-        r.innerHTML = `<div class="xin"><div class="xcard" style="max-width:560px;margin:14vh auto;text-align:center"><div style="font-size:54px">✓</div><h2 style="margin:4px 0">Asesmen selesai</h2>${reason ? `<p style="color:var(--xcr)">Ujian dihentikan: ${esc(reason)}</p>` : ''}<p>Pilihan ganda benar: <b>${x.Benar}</b></p><div style="font-size:46px;font-weight:800">${x.Skor}</div><p>${Number(x.Pending) > 0 ? 'Nilai sementara. Jawaban singkat dan essay akan dikoreksi tutor.' : 'Nilai akhir.'}</p><button class="xbtn" id="xfin">Selesai</button></div></div>`;
+        r.innerHTML = xResultHtml(x, a, Q.length, reason ? 'Ujian dihentikan: ' + reason : ''); r.scrollTop = 0; xResultFx(r);
         $('#xfin').onclick = () => { r.remove(); go('results'); };
       } catch (e) {
         r.innerHTML = `<div class="xin"><div class="xcard" style="max-width:520px;margin:18vh auto;text-align:center"><h3>Jawaban belum terkirim</h3><p>${esc(e.message)}</p><button class="xbtn" id="xre">Kirim ulang</button></div></div>`; $('#xre').onclick = send;

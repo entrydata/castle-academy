@@ -116,6 +116,10 @@ Aturan ini berlaku untuk setiap pembaruan dan fitur baru. Jangan menghapus optim
 - Sertifikat: 12 desain; `LogoUkuran` (40–200%) menjadi variabel CSS `--ls` yang dipakai semua tinggi logo. Hiasan tetap berupa `<img>` SVG.
 - Hindari nama kelas CSS yang umum untuk komponen baru (`.kc`, `.sr`, `.xpg`): sebelumnya bentrok dan merusak kartu kelas/blok pengumpulan.
 
+## Hasil asesmen ala game
+- `xResultHtml`/`xResultFx` menampilkan emblem (`medal3D` + `BADGE`, level dari `taskLv(Skor,100)`) setelah `examSubmit`; tanpa permintaan tambahan. Bentuk emblem sama di semua tema; tema ujian (`data-xt`) hanya mewarnai latar, kartu, sinar, dan konfeti lewat variabel CSS `--xb/--xc/--xa/--xs`. Jangan menambah warna emblem per tema.
+- Suara disintesis WebAudio (`xSfx`, tanpa berkas audio), dimulai dari klik/ketukan pertama (`prime`) agar tidak diblokir peramban, dapat dimatikan (`ca_sfx` di localStorage). Pengguna dengan `prefers-reduced-motion` mendapat tampilan statis tanpa animasi/konfeti. Daftar asesmen siswa memakai `taskEmb` untuk nilai yang sudah selesai.
+
 ## Verifikasi sebelum rilis
 1. Periksa sintaks JavaScript `Code.gs`, `Kantin.gs`, dan `index.html`.
 2. Uji buka/tutup tab Catatan Guru, Catatan Siswa, LMS, dan Kantin berulang; kunjungan kedua dalam TTL tidak boleh mengirim request baca baru.
