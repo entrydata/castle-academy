@@ -138,3 +138,14 @@ Aturan ini berlaku untuk setiap pembaruan dan fitur baru. Jangan menghapus optim
 15. Uji absen pegawai (masuk ganda ditolak, koreksi admin) dan urutan menu/sub-tab setelah keluar lalu masuk lagi.
 16. Uji simpan/lanjutkan keranjang di POS, dan unduh PDF keenam desain sertifikat dengan satu dan dua penanda tangan di perangkat yang benar-benar dipakai.
 17. Uji Keuangan: bayar kurang lalu lunasi (pengingat & struk), ubah/hapus sebagai admin, pastikan pegawai tidak melihat tombolnya, pajak termasuk/ditambahkan, gaji, saldo, dan cocokkan laporan dengan tab terkait di perangkat serta printer yang benar-benar dipakai.
+
+## Ujian (CBT) — anti-curang, draf, dan ulang ujian
+- Aturan anti-curang ada di `examRun` (index.html): keluar layar penuh, pindah tab/aplikasi, blur, split screen (mobile), membuka cetak (`beforeprint`), tombol F1-F12/Windows/Alt/Ctrl+huruf/PrintScreen, klik kanan, salin/tempel, dan seleksi teks soal. Pelanggaran memanggil `finish(alasan)`: jawaban terisi dikirim dan alasan tersimpan di `Results.Alasan`.
+- Draf jawaban dikirim bersama `examPing` **hanya bila berubah** (tanpa permintaan tambahan) dan disimpan di cache server (`draf_<kode>_<username>`, 6 jam). Jangan menulis draf ke sheet pada tiap ping.
+- Kolom `Draf` ada di akhir `SCHEMA.Sesi`. `resetSiswa` menerima `mode`: `kosong` (hapus sesi + hasil) atau `lanjut` (sesi berstatus `LANJUT` menyimpan jawaban terakhir dari `Results.Jawaban` atau draf cache; `myAsm_` menandai `lanjut`, `examStart_` mengembalikannya sebagai `draf`).
+- `examSubmit_` membandingkan waktu server (`Sesi.Mulai`) dengan `Durasi + 3 menit`; bila lewat, `Alasan` ditambah "Melebihi batas waktu" (tetap diterima).
+
+## Mode tampilan & cetak/ekspor
+- Mode layar (Fullscreen / Browser biasa) disimpan per perangkat di `localStorage` (`ca_display`); tombol ⛶ di menu samping dan panel di Pengaturan. Layar penuh hanya bisa dimulai setelah sentuhan/klik (`dspArm`); setelah ujian selesai dipasang ulang otomatis.
+- Semua lembar ekspor (PDF/JPG F4) dirender di iframe tersembunyi selebar 1366 px (`deskDoc`/`sheetBox`) agar `@media (max-width)` memakai tata letak laptop di HP/tablet. `exportSheets` menerima fungsi (`() => lembar`) supaya lembar dihitung setelah iframe siap; iframe dibuang 60 detik setelah ekspor. Jangan membuat lembar ekspor langsung di `document.body`.
+- Cetak Kantin/Keuangan di HP/tablet memakai `kRepPdf` (jsPDF, F4); di desktop tetap `printEl`. Laporan hasil asesmen memakai `lapSheets` (F4 landscape), bukan `window.print()`.
